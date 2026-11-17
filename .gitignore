@@ -1,0 +1,27 @@
+# Kubit microDrone project repository.
+# esp-drone/ is tracked as a git submodule (fork: Geomorph2-0/esp-drone, branch kubit/main).
+
+# Separate repository: PC client (independent clone, Kubit fix on its own kubit/main branch)
+/crazyflie-clients-python/
+
+# Local Python environment (absolute paths baked in; never move or commit)
+/.venv/
+
+# ESP-IDF generated output for standalone bench images
+/bench-tests/*/build/
+/bench-tests/*/sdkconfig
+/bench-tests/*/sdkconfig.old
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Third-party-derived CAD reference meshes (licence unchecked); regenerate
+# with cad/kubit-frame/tools/step_to_ref.py
+/cad/kubit-frame/reference/*.stl
+# Prototype archive of unknown provenance; kept locally only
+/cad/micro-quadcopter-unverified-prototype.zip
+
+# Editor / OS clutter
+.DS_Store
+.vscode/
