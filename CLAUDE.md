@@ -17,7 +17,8 @@ first.** It is the canonical status, task register (T01–T59) and next action.
 
 ## Layout
 
-- `esp-drone/` — active firmware; its own git repo (submodule of this one).
+- `esp-drone/` — active firmware; its own git repo, ignored by this one until
+  it is pushed to the fork and added as a submodule.
   Kubit changes (IMU bench, HW-123 candidate, motor bench, docs, tests) are
   committed on branch `kubit/main`; `master` mirrors upstream. Do not reset,
   stash, checkout or commit there without asking.
@@ -84,9 +85,9 @@ Follow "How to maintain this record" in the tracker. In short:
 - Conventional Commit subjects; bodies cite evidenced work dates and E-numbers.
 - Stage explicit paths only (no `git add .` / `-A`); never reset, stash, clean,
   force-push or rewrite history. Ask before every push.
-- Kubit firmware lives on branch `kubit/main` in `esp-drone` (fork remote
-  `kubit` = github.com/Geomorph2-0/esp-drone); `master` mirrors upstream
-  Espressif. See [GIT_HISTORY_RECOVERY.md](GIT_HISTORY_RECOVERY.md).
+- Kubit firmware lives on branch `kubit/main` in `esp-drone`; `master`
+  mirrors upstream Espressif. The user's fork is
+  github.com/Geomorph2-0/esp-drone (not yet added as a remote or pushed). See [GIT_HISTORY_RECOVERY.md](GIT_HISTORY_RECOVERY.md).
 
 ## Writing style
 
