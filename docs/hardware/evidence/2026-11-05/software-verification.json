@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-05",
+  "timezone": "Africa/Lagos",
+  "scope": "Standalone HW-123 candidate correction; no flashing",
+  "host_check": "C11 -Wall -Wextra -Werror regression passed; ASan/UBSan passed with leak detection disabled because LeakSanitizer cannot run under the host ptrace environment. Test uses no heap allocation.",
+  "build": {
+    "sdk": "ESP-IDF v5.5",
+    "target": "esp32",
+    "command": "idf.py build",
+    "result": "passed",
+    "binary_bytes": 183040,
+    "binary_sha256": "cd95573ccb10464c8fd6e75d7b253d9e996ecd8b91c7009cd58cbf75349e4232"
+  },
+  "documentation": {
+    "local_links_checked": 91,
+    "task_ids_checked": 59,
+    "evidence_hashes_checked": 6,
+    "result": "passed"
+  },
+  "hardware": "Not flashed; independent capture and acceptance pending (T08)",
+  "source_sha256": {
+    "bench-tests/esp32-mpu6050/main/main.c": "e837f7b0533cf9aa418c0dee93b46ca1b54f6f996c018d553fe7b723e5350c45",
+    "bench-tests/esp32-mpu6050/main/hw123_candidate.h": "d7396dc907c7189c3095e4bd1c49f11b6b7b72ed6d8aa54cf11df269d8d0e49c",
+    "bench-tests/esp32-mpu6050/tests/test_candidate.c": "62959c0f742fa3cb71fe2a3ef5239d46856f532b3d67db1d3cdc201b70e20e24"
+  }
+}

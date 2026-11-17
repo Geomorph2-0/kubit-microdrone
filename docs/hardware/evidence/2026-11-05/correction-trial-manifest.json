@@ -1,0 +1,47 @@
+{
+  "date": "2026-11-05",
+  "timezone": "Africa/Lagos",
+  "status": "T08 inconclusive; hands-free repeats deferred by user",
+  "files": {
+    "docs/hardware/evidence/2026-11-05/correction-trial-01/NOTES.md": {
+      "bytes": 1726,
+      "sha256": "913543facb3d497a275aa0bd7a97a4bf93fff52e7755810e31f962ccbaf61952"
+    },
+    "docs/hardware/evidence/2026-11-05/correction-trial-01/markers.jsonl": {
+      "bytes": 551,
+      "sha256": "0feaf56ca88e74522970851f51d4e9dbaea070e401ac231bd37e163da0295878"
+    },
+    "docs/hardware/evidence/2026-11-05/correction-trial-01/serial.log": {
+      "bytes": 69078,
+      "sha256": "28833d8ba8cccbaab63389b9fc2c7433e74f111e54cf5a1f918257328a01b9fd"
+    },
+    "docs/hardware/evidence/2026-11-05/correction-trial-02/analysis.json": {
+      "bytes": 11653,
+      "sha256": "4f8d547351ebebac4089184480820423140c9a5811803321649ada4f39b8c126"
+    },
+    "docs/hardware/evidence/2026-11-05/correction-trial-02/markers.jsonl": {
+      "bytes": 2693,
+      "sha256": "d895a6276bcacc9388d29eaaca7880a9196db7e85153f12f0ae9923af13a1227"
+    },
+    "docs/hardware/evidence/2026-11-05/correction-trial-02/serial.log": {
+      "bytes": 596593,
+      "sha256": "28bfaeae49142085ec187bacdf01283dfbd9cc8b458a359c24429f6ea9caa1e6"
+    },
+    "docs/hardware/evidence/2026-11-05/correction-trial-02/windows.json": {
+      "bytes": 612,
+      "sha256": "3e10e249642b39673b79805dffb24d73b0c003fa44b606631c7d161e433869ed"
+    }
+  },
+  "tools": {
+    "tools/capture_hw123_trial.py": "2e593a6d4abf108c4b82fa909ac25d7457abee99c036c5ff93e480f4cf11de5d",
+    "tools/analyze_hw123_trial.py": "51a099a6b00a17e98df1f5f9bc898478a29e820053315e28cdb2800accbada5d"
+  },
+  "application_sha256": "cd95573ccb10464c8fd6e75d7b253d9e996ecd8b91c7009cd58cbf75349e4232",
+  "board": {
+    "chip": "ESP32-D0WD-V3",
+    "revision": "3.1",
+    "flash_mb": 4,
+    "crystal_mhz": 40,
+    "port": "/dev/ttyUSB0"
+  }
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "file": "2026-11-04-slow-static.txt",
+    "original_path": "/home/rbj/.codex/attachments/11854e91-fc69-4e7f-b0d1-b86472239ce5/Pasted text.txt",
+    "sha256": "1b615bc435db36c2ada30b924f08b90115712b3fb93828bae642a797763b82ef"
+  },
+  {
+    "file": "2026-11-04-tilt-return.txt",
+    "original_path": "/home/rbj/.codex/attachments/7be8e910-88d0-4a08-9a93-bd9ed572ffcc/Pasted text.txt",
+    "sha256": "2ded263ef35229669820b1a1fd65d0e211779f85c1e20a8af5d4d17b3d5ae09b"
+  },
+  {
+    "file": "2026-11-04-roll-poses.txt",
+    "original_path": "/home/rbj/.codex/attachments/655ff9f2-3ced-4388-a205-8c82526077dd/Pasted text.txt",
+    "sha256": "df823a6e6e5fb32bd80b09d8c1fbb2d20ab62d16b6b8c9d4bf2a6605f437e752"
+  },
+  {
+    "file": "2026-11-04-zero-fault.txt",
+    "original_path": "/home/rbj/.codex/attachments/6668a0c8-e26b-4ff8-ba7c-8f44fae086f6/Pasted text.txt",
+    "sha256": "40897866b8f4b058d41df9e732f609751c586330617e050ee2a0503710bd6ba9"
+  },
+  {
+    "file": "2026-11-05-connection.txt",
+    "original_path": "/home/rbj/.codex/attachments/f314e38a-b2e1-4d1a-b792-d2dfa4bea88e/Pasted text.txt",
+    "sha256": "a5502f73ed4ca573f086fe14f109c080b08d2b1fc944cfd108e5af36f572d306"
+  },
+  {
+    "file": "2026-11-05-six-poses.txt",
+    "original_path": "/home/rbj/.codex/attachments/0d7013c2-7291-4305-b480-3a37d568b3b4/Pasted text.txt",
+    "sha256": "0e888f2414a73459ac8e983021d2904aca73a663d39bd3486a1aa86eae1375d2"
+  }
+]

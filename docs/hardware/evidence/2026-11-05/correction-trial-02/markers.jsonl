@@ -1,0 +1,19 @@
+{"label": "capture_start; intentional reset to capture startup", "utc": "2026-11-05T09:25:48.629145+00:00", "elapsed_s": 0.195, "latest_device_ms": null}
+{"label": "baseline component side up; user confirmed supported; allow 5s settling then 30s", "utc": "2026-11-05T09:25:56.578118+00:00", "elapsed_s": 8.144, "latest_device_ms": 7743}
+{"label": "baseline end", "utc": "2026-11-05T09:26:53.801384+00:00", "elapsed_s": 65.368, "latest_device_ms": 65053}
+{"label": "pose2 component side down ready; settle 5s then capture 10s", "utc": "2026-11-05T09:27:52.923149+00:00", "elapsed_s": 124.489, "latest_device_ms": 124173}
+{"label": "pose2 end", "utc": "2026-11-05T09:28:28.190804+00:00", "elapsed_s": 159.757, "latest_device_ms": 159443}
+{"label": "pose3 header edge up ready; settle 5s then capture 10s", "utc": "2026-11-05T09:29:24.596311+00:00", "elapsed_s": 216.162, "latest_device_ms": 215753}
+{"label": "pose3 end", "utc": "2026-11-05T09:29:51.367235+00:00", "elapsed_s": 242.933, "latest_device_ms": 242613}
+{"label": "pose4 header edge down ready; settle 5s then capture 10s", "utc": "2026-11-05T09:30:53.880195+00:00", "elapsed_s": 305.446, "latest_device_ms": 305133}
+{"label": "pose4 end", "utc": "2026-11-05T09:32:18.450328+00:00", "elapsed_s": 390.016, "latest_device_ms": 389703}
+{"label": "pose5 first remaining edge up ready; settle 5s then capture 10s", "utc": "2026-11-05T09:32:44.100061+00:00", "elapsed_s": 415.666, "latest_device_ms": 415353}
+{"label": "pose5 end", "utc": "2026-11-05T09:33:08.836162+00:00", "elapsed_s": 440.402, "latest_device_ms": 440003}
+{"label": "pose6 opposite remaining edge up ready; settle 5s then capture 10s", "utc": "2026-11-05T09:33:26.190148+00:00", "elapsed_s": 457.756, "latest_device_ms": 457443}
+{"label": "pose6 end", "utc": "2026-11-05T09:33:51.840295+00:00", "elapsed_s": 483.406, "latest_device_ms": 483093}
+{"label": "pose4 repeat header edge down; user confirms firm support; settle 5s then capture 10s", "utc": "2026-11-05T09:34:37.530314+00:00", "elapsed_s": 529.096, "latest_device_ms": 528783}
+{"label": "pose4 repeat end", "utc": "2026-11-05T09:35:02.380684+00:00", "elapsed_s": 553.947, "latest_device_ms": 553633}
+{"label": "return component side up ready; settle 5s then capture 30s", "utc": "2026-11-05T09:35:31.726680+00:00", "elapsed_s": 583.293, "latest_device_ms": 582893}
+{"label": "return end", "utc": "2026-11-05T09:36:24.140901+00:00", "elapsed_s": 635.707, "latest_device_ms": 635393}
+{"label": "STOP", "utc": "2026-11-05T09:36:24.227497+00:00", "elapsed_s": 635.794, "latest_device_ms": 635393}
+{"label": "capture_end", "utc": "2026-11-05T09:36:24.227721+00:00", "elapsed_s": 635.794, "latest_device_ms": 635393}

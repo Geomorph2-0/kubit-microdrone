@@ -1,0 +1,68 @@
+{
+  "date": "2026-11-05",
+  "timezone": "Africa/Lagos",
+  "authorization": "Joseph requested proceeding provisionally using existing readings while hands-free support is unavailable.",
+  "status": "T09 software experiment built; T08, physical range transfer and flight-rate reliability not accepted.",
+  "hardware": "No board flashed or hardware captures performed during T09 software implementation. Standalone +/-2 g trial remains installed.",
+  "sdk": "ESP-IDF v5.5",
+  "builds": {
+    "candidate": {
+      "result": "passed",
+      "binary_bytes": 259120,
+      "binary_sha256": "e396dcc649884ec8cfaa6757388a1fde27e28d5e0a91cfd6cadbe754add6ca45",
+      "config_sha256": "1e35a399fe4b132e3960a21c3ee13702d931dffc41b59eaa9824e05231bc2efd"
+    },
+    "legacy_bench": {
+      "result": "passed",
+      "binary_bytes": 258976,
+      "binary_sha256": "8edc24767c8a2b4b464b1d2bdc8a670de301885c33439ecc596a18e2f5b07eb9",
+      "config_sha256": "a3f5c69bb01b6478201b31977e658b4a560e11e37a554b643c29cc4c2ea358ee"
+    },
+    "portable_wifi": {
+      "result": "passed",
+      "binary_bytes": 765392,
+      "binary_sha256": "03b55c18c6a09276f4b3eb37173b283d480f3877aafc9900ef878eae95e045df",
+      "config_sha256": "19173561b5183e552452ee4cac35fdddff49d70db207728b46d4ff41d8da19f2"
+    }
+  },
+  "host_checks": {
+    "command": "python3 tests/test_hw123_pipeline.py",
+    "result": "candidate, legacy bench, legacy board passed with C11 warnings-as-errors and UBSan",
+    "scope": "Actual processing function with instrumented stubs: six signed faces, quantization/extrema, scalar bypass, gyro-bias subtraction, axis mapping, call ordering; zero-payload helper and rejection source ordering. Not actual filtering, scheduler, gyro convergence or sensor hardware."
+  },
+  "elf_check": {
+    "present": [
+      "imuBenchInit",
+      "sensfusion6UpdateQ",
+      "sensorsTask"
+    ],
+    "absent": [
+      "motorsInit",
+      "stabilizerInit",
+      "controllerInit",
+      "ledc_timer_config",
+      "accScale",
+      "accScaleSum"
+    ],
+    "note": "Processing helper may be inlined; symbol absence alone is not used to infer its execution."
+  },
+  "warnings": "Clean candidate build retains existing unused sound-symbol and i2cdev const-qualifier warnings. No build failures.",
+  "sources": {
+    "components/core/crazyflie/hal/interface/hw123_bench_candidate.h": "41a267b3be632d8fe2c99a67094dc2f22090b78b304e6771dfaca67292c95ed6",
+    "components/core/crazyflie/hal/interface/sensors_mpu6050_hm5883L_ms5611.h": "976a277963430cb04e0b5ef69f1ac051fe50373382a51e7b7bf280f567ce2fc6",
+    "components/core/crazyflie/hal/src/sensors_mpu6050_hm5883L_ms5611.c": "c4414afb936de5176139047fc1874620b4ad28edb09287946695e9ee06a3041c",
+    "components/core/crazyflie/modules/src/imu_bench.c": "19de70376af9096af22c8d72f3071c174f025f2fe3b989b84905565e28e3d529",
+    "main/Kconfig.projbuild": "661dcacb8398e6ae709c80696ff4bd38bef0737bdebd79522b905dddb9de2cd7",
+    "sdkconfig.defaults.hw123-candidate": "f5b272a14e0fa26f48e7281344c28c50cdcdaf16b64e423f4c6a97f5a5179a55",
+    "tests/test_hw123_pipeline.py": "ff499137726020a5650dd4e3269079cb0e44e027bc1e6c7ba60fa304ac93253e"
+  },
+  "evidence": {
+    "sdkconfig.imu-bench.snapshot": "a3f5c69bb01b6478201b31977e658b4a560e11e37a554b643c29cc4c2ea358ee",
+    "portable-build.log": "01448289d4593e94321953a10b6f6e23aa155b5b289c3146f4c6e9667f3f23e3",
+    "sdkconfig.hw123-candidate.snapshot": "1e35a399fe4b132e3960a21c3ee13702d931dffc41b59eaa9824e05231bc2efd",
+    "legacy-bench-build.log": "d789b7f37f89c4747e5471ffe24d0a01a29db57018d424bc3892a237cfe91ab1",
+    "candidate-final-build.log": "862a2c7e9d6084c2304b4224af0cec762361f3376d685cf450331bacc9f66756",
+    "sdkconfig.snapshot": "19173561b5183e552452ee4cac35fdddff49d70db207728b46d4ff41d8da19f2",
+    "candidate-clean-build.log": "e99a2fe764599837a805f35c4accd462f9d790cfb7805dbd474c2eb2f108133a"
+  }
+}

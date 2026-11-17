@@ -1,0 +1,4 @@
+{"label": "capture_start; intentional reset to capture startup", "utc": "2026-11-05T09:23:08.582745+00:00", "elapsed_s": 0.198, "latest_device_ms": null}
+{"label": "startup_checked; waiting for supported component-side-up baseline", "utc": "2026-11-05T09:23:24.151943+00:00", "elapsed_s": 15.767, "latest_device_ms": 15353}
+{"label": "STOP", "utc": "2026-11-05T09:25:09.456019+00:00", "elapsed_s": 121.071, "latest_device_ms": 60953}
+{"label": "capture_end", "utc": "2026-11-05T09:25:09.456153+00:00", "elapsed_s": 121.071, "latest_device_ms": 60953}

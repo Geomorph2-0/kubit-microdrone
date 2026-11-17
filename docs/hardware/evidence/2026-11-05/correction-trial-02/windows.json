@@ -1,0 +1,10 @@
+[
+  {"label": "baseline_component_up_+Z", "start_ms": 13000, "end_ms": 43000},
+  {"label": "component_down_-Z", "start_ms": 129200, "end_ms": 139200},
+  {"label": "header_up_+X", "start_ms": 220800, "end_ms": 230800},
+  {"label": "header_down_-X_first_noisy", "start_ms": 310200, "end_ms": 320200},
+  {"label": "first_remaining_edge_-Y", "start_ms": 420400, "end_ms": 430400},
+  {"label": "opposite_remaining_edge_+Y", "start_ms": 462500, "end_ms": 472500},
+  {"label": "header_down_-X_repeat", "start_ms": 533800, "end_ms": 543800},
+  {"label": "return_component_up_+Z", "start_ms": 588000, "end_ms": 618000}
+]

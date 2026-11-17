@@ -1,0 +1,1177 @@
+I (29) boot: ESP-IDF v5.5 2nd stage bootloader
+I (29) boot: compile time Nov  2 2026 17:40:11
+I (29) boot: Multicore bootloader
+I (30) boot: chip revision: v3.1
+I (33) boot.esp32: SPI Speed      : 40MHz
+I (37) boot.esp32: SPI Mode       : DIO                                                                                               I (40) boot.esp32: SPI Flash Size : 2MB
+I (44) boot: Enabling RNG early entropy source...
+I (49) boot: Partition Table:
+I (51) boot: ## Label            Usage          Type ST Offset   Length
+I (57) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (64) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+I (71) boot:  2 factory          factory app      00 00 00010000 00100000
+I (77) boot: End of partition table
+I (80) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=09638h ( 38456) map
+I (101) esp_image: segment 1: paddr=00019660 vaddr=3ff80000 size=00020h (    32) load
+I (101) esp_image: segment 2: paddr=00019688 vaddr=3ffb0000 size=02208h (  8712) load
+I (108) esp_image: segment 3: paddr=0001b898 vaddr=40080000 size=04780h ( 18304) load
+I (120) esp_image: segment 4: paddr=00020020 vaddr=400d0020 size=13d44h ( 81220) map
+I (148) esp_image: segment 5: paddr=00033d6c vaddr=40084780 size=089b0h ( 35248) load
+I (168) boot: Loaded app from partition at offset 0x10000                                                                             I (168) boot: Disabling RNG early entropy source...
+I (179) cpu_start: Multicore app
+I (187) cpu_start: Pro cpu start user code
+I (187) cpu_start: cpu freq: 160000000 Hz
+I (187) app_init: Application information:
+I (187) app_init: Project name:     kubit_mpu6050_check
+I (192) app_init: App version:      1
+I (195) app_init: Compile time:     Nov  2 2026 17:39:16
+I (200) app_init: ELF file SHA256:  16dd3032e...
+I (205) app_init: ESP-IDF:          v5.5
+I (208) efuse_init: Min chip rev:     v0.0
+I (212) efuse_init: Max chip rev:     v3.99
+I (216) efuse_init: Chip rev:         v3.1
+I (220) heap_init: Initializing. RAM available for dynamic allocation:
+I (227) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM
+I (232) heap_init: At 3FFB2A90 len 0002D570 (181 KiB): DRAM
+I (237) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM
+I (242) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM
+I (248) heap_init: At 4008D130 len 00012ED0 (75 KiB): IRAM
+I (254) spi_flash: detected chip: generic
+I (257) spi_flash: flash io: dio
+W (260) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.
+I (272) main_task: Started on CPU0
+I (282) main_task: Calling app_main()
+I (282) mpu_check: Kubit ESP32 sensor-only check; no motor outputs or Wi-Fi
+I (282) mpu_check: SDA=GPIO21 SCL=GPIO22, 100 kHz; INT is not used
+I (292) mpu_check: Found device at 0x68; WHO_AM_I=0x68 (MPU6050 expects 0x68)
+I (492) mpu_check: Readings at 5 Hz: acceleration in g; angular rate in degrees/second.
+I (492) mpu_check: Keep still first, then gently tilt. These readings are not calibrated.
+I (492) mpu_check: accel[g] x=+0.021 y=+0.114 z=-0.968 |a|=0.975  gyro[dps] x=-2.63 y=+0.09 z=+0.51
+I (702) mpu_check: accel[g] x=+0.031 y=+0.100 z=-0.967 |a|=0.972  gyro[dps] x=-5.65 y=-4.11 z=+0.63
+I (902) mpu_check: accel[g] x=+0.009 y=+0.106 z=-0.959 |a|=0.965  gyro[dps] x=-4.41 y=-1.55 z=-1.96
+I (1102) mpu_check: accel[g] x=+0.005 y=+0.098 z=-0.972 |a|=0.977  gyro[dps] x=-0.78 y=+2.25 z=-0.59
+I (1302) mpu_check: accel[g] x=+0.033 y=+0.087 z=-0.970 |a|=0.974  gyro[dps] x=-3.53 y=+0.67 z=-0.40
+I (1502) mpu_check: accel[g] x=+0.015 y=+0.069 z=-0.974 |a|=0.977  gyro[dps] x=-2.24 y=+2.18 z=+0.62
+I (1702) mpu_check: accel[g] x=+0.017 y=+0.081 z=-0.960 |a|=0.963  gyro[dps] x=-3.55 y=-3.76 z=-0.24
+I (1902) mpu_check: accel[g] x=+0.018 y=+0.056 z=-0.968 |a|=0.970  gyro[dps] x=-2.12 y=-0.43 z=+1.09
+I (2102) mpu_check: accel[g] x=+0.010 y=+0.055 z=-0.975 |a|=0.977  gyro[dps] x=-5.23 y=-2.18 z=+0.60
+I (2302) mpu_check: accel[g] x=-0.001 y=+0.051 z=-0.961 |a|=0.962  gyro[dps] x=-3.72 y=-2.21 z=+0.16
+I (2502) mpu_check: accel[g] x=+0.005 y=+0.037 z=-0.968 |a|=0.969  gyro[dps] x=-1.59 y=-0.50 z=+0.46
+I (2702) mpu_check: accel[g] x=-0.003 y=+0.038 z=-0.973 |a|=0.974  gyro[dps] x=-4.16 y=+0.66 z=+0.50
+I (2902) mpu_check: accel[g] x=-0.006 y=+0.044 z=-0.975 |a|=0.976  gyro[dps] x=-5.54 y=-1.31 z=+0.52
+I (3102) mpu_check: accel[g] x=-0.003 y=+0.046 z=-0.967 |a|=0.968  gyro[dps] x=-2.93 y=+0.27 z=+0.16
+I (3302) mpu_check: accel[g] x=-0.004 y=+0.039 z=-0.974 |a|=0.975  gyro[dps] x=-4.84 y=-0.32 z=-0.22
+I (3502) mpu_check: accel[g] x=-0.003 y=+0.036 z=-0.971 |a|=0.972  gyro[dps] x=-5.36 y=-0.82 z=-0.12
+I (3702) mpu_check: accel[g] x=-0.002 y=+0.035 z=-0.966 |a|=0.967  gyro[dps] x=-2.72 y=+1.46 z=-0.45
+I (3902) mpu_check: accel[g] x=-0.003 y=+0.037 z=-0.965 |a|=0.966  gyro[dps] x=-4.60 y=-0.08 z=-1.44
+I (4102) mpu_check: accel[g] x=+0.004 y=+0.033 z=-0.963 |a|=0.964  gyro[dps] x=-2.55 y=+1.24 z=+0.11
+I (4302) mpu_check: accel[g] x=-0.006 y=+0.032 z=-0.973 |a|=0.973  gyro[dps] x=-3.26 y=+1.08 z=-0.23
+I (4502) mpu_check: accel[g] x=-0.003 y=+0.029 z=-0.970 |a|=0.970  gyro[dps] x=-3.38 y=+0.74 z=-0.50
+I (4702) mpu_check: accel[g] x=-0.004 y=+0.020 z=-0.976 |a|=0.976  gyro[dps] x=-5.00 y=-0.31 z=+0.02
+I (4902) mpu_check: accel[g] x=+0.000 y=+0.030 z=-0.972 |a|=0.973  gyro[dps] x=-4.90 y=+0.37 z=-0.31
+I (5102) mpu_check: accel[g] x=-0.003 y=+0.021 z=-0.979 |a|=0.979  gyro[dps] x=-3.15 y=+1.11 z=-0.37
+I (5302) mpu_check: accel[g] x=-0.001 y=+0.031 z=-0.970 |a|=0.971  gyro[dps] x=-2.81 y=+1.08 z=-0.03
+I (5502) mpu_check: accel[g] x=-0.007 y=+0.027 z=-0.969 |a|=0.969  gyro[dps] x=-4.40 y=+0.87 z=-0.56
+I (5702) mpu_check: accel[g] x=-0.009 y=+0.029 z=-0.982 |a|=0.982  gyro[dps] x=-6.30 y=-1.14 z=-0.02
+I (5902) mpu_check: accel[g] x=+0.001 y=+0.029 z=-0.979 |a|=0.980  gyro[dps] x=-3.53 y=-0.49 z=-0.11
+I (6102) mpu_check: accel[g] x=-0.014 y=+0.021 z=-0.968 |a|=0.968  gyro[dps] x=-4.26 y=-0.27 z=+0.06
+I (6302) mpu_check: accel[g] x=-0.011 y=+0.028 z=-0.964 |a|=0.965  gyro[dps] x=-3.97 y=-0.37 z=+0.59
+I (6502) mpu_check: accel[g] x=-0.009 y=+0.015 z=-0.970 |a|=0.970  gyro[dps] x=-3.58 y=-0.63 z=+0.40
+I (6702) mpu_check: accel[g] x=-0.020 y=+0.025 z=-0.970 |a|=0.971  gyro[dps] x=-6.73 y=-0.91 z=-0.66
+I (6902) mpu_check: accel[g] x=-0.009 y=+0.018 z=-0.962 |a|=0.962  gyro[dps] x=-4.94 y=-0.09 z=+0.36
+I (7102) mpu_check: accel[g] x=-0.010 y=+0.012 z=-0.969 |a|=0.969  gyro[dps] x=-4.84 y=-1.04 z=+0.03
+I (7302) mpu_check: accel[g] x=-0.004 y=+0.012 z=-0.967 |a|=0.967  gyro[dps] x=-4.15 y=+0.17 z=-0.37
+I (7502) mpu_check: accel[g] x=-0.023 y=+0.017 z=-0.962 |a|=0.963  gyro[dps] x=-3.52 y=+0.46 z=-0.12
+I (7702) mpu_check: accel[g] x=-0.017 y=+0.017 z=-0.964 |a|=0.965  gyro[dps] x=-3.02 y=+0.91 z=-0.15
+I (7902) mpu_check: accel[g] x=-0.006 y=+0.012 z=-0.963 |a|=0.963  gyro[dps] x=-5.77 y=-1.33 z=-0.68
+I (8102) mpu_check: accel[g] x=-0.022 y=+0.013 z=-0.977 |a|=0.977  gyro[dps] x=-3.08 y=+1.04 z=+0.87
+I (8302) mpu_check: accel[g] x=-0.016 y=+0.012 z=-0.972 |a|=0.972  gyro[dps] x=-4.33 y=+0.51 z=-0.18
+I (8502) mpu_check: accel[g] x=-0.022 y=+0.018 z=-0.972 |a|=0.972  gyro[dps] x=-4.40 y=-0.74 z=-0.02
+I (8702) mpu_check: accel[g] x=-0.015 y=+0.013 z=-0.969 |a|=0.969  gyro[dps] x=-5.17 y=-0.55 z=+0.10
+I (8902) mpu_check: accel[g] x=-0.021 y=+0.009 z=-0.976 |a|=0.976  gyro[dps] x=-2.80 y=+0.97 z=-0.19
+I (9102) mpu_check: accel[g] x=-0.024 y=+0.012 z=-0.964 |a|=0.964  gyro[dps] x=-2.85 y=+0.65 z=-0.04
+I (9302) mpu_check: accel[g] x=-0.021 y=+0.008 z=-0.967 |a|=0.968  gyro[dps] x=-4.44 y=+1.04 z=-0.32
+I (9502) mpu_check: accel[g] x=-0.015 y=+0.014 z=-0.964 |a|=0.964  gyro[dps] x=-6.34 y=-1.36 z=+0.74
+I (9702) mpu_check: accel[g] x=-0.016 y=+0.012 z=-0.970 |a|=0.970  gyro[dps] x=-5.85 y=-0.29 z=+0.05
+I (9902) mpu_check: accel[g] x=-0.013 y=+0.014 z=-0.968 |a|=0.968  gyro[dps] x=-4.48 y=-0.03 z=-0.48
+I (10102) mpu_check: accel[g] x=-0.024 y=+0.020 z=-0.970 |a|=0.970  gyro[dps] x=-3.42 y=-0.08 z=+0.49
+I (10302) mpu_check: accel[g] x=-0.021 y=+0.010 z=-0.974 |a|=0.975  gyro[dps] x=-4.75 y=-0.96 z=+0.02
+I (10502) mpu_check: accel[g] x=-0.022 y=+0.019 z=-0.978 |a|=0.978  gyro[dps] x=-4.49 y=-0.39 z=+0.55
+I (10702) mpu_check: accel[g] x=-0.023 y=+0.018 z=-0.965 |a|=0.966  gyro[dps] x=-4.05 y=+0.10 z=-1.19
+I (10902) mpu_check: accel[g] x=-0.017 y=+0.015 z=-0.968 |a|=0.969  gyro[dps] x=-4.86 y=-0.41 z=+0.66
+I (11102) mpu_check: accel[g] x=-0.016 y=+0.013 z=-0.967 |a|=0.968  gyro[dps] x=-4.40 y=-0.08 z=+0.13
+I (11302) mpu_check: accel[g] x=-0.020 y=+0.007 z=-0.967 |a|=0.967  gyro[dps] x=-4.05 y=+0.52 z=+0.48
+I (11502) mpu_check: accel[g] x=-0.025 y=+0.011 z=-0.967 |a|=0.967  gyro[dps] x=-6.22 y=-0.12 z=+0.21
+I (11702) mpu_check: accel[g] x=-0.022 y=+0.019 z=-0.979 |a|=0.979  gyro[dps] x=-6.34 y=-0.48 z=+0.75
+I (11902) mpu_check: accel[g] x=-0.013 y=+0.011 z=-0.984 |a|=0.985  gyro[dps] x=-5.07 y=-0.14 z=-0.09
+I (12102) mpu_check: accel[g] x=-0.022 y=+0.016 z=-0.977 |a|=0.978  gyro[dps] x=-5.76 y=-0.93 z=+0.20
+I (12302) mpu_check: accel[g] x=-0.019 y=+0.016 z=-0.977 |a|=0.977  gyro[dps] x=-3.68 y=+0.32 z=-0.10
+I (12502) mpu_check: accel[g] x=-0.020 y=+0.014 z=-0.964 |a|=0.964  gyro[dps] x=-4.59 y=+0.26 z=-0.23
+I (12702) mpu_check: accel[g] x=-0.024 y=+0.019 z=-0.961 |a|=0.962  gyro[dps] x=-4.44 y=-0.60 z=+0.37
+I (12902) mpu_check: accel[g] x=-0.025 y=+0.019 z=-0.966 |a|=0.966  gyro[dps] x=-5.89 y=-0.66 z=+0.24
+I (13102) mpu_check: accel[g] x=-0.017 y=+0.016 z=-0.970 |a|=0.971  gyro[dps] x=-5.26 y=-0.40 z=-0.27
+I (13302) mpu_check: accel[g] x=-0.022 y=+0.016 z=-0.959 |a|=0.960  gyro[dps] x=-4.39 y=+0.34 z=-0.43
+I (13502) mpu_check: accel[g] x=-0.021 y=+0.026 z=-0.963 |a|=0.963  gyro[dps] x=-4.25 y=-0.88 z=-0.22
+I (13702) mpu_check: accel[g] x=-0.029 y=+0.020 z=-0.959 |a|=0.960  gyro[dps] x=-4.38 y=-0.83 z=-1.08
+I (13902) mpu_check: accel[g] x=-0.015 y=+0.000 z=-0.965 |a|=0.966  gyro[dps] x=-5.72 y=-0.97 z=+0.89
+I (14102) mpu_check: accel[g] x=-0.024 y=+0.019 z=-0.973 |a|=0.973  gyro[dps] x=-6.11 y=-1.08 z=+0.14
+I (14302) mpu_check: accel[g] x=-0.035 y=+0.012 z=-0.985 |a|=0.986  gyro[dps] x=-4.62 y=-0.86 z=+0.25
+I (14502) mpu_check: accel[g] x=-0.022 y=+0.015 z=-0.964 |a|=0.965  gyro[dps] x=-4.76 y=+0.32 z=-0.31
+I (14702) mpu_check: accel[g] x=-0.019 y=+0.006 z=-0.972 |a|=0.972  gyro[dps] x=-5.12 y=+0.50 z=+0.00
+I (14902) mpu_check: accel[g] x=-0.030 y=+0.010 z=-0.973 |a|=0.974  gyro[dps] x=-3.78 y=+0.81 z=-0.69
+I (15102) mpu_check: accel[g] x=-0.024 y=+0.024 z=-0.962 |a|=0.963  gyro[dps] x=-5.23 y=+0.76 z=+0.00
+I (15302) mpu_check: accel[g] x=-0.015 y=+0.016 z=-0.960 |a|=0.960  gyro[dps] x=-5.85 y=-0.77 z=-0.32
+I (15502) mpu_check: accel[g] x=-0.012 y=-0.004 z=-0.974 |a|=0.974  gyro[dps] x=-4.23 y=-0.53 z=+1.79
+I (15702) mpu_check: accel[g] x=-0.043 y=+0.017 z=-0.971 |a|=0.972  gyro[dps] x=-4.49 y=-0.69 z=+0.53
+I (15902) mpu_check: accel[g] x=-0.037 y=+0.015 z=-0.963 |a|=0.964  gyro[dps] x=-5.02 y=+0.44 z=-0.60
+I (16102) mpu_check: accel[g] x=-0.033 y=+0.012 z=-0.976 |a|=0.977  gyro[dps] x=-3.44 y=-0.63 z=+0.82
+I (16302) mpu_check: accel[g] x=-0.034 y=+0.021 z=-0.982 |a|=0.983  gyro[dps] x=-3.83 y=+0.02 z=-0.23
+I (16502) mpu_check: accel[g] x=-0.030 y=+0.015 z=-0.974 |a|=0.975  gyro[dps] x=-5.08 y=-0.98 z=+0.71
+I (16702) mpu_check: accel[g] x=-0.032 y=+0.017 z=-0.974 |a|=0.975  gyro[dps] x=-6.01 y=-0.51 z=-0.02
+I (16902) mpu_check: accel[g] x=-0.052 y=+0.033 z=-0.966 |a|=0.968  gyro[dps] x=-3.76 y=-0.15 z=+1.56
+I (17102) mpu_check: accel[g] x=-0.037 y=+0.001 z=-0.967 |a|=0.968  gyro[dps] x=-6.31 y=-1.44 z=-3.25
+I (17302) mpu_check: accel[g] x=+0.006 y=-0.008 z=-0.961 |a|=0.961  gyro[dps] x=-3.69 y=+2.27 z=+2.48
+I (17502) mpu_check: accel[g] x=-0.056 y=+0.041 z=-0.976 |a|=0.979  gyro[dps] x=-5.81 y=+1.05 z=+1.36
+I (17702) mpu_check: accel[g] x=-0.025 y=+0.004 z=-0.979 |a|=0.979  gyro[dps] x=-5.17 y=-0.69 z=-0.27
+I (17902) mpu_check: accel[g] x=-0.031 y=+0.011 z=-0.969 |a|=0.970  gyro[dps] x=-2.83 y=-0.25 z=+1.31
+I (18102) mpu_check: accel[g] x=-0.028 y=+0.015 z=-0.957 |a|=0.958  gyro[dps] x=-4.72 y=+0.66 z=+0.15
+I (18302) mpu_check: accel[g] x=-0.031 y=+0.013 z=-0.965 |a|=0.966  gyro[dps] x=-5.96 y=+0.38 z=-0.09
+I (18502) mpu_check: accel[g] x=-0.032 y=+0.017 z=-0.963 |a|=0.964  gyro[dps] x=-6.47 y=-0.18 z=+0.07
+I (18702) mpu_check: accel[g] x=-0.032 y=+0.020 z=-0.966 |a|=0.967  gyro[dps] x=-5.16 y=+0.16 z=-0.56
+I (18902) mpu_check: accel[g] x=-0.017 y=+0.011 z=-0.964 |a|=0.964  gyro[dps] x=-3.59 y=+1.72 z=+0.02
+I (19102) mpu_check: accel[g] x=-0.021 y=+0.015 z=-0.960 |a|=0.960  gyro[dps] x=-3.67 y=+1.76 z=+0.33
+I (19302) mpu_check: accel[g] x=-0.022 y=-0.013 z=-0.998 |a|=0.998  gyro[dps] x=-12.67 y=-3.95 z=+3.53
+I (19502) mpu_check: accel[g] x=+0.002 y=-0.003 z=-0.985 |a|=0.985  gyro[dps] x=+6.23 y=+7.20 z=-2.99
+I (19702) mpu_check: accel[g] x=+0.005 y=-0.012 z=-0.960 |a|=0.960  gyro[dps] x=+1.27 y=+4.66 z=-1.06
+I (19902) mpu_check: accel[g] x=+0.030 y=-0.017 z=-0.965 |a|=0.966  gyro[dps] x=-3.60 y=+17.18 z=+0.67
+I (20102) mpu_check: accel[g] x=+0.181 y=-0.031 z=-1.026 |a|=1.042  gyro[dps] x=+41.82 y=+22.33 z=+31.82
+I (20302) mpu_check: accel[g] x=+0.542 y=-0.052 z=-1.005 |a|=1.143  gyro[dps] x=-27.47 y=+55.94 z=+13.89
+I (20502) mpu_check: accel[g] x=+0.715 y=-0.056 z=-0.722 |a|=1.017  gyro[dps] x=-16.79 y=+97.90 z=+10.31
+I (20702) mpu_check: accel[g] x=+0.987 y=+0.009 z=-0.255 |a|=1.019  gyro[dps] x=-11.92 y=+119.33 z=-20.85
+I (20902) mpu_check: accel[g] x=+1.100 y=+0.078 z=+0.413 |a|=1.178  gyro[dps] x=-2.34 y=+139.00 z=-7.42
+I (21102) mpu_check: accel[g] x=+0.776 y=+0.073 z=+0.688 |a|=1.039  gyro[dps] x=+6.13 y=+141.33 z=-33.86
+I (21302) mpu_check: accel[g] x=+0.503 y=+0.145 z=+0.716 |a|=0.887  gyro[dps] x=-11.49 y=+62.34 z=-13.86
+I (21502) mpu_check: accel[g] x=+0.556 y=+0.187 z=+0.944 |a|=1.111  gyro[dps] x=-11.63 y=+39.27 z=-5.41
+I (21702) mpu_check: accel[g] x=+0.402 y=+0.177 z=+0.903 |a|=1.005  gyro[dps] x=-17.21 y=+35.55 z=+21.53
+I (21902) mpu_check: accel[g] x=+0.021 y=+0.128 z=+1.244 |a|=1.250  gyro[dps] x=+30.64 y=+180.56 z=+8.44
+I (22102) mpu_check: accel[g] x=+0.236 y=+0.171 z=+0.977 |a|=1.020  gyro[dps] x=-15.77 y=-16.82 z=+6.95
+I (22302) mpu_check: accel[g] x=+0.053 y=+0.129 z=+1.199 |a|=1.207  gyro[dps] x=-13.63 y=-25.92 z=+0.40
+I (22502) mpu_check: accel[g] x=+0.108 y=+0.072 z=+1.115 |a|=1.123  gyro[dps] x=-3.31 y=+19.15 z=+6.25
+I (22702) mpu_check: accel[g] x=+0.059 y=+0.088 z=+1.048 |a|=1.053  gyro[dps] x=-11.21 y=+8.55 z=-0.82
+I (22902) mpu_check: accel[g] x=+0.021 y=+0.071 z=+1.110 |a|=1.113  gyro[dps] x=-14.18 y=+0.69 z=-1.46
+I (23102) mpu_check: accel[g] x=+0.013 y=+0.070 z=+1.038 |a|=1.041  gyro[dps] x=-11.70 y=+1.31 z=+1.10
+I (23302) mpu_check: accel[g] x=+0.012 y=+0.043 z=+1.009 |a|=1.010  gyro[dps] x=-21.91 y=+4.13 z=-0.57
+I (23502) mpu_check: accel[g] x=+0.016 y=-0.019 z=+1.078 |a|=1.079  gyro[dps] x=-3.18 y=+4.85 z=+0.05
+I (23702) mpu_check: accel[g] x=+0.020 y=-0.018 z=+1.079 |a|=1.079  gyro[dps] x=-4.68 y=-0.11 z=-0.08
+I (23902) mpu_check: accel[g] x=+0.019 y=-0.020 z=+1.078 |a|=1.079  gyro[dps] x=-4.69 y=-0.11 z=-0.04
+I (24102) mpu_check: accel[g] x=+0.019 y=-0.016 z=+1.075 |a|=1.075  gyro[dps] x=-4.67 y=-0.04 z=-0.04
+I (24302) mpu_check: accel[g] x=+0.016 y=-0.020 z=+1.074 |a|=1.075  gyro[dps] x=-4.60 y=-0.05 z=-0.08
+I (24502) mpu_check: accel[g] x=+0.022 y=-0.016 z=+1.071 |a|=1.072  gyro[dps] x=-4.66 y=-0.05 z=-0.04
+I (24702) mpu_check: accel[g] x=+0.023 y=-0.017 z=+1.075 |a|=1.076  gyro[dps] x=-4.63 y=-0.01 z=-0.05
+I (24902) mpu_check: accel[g] x=+0.015 y=-0.020 z=+1.073 |a|=1.074  gyro[dps] x=-4.65 y=-0.04 z=-0.02
+I (25102) mpu_check: accel[g] x=+0.019 y=-0.020 z=+1.073 |a|=1.074  gyro[dps] x=-4.63 y=-0.05 z=-0.05
+I (25302) mpu_check: accel[g] x=+0.018 y=-0.018 z=+1.073 |a|=1.074  gyro[dps] x=-4.63 y=-0.05 z=-0.03
+I (25502) mpu_check: accel[g] x=+0.016 y=-0.018 z=+1.074 |a|=1.074  gyro[dps] x=-4.61 y=+0.02 z=-0.01
+I (25702) mpu_check: accel[g] x=+0.017 y=-0.020 z=+1.073 |a|=1.073  gyro[dps] x=-4.60 y=+0.02 z=+0.01
+I (25902) mpu_check: accel[g] x=+0.020 y=-0.017 z=+1.076 |a|=1.076  gyro[dps] x=-4.60 y=+0.01 z=+0.02
+I (26102) mpu_check: accel[g] x=+0.016 y=-0.019 z=+1.072 |a|=1.072  gyro[dps] x=-4.66 y=-0.02 z=-0.02
+I (26302) mpu_check: accel[g] x=+0.016 y=-0.019 z=+1.074 |a|=1.074  gyro[dps] x=-4.61 y=+0.02 z=+0.02
+I (26502) mpu_check: accel[g] x=+0.016 y=-0.018 z=+1.079 |a|=1.079  gyro[dps] x=-4.63 y=-0.01 z=+0.01
+I (26702) mpu_check: accel[g] x=+0.016 y=-0.020 z=+1.074 |a|=1.074  gyro[dps] x=-4.60 y=+0.00 z=+0.00
+I (26902) mpu_check: accel[g] x=+0.016 y=-0.017 z=+1.072 |a|=1.072  gyro[dps] x=-4.60 y=+0.03 z=-0.03
+I (27102) mpu_check: accel[g] x=+0.016 y=-0.015 z=+1.076 |a|=1.077  gyro[dps] x=-4.62 y=+0.04 z=-0.04
+I (27302) mpu_check: accel[g] x=+0.016 y=-0.016 z=+1.072 |a|=1.073  gyro[dps] x=-4.58 y=-0.05 z=-0.02
+I (27502) mpu_check: accel[g] x=+0.020 y=-0.018 z=+1.073 |a|=1.074  gyro[dps] x=-4.66 y=-0.06 z=+0.02
+I (27702) mpu_check: accel[g] x=+0.017 y=-0.020 z=+1.073 |a|=1.073  gyro[dps] x=-4.63 y=-0.03 z=-0.02
+I (27902) mpu_check: accel[g] x=+0.016 y=-0.016 z=+1.073 |a|=1.073  gyro[dps] x=-4.63 y=-0.02 z=+0.03
+I (28102) mpu_check: accel[g] x=+0.018 y=-0.016 z=+1.076 |a|=1.076  gyro[dps] x=-4.60 y=-0.03 z=+0.01
+I (28302) mpu_check: accel[g] x=+0.015 y=-0.017 z=+1.076 |a|=1.076  gyro[dps] x=-4.68 y=-0.08 z=+0.03
+I (28502) mpu_check: accel[g] x=+0.018 y=-0.019 z=+1.078 |a|=1.079  gyro[dps] x=-4.64 y=-0.05 z=+0.02
+I (28702) mpu_check: accel[g] x=+0.015 y=-0.019 z=+1.078 |a|=1.078  gyro[dps] x=-4.61 y=-0.03 z=-0.05
+I (28902) mpu_check: accel[g] x=+0.018 y=-0.016 z=+1.073 |a|=1.073  gyro[dps] x=-4.63 y=-0.02 z=+0.02
+I (29102) mpu_check: accel[g] x=+0.018 y=-0.015 z=+1.075 |a|=1.075  gyro[dps] x=-4.66 y=+0.00 z=-0.06
+I (29302) mpu_check: accel[g] x=+0.017 y=-0.020 z=+1.076 |a|=1.076  gyro[dps] x=-4.57 y=-0.03 z=-0.06
+I (29502) mpu_check: accel[g] x=+0.018 y=-0.017 z=+1.076 |a|=1.076  gyro[dps] x=-4.63 y=-0.04 z=+0.01
+I (29702) mpu_check: accel[g] x=+0.016 y=-0.016 z=+1.073 |a|=1.074  gyro[dps] x=-4.61 y=+0.05 z=-0.02
+I (29902) mpu_check: accel[g] x=+0.021 y=-0.016 z=+1.075 |a|=1.075  gyro[dps] x=-4.65 y=-0.06 z=-0.04
+I (30102) mpu_check: accel[g] x=+0.020 y=-0.018 z=+1.076 |a|=1.076  gyro[dps] x=-4.61 y=-0.06 z=+0.02
+I (30302) mpu_check: accel[g] x=+0.018 y=-0.017 z=+1.075 |a|=1.075  gyro[dps] x=-4.66 y=-0.02 z=+0.01
+I (30502) mpu_check: accel[g] x=+0.018 y=-0.019 z=+1.073 |a|=1.073  gyro[dps] x=-4.61 y=-0.06 z=-0.02
+I (30702) mpu_check: accel[g] x=+0.019 y=-0.019 z=+1.074 |a|=1.074  gyro[dps] x=-4.67 y=-0.01 z=+0.00
+I (30902) mpu_check: accel[g] x=+0.020 y=-0.017 z=+1.075 |a|=1.076  gyro[dps] x=-4.60 y=-0.01 z=+0.00
+I (31102) mpu_check: accel[g] x=+0.017 y=-0.017 z=+1.074 |a|=1.074  gyro[dps] x=-4.61 y=+0.00 z=-0.01
+I (31302) mpu_check: accel[g] x=+0.017 y=-0.016 z=+1.072 |a|=1.073  gyro[dps] x=-4.63 y=-0.05 z=-0.02
+I (31502) mpu_check: accel[g] x=+0.017 y=-0.020 z=+1.078 |a|=1.078  gyro[dps] x=-4.57 y=-0.02 z=-0.02
+I (31702) mpu_check: accel[g] x=+0.018 y=-0.016 z=+1.073 |a|=1.073  gyro[dps] x=-4.62 y=+0.03 z=+0.02
+I (31902) mpu_check: accel[g] x=+0.019 y=-0.017 z=+1.072 |a|=1.073  gyro[dps] x=-4.67 y=-0.02 z=-0.04
+I (32102) mpu_check: accel[g] x=+0.016 y=-0.016 z=+1.074 |a|=1.075  gyro[dps] x=-4.60 y=-0.02 z=+0.00
+I (32302) mpu_check: accel[g] x=+0.018 y=-0.018 z=+1.076 |a|=1.076  gyro[dps] x=-4.60 y=-0.05 z=-0.01
+I (32502) mpu_check: accel[g] x=+0.019 y=-0.017 z=+1.074 |a|=1.074  gyro[dps] x=-4.60 y=-0.01 z=-0.03
+I (32702) mpu_check: accel[g] x=+0.015 y=-0.017 z=+1.074 |a|=1.075  gyro[dps] x=-4.65 y=+0.05 z=-0.04
+I (32902) mpu_check: accel[g] x=+0.018 y=-0.019 z=+1.074 |a|=1.074  gyro[dps] x=-4.60 y=-0.09 z=-0.10
+I (33102) mpu_check: accel[g] x=+0.015 y=-0.016 z=+1.071 |a|=1.072  gyro[dps] x=-4.62 y=+0.05 z=-0.04
+I (33302) mpu_check: accel[g] x=+0.019 y=-0.019 z=+1.074 |a|=1.074  gyro[dps] x=-4.64 y=-0.10 z=+0.01
+I (33502) mpu_check: accel[g] x=+0.018 y=-0.019 z=+1.078 |a|=1.079  gyro[dps] x=-4.64 y=-0.06 z=-0.08
+I (33702) mpu_check: accel[g] x=+0.016 y=-0.016 z=+1.076 |a|=1.076  gyro[dps] x=-4.64 y=+0.02 z=-0.01
+I (33902) mpu_check: accel[g] x=+0.015 y=-0.017 z=+1.074 |a|=1.074  gyro[dps] x=-4.56 y=-0.05 z=+0.01
+I (34102) mpu_check: accel[g] x=+0.020 y=-0.015 z=+1.071 |a|=1.071  gyro[dps] x=-4.63 y=+0.00 z=+0.02
+I (34302) mpu_check: accel[g] x=+0.019 y=-0.016 z=+1.074 |a|=1.075  gyro[dps] x=-4.68 y=-0.02 z=-0.01
+I (34502) mpu_check: accel[g] x=+0.018 y=-0.017 z=+1.074 |a|=1.074  gyro[dps] x=-4.59 y=-0.11 z=-0.03
+I (34702) mpu_check: accel[g] x=+0.019 y=-0.015 z=+1.074 |a|=1.074  gyro[dps] x=-4.64 y=-0.04 z=+0.02
+I (34902) mpu_check: accel[g] x=+0.017 y=-0.019 z=+1.070 |a|=1.071  gyro[dps] x=-4.65 y=-0.07 z=-0.04
+I (35102) mpu_check: accel[g] x=+0.017 y=-0.014 z=+1.076 |a|=1.077  gyro[dps] x=-4.63 y=+0.00 z=+0.03
+I (35302) mpu_check: accel[g] x=+0.014 y=-0.018 z=+1.070 |a|=1.070  gyro[dps] x=-4.64 y=-0.04 z=-0.04
+I (35502) mpu_check: accel[g] x=+0.018 y=-0.015 z=+1.072 |a|=1.073  gyro[dps] x=-4.62 y=-0.03 z=-0.04
+I (35702) mpu_check: accel[g] x=+0.017 y=-0.016 z=+1.071 |a|=1.072  gyro[dps] x=-4.62 y=-0.05 z=-0.04
+I (35902) mpu_check: accel[g] x=+0.017 y=-0.015 z=+1.074 |a|=1.074  gyro[dps] x=-4.62 y=-0.05 z=-0.01
+I (36102) mpu_check: accel[g] x=+0.015 y=-0.019 z=+1.073 |a|=1.074  gyro[dps] x=-4.64 y=-0.01 z=-0.02
+I (36302) mpu_check: accel[g] x=+0.017 y=-0.016 z=+1.077 |a|=1.077  gyro[dps] x=-4.66 y=+0.03 z=-0.01
+I (36502) mpu_check: accel[g] x=+0.017 y=-0.018 z=+1.079 |a|=1.079  gyro[dps] x=-4.56 y=-0.08 z=+0.05
+I (36702) mpu_check: accel[g] x=+0.014 y=-0.018 z=+1.073 |a|=1.073  gyro[dps] x=-4.63 y=-0.04 z=-0.02
+I (36902) mpu_check: accel[g] x=+0.016 y=-0.019 z=+1.076 |a|=1.077  gyro[dps] x=-4.56 y=-0.02 z=-0.01
+I (37102) mpu_check: accel[g] x=+0.018 y=-0.019 z=+1.073 |a|=1.073  gyro[dps] x=-4.64 y=+0.02 z=-0.01
+I (37302) mpu_check: accel[g] x=+0.016 y=-0.021 z=+1.075 |a|=1.075  gyro[dps] x=-4.62 y=-0.01 z=+0.05
+I (37502) mpu_check: accel[g] x=+0.016 y=-0.019 z=+1.076 |a|=1.076  gyro[dps] x=-4.64 y=-0.07 z=-0.05
+I (37702) mpu_check: accel[g] x=+0.017 y=-0.017 z=+1.075 |a|=1.076  gyro[dps] x=-4.63 y=-0.04 z=+0.05
+I (37902) mpu_check: accel[g] x=+0.017 y=-0.016 z=+1.076 |a|=1.076  gyro[dps] x=-4.63 y=-0.02 z=+0.00
+I (38102) mpu_check: accel[g] x=+0.019 y=-0.016 z=+1.076 |a|=1.076  gyro[dps] x=-4.66 y=+0.02 z=-0.01
+I (38302) mpu_check: accel[g] x=+0.017 y=-0.016 z=+1.074 |a|=1.074  gyro[dps] x=-4.61 y=-0.06 z=+0.00
+I (38502) mpu_check: accel[g] x=+0.019 y=-0.014 z=+1.076 |a|=1.076  gyro[dps] x=-4.57 y=-0.03 z=-0.02
+I (38702) mpu_check: accel[g] x=+0.020 y=-0.018 z=+1.072 |a|=1.072  gyro[dps] x=-4.63 y=+0.04 z=-0.01
+I (38902) mpu_check: accel[g] x=+0.013 y=-0.014 z=+1.074 |a|=1.074  gyro[dps] x=-4.63 y=-0.01 z=-0.06
+I (39102) mpu_check: accel[g] x=+0.016 y=-0.018 z=+1.073 |a|=1.073  gyro[dps] x=-4.63 y=-0.07 z=+0.00
+I (39302) mpu_check: accel[g] x=+0.014 y=-0.017 z=+1.075 |a|=1.076  gyro[dps] x=-4.63 y=-0.05 z=-0.05
+I (39502) mpu_check: accel[g] x=+0.015 y=-0.018 z=+1.077 |a|=1.078  gyro[dps] x=-4.65 y=-0.01 z=-0.06
+I (39702) mpu_check: accel[g] x=+0.015 y=-0.020 z=+1.077 |a|=1.078  gyro[dps] x=-4.73 y=+0.00 z=-0.04
+I (39902) mpu_check: accel[g] x=+0.018 y=-0.019 z=+1.076 |a|=1.076  gyro[dps] x=-4.63 y=-0.01 z=+0.00
+I (40102) mpu_check: accel[g] x=+0.017 y=-0.021 z=+1.074 |a|=1.074  gyro[dps] x=-4.62 y=+0.02 z=+0.05
+I (40302) mpu_check: accel[g] x=+0.016 y=-0.019 z=+1.071 |a|=1.072  gyro[dps] x=-4.62 y=-0.03 z=+0.01
+I (40502) mpu_check: accel[g] x=+0.017 y=-0.016 z=+1.075 |a|=1.075  gyro[dps] x=-4.64 y=+0.02 z=-0.02
+I (40702) mpu_check: accel[g] x=+0.015 y=-0.016 z=+1.075 |a|=1.075  gyro[dps] x=-4.67 y=-0.08 z=-0.08
+I (40902) mpu_check: accel[g] x=+0.018 y=-0.017 z=+1.074 |a|=1.074  gyro[dps] x=-4.60 y=-0.01 z=+0.02
+I (41102) mpu_check: accel[g] x=+0.018 y=-0.016 z=+1.071 |a|=1.071  gyro[dps] x=-4.64 y=-0.02 z=-0.02
+I (41302) mpu_check: accel[g] x=+0.017 y=-0.016 z=+1.074 |a|=1.075  gyro[dps] x=-4.65 y=-0.02 z=-0.05
+I (41502) mpu_check: accel[g] x=+0.016 y=-0.018 z=+1.074 |a|=1.074  gyro[dps] x=-4.63 y=-0.03 z=-0.01
+I (41702) mpu_check: accel[g] x=+0.016 y=-0.015 z=+1.074 |a|=1.075  gyro[dps] x=-4.60 y=-0.04 z=+0.00
+I (41902) mpu_check: accel[g] x=+0.016 y=-0.020 z=+1.073 |a|=1.073  gyro[dps] x=-4.66 y=+0.00 z=+0.00
+I (42102) mpu_check: accel[g] x=+0.017 y=-0.020 z=+1.072 |a|=1.073  gyro[dps] x=-4.68 y=-0.06 z=-0.02
+I (42302) mpu_check: accel[g] x=+0.016 y=-0.018 z=+1.074 |a|=1.074  gyro[dps] x=-4.57 y=+0.05 z=-0.01
+I (42502) mpu_check: accel[g] x=+0.020 y=-0.017 z=+1.078 |a|=1.078  gyro[dps] x=-4.64 y=-0.03 z=-0.03
+I (42702) mpu_check: accel[g] x=+0.016 y=-0.016 z=+1.077 |a|=1.077  gyro[dps] x=-4.62 y=-0.06 z=+0.03
+I (42902) mpu_check: accel[g] x=+0.017 y=-0.018 z=+1.071 |a|=1.071  gyro[dps] x=-4.63 y=-0.06 z=+0.00
+I (43102) mpu_check: accel[g] x=+0.017 y=-0.015 z=+1.072 |a|=1.072  gyro[dps] x=-4.56 y=-0.01 z=-0.02
+I (43302) mpu_check: accel[g] x=+0.016 y=-0.016 z=+1.078 |a|=1.078  gyro[dps] x=-4.65 y=+0.03 z=+0.02
+I (43502) mpu_check: accel[g] x=+0.016 y=-0.016 z=+1.076 |a|=1.077  gyro[dps] x=-4.60 y=-0.02 z=+0.00
+I (43702) mpu_check: accel[g] x=+0.017 y=-0.017 z=+1.075 |a|=1.075  gyro[dps] x=-4.66 y=-0.08 z=+0.01
+I (43902) mpu_check: accel[g] x=+0.014 y=-0.017 z=+1.077 |a|=1.077  gyro[dps] x=-4.63 y=-0.02 z=-0.03
+I (44102) mpu_check: accel[g] x=+0.017 y=-0.017 z=+1.075 |a|=1.075  gyro[dps] x=-4.62 y=-0.07 z=-0.02
+I (44302) mpu_check: accel[g] x=+0.015 y=-0.016 z=+1.073 |a|=1.073  gyro[dps] x=-4.67 y=-0.02 z=-0.05
+I (44502) mpu_check: accel[g] x=+0.015 y=-0.019 z=+1.072 |a|=1.072  gyro[dps] x=-4.63 y=-0.06 z=+0.00
+I (44702) mpu_check: accel[g] x=+0.014 y=-0.018 z=+1.076 |a|=1.076  gyro[dps] x=-4.64 y=-0.01 z=+0.02
+I (44902) mpu_check: accel[g] x=+0.015 y=-0.019 z=+1.073 |a|=1.074  gyro[dps] x=-4.67 y=-0.10 z=-0.02
+I (45102) mpu_check: accel[g] x=+0.017 y=-0.019 z=+1.073 |a|=1.073  gyro[dps] x=-4.40 y=+0.91 z=-0.01
+I (45302) mpu_check: accel[g] x=+0.013 y=-0.018 z=+1.079 |a|=1.079  gyro[dps] x=-4.53 y=+0.69 z=-0.05
+I (45502) mpu_check: accel[g] x=+0.010 y=-0.016 z=+1.077 |a|=1.077  gyro[dps] x=-4.53 y=+1.92 z=+0.01
+I (45702) mpu_check: accel[g] x=-0.007 y=-0.012 z=+1.080 |a|=1.080  gyro[dps] x=-6.05 y=+17.61 z=-0.03
+I (45902) mpu_check: accel[g] x=-0.039 y=-0.020 z=+1.069 |a|=1.070  gyro[dps] x=-4.57 y=+3.04 z=-0.14
+I (46102) mpu_check: accel[g] x=-0.047 y=-0.021 z=+1.077 |a|=1.078  gyro[dps] x=-4.69 y=+8.91 z=-0.11
+I (46302) mpu_check: accel[g] x=-0.126 y=-0.021 z=+1.049 |a|=1.057  gyro[dps] x=-4.57 y=+17.47 z=-0.67
+I (46502) mpu_check: accel[g] x=-0.139 y=-0.022 z=+1.058 |a|=1.068  gyro[dps] x=-3.46 y=+15.02 z=-6.15
+I (46702) mpu_check: accel[g] x=-0.227 y=-0.014 z=+1.043 |a|=1.067  gyro[dps] x=-4.08 y=+25.98 z=-2.08
+I (46902) mpu_check: accel[g] x=-0.328 y=-0.014 z=+0.995 |a|=1.048  gyro[dps] x=-4.62 y=+34.89 z=+0.41
+I (47102) mpu_check: accel[g] x=-0.435 y=-0.015 z=+0.948 |a|=1.043  gyro[dps] x=-4.34 y=+29.98 z=+0.47
+I (47302) mpu_check: accel[g] x=-0.513 y=-0.015 z=+0.901 |a|=1.037  gyro[dps] x=-4.05 y=+38.10 z=+0.40
+I (47502) mpu_check: accel[g] x=-0.544 y=-0.014 z=+0.885 |a|=1.039  gyro[dps] x=-1.23 y=+25.68 z=-3.68
+I (47702) mpu_check: accel[g] x=-0.628 y=-0.013 z=+0.811 |a|=1.026  gyro[dps] x=-4.52 y=+16.33 z=+0.29
+I (47902) mpu_check: accel[g] x=-0.687 y=-0.005 z=+0.755 |a|=1.021  gyro[dps] x=-7.60 y=+34.68 z=+3.29
+I (48102) mpu_check: accel[g] x=-0.681 y=-0.009 z=+0.767 |a|=1.025  gyro[dps] x=-1.05 y=+14.91 z=-2.91
+I (48302) mpu_check: accel[g] x=-0.756 y=-0.010 z=+0.676 |a|=1.014  gyro[dps] x=-10.14 y=+24.99 z=+4.39
+I (48502) mpu_check: accel[g] x=-0.760 y=-0.022 z=+0.668 |a|=1.012  gyro[dps] x=-4.98 y=+12.76 z=+0.27
+I (48702) mpu_check: accel[g] x=-0.822 y=-0.019 z=+0.576 |a|=1.004  gyro[dps] x=-1.94 y=+23.72 z=-1.85
+I (48902) mpu_check: accel[g] x=-0.774 y=+0.015 z=+0.673 |a|=1.026  gyro[dps] x=+15.88 y=+14.93 z=-11.32
+I (49102) mpu_check: accel[g] x=-0.860 y=-0.016 z=+0.519 |a|=1.005  gyro[dps] x=-16.76 y=+48.67 z=+5.95
+I (49302) mpu_check: accel[g] x=-0.919 y=-0.012 z=+0.376 |a|=0.994  gyro[dps] x=-8.05 y=+17.18 z=+1.02
+I (49502) mpu_check: accel[g] x=-0.932 y=-0.010 z=+0.319 |a|=0.985  gyro[dps] x=-4.56 y=+12.02 z=+0.07
+I (49702) mpu_check: accel[g] x=-0.941 y=-0.010 z=+0.270 |a|=0.979  gyro[dps] x=-4.60 y=+10.75 z=+0.06
+I (49902) mpu_check: accel[g] x=-0.948 y=-0.008 z=+0.230 |a|=0.976  gyro[dps] x=-4.63 y=+11.09 z=+0.06
+I (50102) mpu_check: accel[g] x=-0.952 y=-0.006 z=+0.214 |a|=0.976  gyro[dps] x=-4.63 y=-0.17 z=-0.14
+I (50302) mpu_check: accel[g] x=-0.955 y=-0.007 z=+0.190 |a|=0.973  gyro[dps] x=-4.56 y=+11.29 z=+0.02
+I (50502) mpu_check: accel[g] x=-0.963 y=-0.009 z=+0.144 |a|=0.973  gyro[dps] x=-4.63 y=+9.64 z=-0.02
+I (50702) mpu_check: accel[g] x=-0.961 y=-0.007 z=+0.139 |a|=0.971  gyro[dps] x=-4.60 y=+1.87 z=-0.07
+I (50902) mpu_check: accel[g] x=-0.960 y=-0.007 z=+0.141 |a|=0.971  gyro[dps] x=-4.64 y=+4.56 z=+0.16
+I (51102) mpu_check: accel[g] x=-0.961 y=-0.007 z=+0.139 |a|=0.971  gyro[dps] x=-4.64 y=+1.61 z=-0.02
+I (51302) mpu_check: accel[g] x=-0.961 y=-0.001 z=+0.142 |a|=0.972  gyro[dps] x=-4.68 y=-5.95 z=+0.02
+I (51502) mpu_check: accel[g] x=-0.957 y=-0.005 z=+0.143 |a|=0.968  gyro[dps] x=-4.65 y=+3.24 z=-0.08
+I (51702) mpu_check: accel[g] x=-0.960 y=-0.006 z=+0.136 |a|=0.970  gyro[dps] x=-4.63 y=+6.96 z=+0.05
+I (51902) mpu_check: accel[g] x=-0.966 y=-0.003 z=+0.122 |a|=0.973  gyro[dps] x=-4.60 y=+1.95 z=+0.00
+I (52102) mpu_check: accel[g] x=-0.963 y=-0.007 z=+0.122 |a|=0.971  gyro[dps] x=-4.65 y=+0.37 z=+0.08
+I (52302) mpu_check: accel[g] x=-0.966 y=-0.006 z=+0.124 |a|=0.974  gyro[dps] x=-4.68 y=-0.60 z=-0.10
+I (52502) mpu_check: accel[g] x=-0.954 y=-0.007 z=+0.141 |a|=0.965  gyro[dps] x=-4.67 y=-3.46 z=+0.04
+I (52702) mpu_check: accel[g] x=-0.952 y=-0.005 z=+0.145 |a|=0.963  gyro[dps] x=-4.66 y=-0.44 z=+0.06
+I (52902) mpu_check: accel[g] x=-0.957 y=-0.004 z=+0.128 |a|=0.966  gyro[dps] x=-4.74 y=-0.58 z=+0.00
+I (53102) mpu_check: accel[g] x=-0.961 y=-0.005 z=+0.121 |a|=0.969  gyro[dps] x=-4.63 y=+1.97 z=-0.03
+I (53302) mpu_check: accel[g] x=-0.964 y=-0.010 z=+0.119 |a|=0.971  gyro[dps] x=-4.69 y=+4.91 z=+0.04
+I (53502) mpu_check: accel[g] x=-0.961 y=-0.006 z=+0.129 |a|=0.970  gyro[dps] x=-4.68 y=-1.20 z=-0.04
+I (53702) mpu_check: accel[g] x=-0.963 y=-0.007 z=+0.121 |a|=0.971  gyro[dps] x=-4.61 y=-4.36 z=-0.14
+I (53902) mpu_check: accel[g] x=-0.963 y=-0.007 z=+0.123 |a|=0.970  gyro[dps] x=-4.64 y=-1.40 z=-0.02
+I (54102) mpu_check: accel[g] x=-0.957 y=-0.003 z=+0.130 |a|=0.966  gyro[dps] x=-4.58 y=-2.36 z=-0.08
+I (54302) mpu_check: accel[g] x=-0.961 y=-0.001 z=+0.146 |a|=0.972  gyro[dps] x=-2.09 y=+0.47 z=-0.15
+I (54502) mpu_check: accel[g] x=-0.959 y=-0.005 z=+0.125 |a|=0.967  gyro[dps] x=-4.56 y=+2.03 z=-0.04
+I (54702) mpu_check: accel[g] x=-0.961 y=-0.010 z=+0.128 |a|=0.969  gyro[dps] x=-4.63 y=+2.22 z=+0.08
+I (54902) mpu_check: accel[g] x=-0.966 y=-0.007 z=+0.125 |a|=0.974  gyro[dps] x=-4.61 y=-2.98 z=-0.10
+I (55102) mpu_check: accel[g] x=-0.959 y=-0.007 z=+0.129 |a|=0.968  gyro[dps] x=-4.67 y=-0.50 z=-0.02
+I (55302) mpu_check: accel[g] x=-0.951 y=-0.006 z=+0.142 |a|=0.961  gyro[dps] x=-4.60 y=-5.34 z=-0.08
+I (55502) mpu_check: accel[g] x=-0.957 y=-0.010 z=+0.128 |a|=0.965  gyro[dps] x=-4.67 y=+2.82 z=-0.05
+I (55702) mpu_check: accel[g] x=-0.962 y=-0.006 z=+0.130 |a|=0.970  gyro[dps] x=-4.64 y=-1.82 z=-0.11
+I (55902) mpu_check: accel[g] x=-0.962 y=-0.008 z=+0.128 |a|=0.970  gyro[dps] x=-4.61 y=-1.28 z=+0.03
+I (56102) mpu_check: accel[g] x=-0.966 y=-0.007 z=+0.121 |a|=0.974  gyro[dps] x=-4.63 y=+4.80 z=+0.00
+I (56302) mpu_check: accel[g] x=-0.966 y=-0.009 z=+0.121 |a|=0.974  gyro[dps] x=-4.56 y=+1.98 z=+0.02
+I (56502) mpu_check: accel[g] x=-0.962 y=-0.010 z=+0.129 |a|=0.971  gyro[dps] x=-4.63 y=-1.67 z=-0.11
+I (56702) mpu_check: accel[g] x=-0.963 y=-0.003 z=+0.120 |a|=0.971  gyro[dps] x=-4.67 y=+1.03 z=+0.04
+I (56902) mpu_check: accel[g] x=-0.962 y=-0.009 z=+0.115 |a|=0.969  gyro[dps] x=-4.68 y=+2.09 z=+0.04
+I (57102) mpu_check: accel[g] x=-0.962 y=-0.007 z=+0.124 |a|=0.970  gyro[dps] x=-4.61 y=-0.72 z=+0.02
+I (57302) mpu_check: accel[g] x=-0.962 y=-0.007 z=+0.127 |a|=0.970  gyro[dps] x=-4.64 y=-3.89 z=-0.08
+I (57502) mpu_check: accel[g] x=-0.963 y=-0.007 z=+0.121 |a|=0.970  gyro[dps] x=-4.63 y=+0.92 z=-0.06
+I (57702) mpu_check: accel[g] x=-0.969 y=-0.005 z=+0.124 |a|=0.977  gyro[dps] x=-4.65 y=-0.88 z=-0.11
+I (57902) mpu_check: accel[g] x=-0.960 y=-0.007 z=+0.126 |a|=0.968  gyro[dps] x=-4.56 y=-1.38 z=-0.03
+I (58102) mpu_check: accel[g] x=-0.961 y=-0.010 z=+0.124 |a|=0.969  gyro[dps] x=-4.58 y=+0.96 z=-0.07
+I (58302) mpu_check: accel[g] x=-0.964 y=-0.006 z=+0.122 |a|=0.971  gyro[dps] x=-4.62 y=-2.29 z=-0.02
+I (58502) mpu_check: accel[g] x=-0.963 y=-0.007 z=+0.125 |a|=0.971  gyro[dps] x=-4.60 y=-2.00 z=-0.11
+I (58702) mpu_check: accel[g] x=-0.961 y=-0.005 z=+0.127 |a|=0.969  gyro[dps] x=-4.69 y=+1.04 z=+0.02
+I (58902) mpu_check: accel[g] x=-0.960 y=-0.007 z=+0.125 |a|=0.968  gyro[dps] x=-4.67 y=+1.21 z=+0.04
+I (59102) mpu_check: accel[g] x=-0.955 y=-0.003 z=+0.133 |a|=0.964  gyro[dps] x=-4.60 y=-1.69 z=-0.04
+I (59302) mpu_check: accel[g] x=-0.959 y=-0.006 z=+0.126 |a|=0.967  gyro[dps] x=-4.71 y=+0.50 z=+0.07
+I (59502) mpu_check: accel[g] x=-0.957 y=-0.007 z=+0.134 |a|=0.967  gyro[dps] x=-4.70 y=+0.24 z=+0.00
+I (59702) mpu_check: accel[g] x=-0.958 y=-0.007 z=+0.133 |a|=0.967  gyro[dps] x=-4.71 y=-3.25 z=-0.15
+I (59902) mpu_check: accel[g] x=-0.966 y=-0.011 z=+0.126 |a|=0.974  gyro[dps] x=-4.68 y=-0.27 z=-0.04
+I (60102) mpu_check: accel[g] x=-0.962 y=-0.006 z=+0.130 |a|=0.971  gyro[dps] x=-4.65 y=+1.31 z=+0.04
+I (60302) mpu_check: accel[g] x=-0.961 y=-0.007 z=+0.135 |a|=0.970  gyro[dps] x=-4.60 y=+1.05 z=+0.01
+I (60502) mpu_check: accel[g] x=-0.956 y=-0.010 z=+0.134 |a|=0.965  gyro[dps] x=-4.66 y=-2.47 z=-0.05
+I (60702) mpu_check: accel[g] x=-0.962 y=-0.004 z=+0.133 |a|=0.971  gyro[dps] x=-4.65 y=-2.10 z=-0.07
+I (60902) mpu_check: accel[g] x=-0.962 y=-0.008 z=+0.130 |a|=0.971  gyro[dps] x=-4.62 y=+0.59 z=+0.02
+I (61102) mpu_check: accel[g] x=-0.958 y=-0.007 z=+0.136 |a|=0.968  gyro[dps] x=-4.65 y=+1.33 z=+0.10
+I (61302) mpu_check: accel[g] x=-0.959 y=-0.008 z=+0.146 |a|=0.971  gyro[dps] x=-4.73 y=-2.00 z=-0.03
+I (61502) mpu_check: accel[g] x=-0.958 y=-0.006 z=+0.148 |a|=0.970  gyro[dps] x=-4.63 y=-0.78 z=-0.09
+I (61702) mpu_check: accel[g] x=-0.959 y=-0.005 z=+0.146 |a|=0.970  gyro[dps] x=-4.66 y=+1.18 z=+0.02
+I (61902) mpu_check: accel[g] x=-0.963 y=-0.009 z=+0.147 |a|=0.974  gyro[dps] x=-4.63 y=+0.60 z=-0.06
+I (62102) mpu_check: accel[g] x=-0.961 y=-0.005 z=+0.146 |a|=0.972  gyro[dps] x=-4.66 y=-0.21 z=-0.01
+I (62302) mpu_check: accel[g] x=-0.961 y=-0.007 z=+0.143 |a|=0.972  gyro[dps] x=-4.67 y=-0.12 z=+0.02
+I (62502) mpu_check: accel[g] x=-0.960 y=-0.008 z=+0.145 |a|=0.971  gyro[dps] x=-4.64 y=+1.73 z=+0.06
+I (62702) mpu_check: accel[g] x=-0.958 y=-0.010 z=+0.143 |a|=0.969  gyro[dps] x=-4.66 y=+0.80 z=+0.03
+I (62902) mpu_check: accel[g] x=-0.957 y=-0.006 z=+0.151 |a|=0.969  gyro[dps] x=-4.66 y=-0.67 z=-0.08
+I (63102) mpu_check: accel[g] x=-0.958 y=-0.005 z=+0.147 |a|=0.969  gyro[dps] x=-4.65 y=-1.64 z=-0.03
+I (63302) mpu_check: accel[g] x=-0.959 y=-0.007 z=+0.148 |a|=0.970  gyro[dps] x=-4.64 y=-0.98 z=-0.03
+I (63502) mpu_check: accel[g] x=-0.956 y=-0.007 z=+0.149 |a|=0.968  gyro[dps] x=-4.63 y=-0.97 z=-0.07
+I (63702) mpu_check: accel[g] x=-0.958 y=-0.006 z=+0.146 |a|=0.969  gyro[dps] x=-4.66 y=-1.42 z=-0.08
+I (63902) mpu_check: accel[g] x=-0.959 y=-0.003 z=+0.148 |a|=0.970  gyro[dps] x=-4.65 y=-1.14 z=-0.05
+I (64102) mpu_check: accel[g] x=-0.961 y=-0.008 z=+0.147 |a|=0.973  gyro[dps] x=-4.63 y=+1.43 z=-0.01
+I (64302) mpu_check: accel[g] x=-0.960 y=-0.011 z=+0.150 |a|=0.972  gyro[dps] x=-4.73 y=+1.15 z=-0.02
+I (64502) mpu_check: accel[g] x=-0.961 y=-0.005 z=+0.147 |a|=0.972  gyro[dps] x=-4.59 y=+0.28 z=+0.01
+I (64702) mpu_check: accel[g] x=-0.959 y=-0.008 z=+0.150 |a|=0.971  gyro[dps] x=-4.62 y=+1.14 z=+0.06
+I (64902) mpu_check: accel[g] x=-0.962 y=-0.008 z=+0.149 |a|=0.973  gyro[dps] x=-4.67 y=-1.40 z=-0.14
+I (65102) mpu_check: accel[g] x=-0.956 y=-0.008 z=+0.151 |a|=0.967  gyro[dps] x=-4.73 y=+0.21 z=+0.02
+I (65302) mpu_check: accel[g] x=-0.958 y=-0.009 z=+0.150 |a|=0.969  gyro[dps] x=-4.66 y=-0.69 z=+0.01
+I (65502) mpu_check: accel[g] x=-0.959 y=-0.007 z=+0.148 |a|=0.970  gyro[dps] x=-4.62 y=+0.92 z=+0.00
+I (65702) mpu_check: accel[g] x=-0.957 y=-0.004 z=+0.149 |a|=0.968  gyro[dps] x=-4.64 y=-1.59 z=-0.11
+I (65902) mpu_check: accel[g] x=-0.956 y=-0.007 z=+0.150 |a|=0.968  gyro[dps] x=-4.63 y=+0.88 z=-0.01
+I (66102) mpu_check: accel[g] x=-0.961 y=-0.007 z=+0.150 |a|=0.972  gyro[dps] x=-4.64 y=+0.00 z=-0.08
+I (66302) mpu_check: accel[g] x=-0.961 y=-0.005 z=+0.147 |a|=0.972  gyro[dps] x=-4.64 y=-0.56 z=+0.01
+I (66502) mpu_check: accel[g] x=-0.959 y=-0.005 z=+0.156 |a|=0.972  gyro[dps] x=-4.55 y=-0.75 z=-0.08
+I (66702) mpu_check: accel[g] x=-0.958 y=-0.006 z=+0.153 |a|=0.970  gyro[dps] x=-4.62 y=+0.35 z=-0.02
+I (66902) mpu_check: accel[g] x=-0.955 y=-0.010 z=+0.167 |a|=0.970  gyro[dps] x=-4.75 y=-6.27 z=-0.15
+I (67102) mpu_check: accel[g] x=-0.959 y=-0.008 z=+0.167 |a|=0.973  gyro[dps] x=-4.69 y=-6.08 z=-0.11
+I (67302) mpu_check: accel[g] x=-0.956 y=-0.002 z=+0.167 |a|=0.970  gyro[dps] x=-4.65 y=+2.50 z=+0.07
+I (67502) mpu_check: accel[g] x=-0.959 y=-0.010 z=+0.172 |a|=0.975  gyro[dps] x=-4.69 y=-5.87 z=-0.08
+I (67702) mpu_check: accel[g] x=-0.954 y=-0.007 z=+0.182 |a|=0.971  gyro[dps] x=-4.68 y=-13.41 z=-0.08
+I (67902) mpu_check: accel[g] x=-0.949 y=-0.033 z=+0.031 |a|=0.950  gyro[dps] x=-3.41 y=-37.32 z=-0.59
+I (68102) mpu_check: accel[g] x=-0.942 y=-0.014 z=+0.266 |a|=0.979  gyro[dps] x=-2.72 y=+4.28 z=-0.15
+I (68302) mpu_check: accel[g] x=-0.947 y=-0.010 z=+0.243 |a|=0.978  gyro[dps] x=-6.17 y=+2.82 z=+0.31
+I (68502) mpu_check: accel[g] x=-0.889 y=+0.028 z=+0.349 |a|=0.956  gyro[dps] x=-15.44 y=-59.49 z=+0.55
+I (68702) mpu_check: accel[g] x=-0.830 y=-0.021 z=+0.536 |a|=0.988  gyro[dps] x=-12.25 y=-48.19 z=+2.01
+I (68902) mpu_check: accel[g] x=-0.835 y=-0.014 z=+0.730 |a|=1.109  gyro[dps] x=+3.79 y=-83.90 z=+6.42
+I (69102) mpu_check: accel[g] x=-0.422 y=+0.036 z=+0.687 |a|=0.807  gyro[dps] x=+3.80 y=-142.66 z=-0.37
+I (69302) mpu_check: accel[g] x=-0.349 y=+0.059 z=+0.969 |a|=1.031  gyro[dps] x=-7.43 y=-36.45 z=-2.85
+I (69502) mpu_check: accel[g] x=-0.350 y=-0.040 z=+1.111 |a|=1.165  gyro[dps] x=-15.92 y=-61.71 z=-8.50
+I (69702) mpu_check: accel[g] x=+0.011 y=-0.021 z=+1.162 |a|=1.162  gyro[dps] x=-11.34 y=-9.82 z=-3.06
+I (69902) mpu_check: accel[g] x=+0.114 y=-0.033 z=+1.076 |a|=1.082  gyro[dps] x=-18.32 y=-67.06 z=-18.58
+I (70102) mpu_check: accel[g] x=+0.208 y=-0.081 z=+1.010 |a|=1.034  gyro[dps] x=-3.63 y=-33.15 z=-5.93
+I (70302) mpu_check: accel[g] x=+0.341 y=-0.041 z=+0.951 |a|=1.011  gyro[dps] x=-15.82 y=-52.23 z=+5.04
+I (70502) mpu_check: accel[g] x=+0.503 y=-0.069 z=+1.013 |a|=1.133  gyro[dps] x=-22.07 y=-80.75 z=-7.95
+I (70702) mpu_check: accel[g] x=+0.650 y=-0.047 z=+0.811 |a|=1.041  gyro[dps] x=-22.48 y=-13.40 z=-15.54
+I (70902) mpu_check: accel[g] x=+0.725 y=-0.102 z=+0.737 |a|=1.039  gyro[dps] x=+3.43 y=-48.73 z=-0.17
+I (71102) mpu_check: accel[g] x=+0.926 y=-0.027 z=+0.545 |a|=1.075  gyro[dps] x=-3.14 y=-93.82 z=+7.56
+I (71302) mpu_check: accel[g] x=+0.923 y=-0.091 z=+0.299 |a|=0.975  gyro[dps] x=+1.50 y=-36.89 z=-7.00
+I (71502) mpu_check: accel[g] x=+1.040 y=-0.009 z=+0.216 |a|=1.063  gyro[dps] x=+15.98 y=-58.16 z=-7.80
+I (71702) mpu_check: accel[g] x=+1.044 y=-0.029 z=+0.144 |a|=1.055  gyro[dps] x=-2.80 y=-8.15 z=-1.64
+I (71902) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (72102) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (72302) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (72502) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (72702) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (72902) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (73102) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (73302) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (73502) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (73702) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (73902) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (74102) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (74302) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (74502) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (74702) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (74902) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (75102) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (75302) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (75502) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (75702) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (75902) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (76102) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (76302) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (76502) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (76702) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (76902) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (77102) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (77302) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (77502) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (77702) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (77902) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (78102) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (78302) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (78502) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (78702) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (78902) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (79102) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (79302) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (79502) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (79702) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (79902) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (80102) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (80302) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (80502) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (80702) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (80902) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (81102) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (81302) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6380
+ho 0 tail 12 room 4
+load:0x40078000,len:15916
+load:0x40080400,len:3860
+--- 0x40080400: _invalid_pc_placeholder at /home/rbj/.espressif/v5.5/esp-idf/components/xtensa/xtensa_vectors.S:2235
+entry 0x40080638
+--- 0x40080638: call_start_cpu0 at /home/rbj/.espressif/v5.5/esp-idf/components/bootloader/subproject/main/bootloader_start.c:25
+I (29) boot: ESP-IDF v5.5 2nd stage bootloader
+I (29) boot: compile time Nov  2 2026 17:40:11
+I (29) boot: Multicore bootloader
+I (30) boot: chip revision: v3.1
+I (33) boot.esp32: SPI Speed      : 40MHz
+I (37) boot.esp32: SPI Mode       : DIO
+I (40) boot.esp32: SPI Flash Size : 2MB
+I (44) boot: Enabling RNG early entropy source...
+I (49) boot: Partition Table:
+I (51) boot: ## Label            Usage          Type ST Offset   Length
+I (57) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (64) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+I (71) boot:  2 factory          factory app      00 00 00010000 00100000
+I (77) boot: End of partition table
+I (80) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=09638h ( 38456) map
+I (101) esp_image: segment 1: paddr=00019660 vaddr=3ff80000 size=00020h (    32) load
+I (101) esp_image: segment 2: paddr=00019688 vaddr=3ffb0000 size=02208h (  8712) load
+I (108) esp_image: segment 3: paddr=0001b898 vaddr=40080000 size=04780h ( 18304) load
+I (120) esp_image: segment 4: paddr=00020020 vaddr=400d0020 size=13d44h ( 81220) map
+I (148) esp_image: segment 5: paddr=00033d6c vaddr=40084780 size=089b0h ( 35248) load
+I (168) boot: Loaded app from partition at offset 0x10000
+I (168) boot: Disabling RNG early entropy source...
+I (179) cpu_start: Multicore app
+I (187) cpu_start: Pro cpu start user code
+I (187) cpu_start: cpu freq: 160000000 Hz
+I (187) app_init: Application information:
+I (187) app_init: Project name:     kubit_mpu6050_check
+I (192) app_init: App version:      1
+I (195) app_init: Compile time:     Nov  2 2026 17:39:16
+I (200) app_init: ELF file SHA256:  16dd3032e...
+I (205) app_init: ESP-IDF:          v5.5
+I (208) efuse_init: Min chip rev:     v0.0
+I (212) efuse_init: Max chip rev:     v3.99
+I (216) efuse_init: Chip rev:         v3.1
+I (220) heap_init: Initializing. RAM available for dynamic allocation:
+I (227) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM
+I (232) heap_init: At 3FFB2A90 len 0002D570 (181 KiB): DRAM
+I (237) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM
+I (242) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM
+I (248) heap_init: At 4008D130 len 00012ED0 (75 KiB): IRAM
+I (254) spi_flash: detected chip: generic
+I (257) spi_flash: flash io: dio
+W (260) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.
+I (272) main_task: Started on CPU0
+I (282) main_task: Calling app_main()
+I (282) mpu_check: Kubit ESP32 sensor-only check; no motor outputs or Wi-Fi
+I (282) mpu_check: SDA=GPIO21 SCL=GPIO22, 100 kHz; INT is not used
+I (292) mpu_check: Found device at 0x68; WHO_AM_I=0x68 (MPU6050 expects 0x68)
+I (492) mpu_check: Readings at 5 Hz: acceleration in g; angular rate in degrees/second.
+I (492) mpu_check: Keep still first, then gently tilt. These readings are not calibrated.
+I (492) mpu_check: accel[g] x=-0.019 y=-0.016 z=+1.071 |a|=1.072  gyro[dps] x=-4.69 y=+0.01 z=-0.04
+I (702) mpu_check: accel[g] x=-0.024 y=-0.016 z=+1.074 |a|=1.074  gyro[dps] x=-4.66 y=-0.03 z=-0.02
+I (902) mpu_check: accel[g] x=-0.021 y=-0.018 z=+1.074 |a|=1.074  gyro[dps] x=-4.65 y=-0.04 z=-0.05
+I (1102) mpu_check: accel[g] x=-0.021 y=-0.019 z=+1.072 |a|=1.073  gyro[dps] x=-4.69 y=+0.00 z=-0.17
+I (1302) mpu_check: accel[g] x=-0.021 y=-0.017 z=+1.076 |a|=1.076  gyro[dps] x=-4.65 y=-0.05 z=+0.03
+I (1502) mpu_check: accel[g] x=-0.023 y=-0.022 z=+1.067 |a|=1.067  gyro[dps] x=-4.61 y=+0.56 z=-0.01
+I (1702) mpu_check: accel[g] x=-0.023 y=+0.002 z=+1.027 |a|=1.027  gyro[dps] x=-4.53 y=-3.32 z=-2.72
+I (1902) mpu_check: accel[g] x=+0.163 y=-0.026 z=+1.085 |a|=1.098  gyro[dps] x=-6.35 y=-64.35 z=-16.89
+I (2102) mpu_check: accel[g] x=+0.284 y=-0.013 z=+1.164 |a|=1.199  gyro[dps] x=-9.36 y=-62.74 z=-16.60
+I (2302) mpu_check: accel[g] x=+0.581 y=+0.004 z=+0.860 |a|=1.038  gyro[dps] x=-6.97 y=-56.50 z=-4.47
+I (2502) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (2702) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (2902) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (3102) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (3302) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (3502) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (3702) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (3902) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (4102) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (4302) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (4502) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (4702) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (4902) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (5102) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (5302) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (5502) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (5702) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (5902) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (6102) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (6302) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (6502) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (6702) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (6902) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6380
+ho 0 tail 12 room 4
+load:0x40078000,len:15916
+load:0x40080400,len:3860
+--- 0x40080400: _invalid_pc_placeholder at /home/rbj/.espressif/v5.5/esp-idf/components/xtensa/xtensa_vectors.S:2235
+entry 0x40080638
+--- 0x40080638: call_start_cpu0 at /home/rbj/.espressif/v5.5/esp-idf/components/bootloader/subproject/main/bootloader_start.c:25
+I (29) boot: ESP-IDF v5.5 2nd stage bootloader
+I (29) boot: compile time Nov  2 2026 17:40:11
+I (29) boot: Multicore bootloader
+I (30) boot: chip revision: v3.1
+I (33) boot.esp32: SPI Speed      : 40MHz
+I (37) boot.esp32: SPI Mode       : DIO
+I (40) boot.esp32: SPI Flash Size : 2MB
+I (44) boot: Enabling RNG early entropy source...
+I (49) boot: Partition Table:
+I (51) boot: ## Label            Usage          Type ST Offset   Length
+I (57) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (64) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+I (71) boot:  2 factory          factory app      00 00 00010000 00100000
+I (77) boot: End of partition table
+I (80) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=09638h ( 38456) map
+I (101) esp_image: segment 1: paddr=00019660 vaddr=3ff80000 size=00020h (    32) load
+I (101) esp_image: segment 2: paddr=00019688 vaddr=3ffb0000 size=02208h (  8712) load
+I (108) esp_image: segment 3: paddr=0001b898 vaddr=40080000 size=04780h ( 18304) load
+I (120) esp_image: segment 4: paddr=00020020 vaddr=400d0020 size=13d44h ( 81220) map
+I (148) esp_image: segment 5: paddr=00033d6c vaddr=40084780 size=089b0h ( 35248) load
+I (168) boot: Loaded app from partition at offset 0x10000
+I (168) boot: Disabling RNG early entropy source...
+I (179) cpu_start: Multicore app
+I (187) cpu_start: Pro cpu start user code
+I (187) cpu_start: cpu freq: 160000000 Hz
+I (187) app_init: Application information:
+I (187) app_init: Project name:     kubit_mpu6050_check
+I (192) app_init: App version:      1
+I (195) app_init: Compile time:     Nov  2 2026 17:39:16
+I (201) app_init: ELF file SHA256:  16dd3032e...
+I (205) app_init: ESP-IDF:          v5.5
+I (208) efuse_init: Min chip rev:     v0.0
+I (212) efuse_init: Max chip rev:     v3.99
+I (216) efuse_init: Chip rev:         v3.1
+I (220) heap_init: Initializing. RAM available for dynamic allocation:
+I (227) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM
+I (232) heap_init: At 3FFB2A90 len 0002D570 (181 KiB): DRAM
+I (237) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM
+I (242) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM
+I (248) heap_init: At 4008D130 len 00012ED0 (75 KiB): IRAM
+I (254) spi_flash: detected chip: generic
+I (257) spi_flash: flash io: dio
+W (260) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.
+I (272) main_task: Started on CPU0
+I (282) main_task: Calling app_main()
+I (282) mpu_check: Kubit ESP32 sensor-only check; no motor outputs or Wi-Fi
+I (282) mpu_check: SDA=GPIO21 SCL=GPIO22, 100 kHz; INT is not used
+I (292) mpu_check: Found device at 0x68; WHO_AM_I=0x68 (MPU6050 expects 0x68)
+I (492) mpu_check: Readings at 5 Hz: acceleration in g; angular rate in degrees/second.
+I (492) mpu_check: Keep still first, then gently tilt. These readings are not calibrated.
+I (492) mpu_check: accel[g] x=-0.008 y=-0.020 z=+1.066 |a|=1.067  gyro[dps] x=-5.02 y=-1.21 z=-0.07
+I (702) mpu_check: accel[g] x=-0.044 y=-0.027 z=+1.140 |a|=1.141  gyro[dps] x=-4.64 y=-10.02 z=-0.47
+I (902) mpu_check: accel[g] x=+0.082 y=-0.012 z=+1.027 |a|=1.030  gyro[dps] x=-5.53 y=-25.95 z=-9.50
+I (1102) mpu_check: accel[g] x=+0.145 y=-0.024 z=+1.074 |a|=1.084  gyro[dps] x=-4.61 y=-20.18 z=-0.70
+I (1302) mpu_check: accel[g] x=+0.241 y=-0.020 z=+1.040 |a|=1.067  gyro[dps] x=-3.60 y=-16.43 z=+5.08
+I (1502) mpu_check: accel[g] x=+0.286 y=-0.013 z=+1.054 |a|=1.092  gyro[dps] x=-4.70 y=-17.48 z=-1.28
+I (1702) mpu_check: accel[g] x=+0.332 y=-0.024 z=+1.030 |a|=1.083  gyro[dps] x=-4.59 y=-14.19 z=-0.28
+I (1902) mpu_check: accel[g] x=+0.378 y=-0.025 z=+1.007 |a|=1.076  gyro[dps] x=-3.35 y=-13.10 z=+3.11
+I (2102) mpu_check: accel[g] x=+0.437 y=-0.016 z=+1.007 |a|=1.098  gyro[dps] x=-3.58 y=-14.08 z=+2.19
+I (2302) mpu_check: accel[g] x=+0.479 y=-0.024 z=+0.955 |a|=1.069  gyro[dps] x=-1.58 y=-19.02 z=+5.59
+I (2502) mpu_check: accel[g] x=+0.555 y=-0.014 z=+0.933 |a|=1.086  gyro[dps] x=-3.98 y=-5.66 z=+1.13
+I (2702) mpu_check: accel[g] x=+0.565 y=-0.016 z=+0.919 |a|=1.079  gyro[dps] x=-1.53 y=-19.56 z=+4.40
+I (2902) mpu_check: accel[g] x=+0.598 y=-0.014 z=+0.902 |a|=1.083  gyro[dps] x=-4.42 y=-2.18 z=+0.73
+I (3102) mpu_check: accel[g] x=+0.634 y=-0.015 z=+0.860 |a|=1.068  gyro[dps] x=-4.15 y=-13.04 z=+0.24
+I (3302) mpu_check: accel[g] x=+0.663 y=-0.015 z=+0.858 |a|=1.084  gyro[dps] x=-6.08 y=-6.99 z=-1.75
+I (3502) mpu_check: accel[g] x=+0.689 y=-0.013 z=+0.830 |a|=1.079  gyro[dps] x=-5.66 y=-3.93 z=-1.35
+I (3702) mpu_check: accel[g] x=+0.686 y=-0.022 z=+0.842 |a|=1.086  gyro[dps] x=-5.24 y=-7.48 z=-0.99
+I (3902) mpu_check: accel[g] x=+0.718 y=-0.016 z=+0.804 |a|=1.078  gyro[dps] x=-6.19 y=-7.44 z=-1.89
+I (4102) mpu_check: accel[g] x=+0.742 y=-0.017 z=+0.788 |a|=1.083  gyro[dps] x=-5.08 y=+1.11 z=-0.41
+I (4302) mpu_check: accel[g] x=+0.769 y=-0.019 z=+0.736 |a|=1.065  gyro[dps] x=-3.70 y=-9.53 z=+0.83
+I (4502) mpu_check: accel[g] x=+0.787 y=-0.013 z=+0.749 |a|=1.086  gyro[dps] x=-3.40 y=-11.31 z=+0.89
+I (4702) mpu_check: accel[g] x=+0.801 y=-0.011 z=+0.720 |a|=1.078  gyro[dps] x=-4.40 y=-4.72 z=+0.18
+I (4902) mpu_check: accel[g] x=+0.827 y=-0.010 z=+0.679 |a|=1.070  gyro[dps] x=-4.05 y=-3.09 z=+0.42
+I (5102) mpu_check: accel[g] x=+0.836 y=-0.011 z=+0.689 |a|=1.083  gyro[dps] x=-2.24 y=+0.34 z=+1.76
+I (5302) mpu_check: accel[g] x=+0.846 y=-0.013 z=+0.667 |a|=1.077  gyro[dps] x=-2.40 y=-2.93 z=+1.64
+I (5502) mpu_check: accel[g] x=+0.854 y=-0.010 z=+0.663 |a|=1.081  gyro[dps] x=-1.68 y=-6.66 z=+1.89
+I (5702) mpu_check: accel[g] x=+0.881 y=-0.007 z=+0.608 |a|=1.070  gyro[dps] x=-3.83 y=-7.78 z=+0.46
+I (5902) mpu_check: accel[g] x=+0.899 y=-0.011 z=+0.583 |a|=1.071  gyro[dps] x=-2.37 y=-8.60 z=+1.17
+I (6102) mpu_check: accel[g] x=+0.922 y=-0.012 z=+0.538 |a|=1.068  gyro[dps] x=-0.53 y=-9.11 z=+2.47
+I (6302) mpu_check: accel[g] x=+0.934 y=-0.009 z=+0.520 |a|=1.069  gyro[dps] x=-3.57 y=-12.34 z=+0.36
+I (6502) mpu_check: accel[g] x=+0.950 y=-0.011 z=+0.486 |a|=1.068  gyro[dps] x=-4.58 y=-8.16 z=+0.00
+I (6702) mpu_check: accel[g] x=+0.968 y=-0.011 z=+0.443 |a|=1.065  gyro[dps] x=-4.66 y=-11.42 z=-0.11
+I (6902) mpu_check: accel[g] x=+0.978 y=-0.010 z=+0.429 |a|=1.068  gyro[dps] x=-4.44 y=-8.40 z=-0.03
+I (7102) mpu_check: accel[g] x=+0.989 y=-0.009 z=+0.380 |a|=1.060  gyro[dps] x=-4.75 y=-10.60 z=-0.18
+I (7302) mpu_check: accel[g] x=+1.001 y=-0.013 z=+0.355 |a|=1.062  gyro[dps] x=-4.60 y=-6.62 z=-0.01
+I (7502) mpu_check: accel[g] x=+1.004 y=-0.010 z=+0.342 |a|=1.061  gyro[dps] x=-4.72 y=-6.76 z=-0.03
+I (7702) mpu_check: accel[g] x=+1.019 y=-0.010 z=+0.288 |a|=1.059  gyro[dps] x=-4.79 y=-12.56 z=-0.12
+I (7902) mpu_check: accel[g] x=+1.017 y=-0.006 z=+0.285 |a|=1.056  gyro[dps] x=-4.71 y=-13.08 z=-0.15
+I (8102) mpu_check: accel[g] x=+1.034 y=-0.009 z=+0.220 |a|=1.057  gyro[dps] x=-4.72 y=-8.37 z=-0.17
+I (8302) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (8502) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (8702) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (8902) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (9102) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (9302) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (9502) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (9702) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (9902) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (10102) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (10302) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (10502) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (10702) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (10902) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (11102) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (11302) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (11502) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (11702) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (11902) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (12102) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (12302) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (12502) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (12702) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (12902) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (13102) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (13302) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (13502) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (13702) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (13902) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (14102) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (14302) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (14502) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (14702) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (14902) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (15102) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (15302) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (15502) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (15702) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (15902) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (16102) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (16302) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (16502) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (16702) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (16902) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (17102) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (17302) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (17502) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (17702) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (17902) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (18102) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (18302) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (18502) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (18702) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (18902) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6380
+ho 0 tail 12 room 4
+load:0x40078000,len:15916
+load:0x40080400,len:3860
+--- 0x40080400: _invalid_pc_placeholder at /home/rbj/.espressif/v5.5/esp-idf/components/xtensa/xtensa_vectors.S:2235
+entry 0x40080638
+--- 0x40080638: call_start_cpu0 at /home/rbj/.espressif/v5.5/esp-idf/components/bootloader/subproject/main/bootloader_start.c:25
+I (29) boot: ESP-IDF v5.5 2nd stage bootloader
+I (29) boot: compile time Nov  2 2026 17:40:11
+I (29) boot: Multicore bootloader
+I (30) boot: chip revision: v3.1
+I (33) boot.esp32: SPI Speed      : 40MHz
+I (37) boot.esp32: SPI Mode       : DIO
+I (40) boot.esp32: SPI Flash Size : 2MB
+I (44) boot: Enabling RNG early entropy source...
+I (49) boot: Partition Table:
+I (51) boot: ## Label            Usage          Type ST Offset   Length
+I (57) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (64) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+I (71) boot:  2 factory          factory app      00 00 00010000 00100000
+I (77) boot: End of partition table
+I (80) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=09638h ( 38456) map
+I (101) esp_image: segment 1: paddr=00019660 vaddr=3ff80000 size=00020h (    32) load
+I (101) esp_image: segment 2: paddr=00019688 vaddr=3ffb0000 size=02208h (  8712) load
+I (108) esp_image: segment 3: paddr=0001b898 vaddr=40080000 size=04780h ( 18304) load
+I (120) esp_image: segment 4: paddr=00020020 vaddr=400d0020 size=13d44h ( 81220) map
+I (148) esp_image: segment 5: paddr=00033d6c vaddr=40084780 size=089b0h ( 35248) load
+I (168) boot: Loaded app from partition at offset 0x10000
+I (168) boot: Disabling RNG early entropy source...
+I (179) cpu_start: Multicore app
+I (187) cpu_start: Pro cpu start user code
+I (187) cpu_start: cpu freq: 160000000 Hz
+I (187) app_init: Application information:
+I (187) app_init: Project name:     kubit_mpu6050_check
+I (192) app_init: App version:      1
+I (195) app_init: Compile time:     Nov  2 2026 17:39:16
+I (201) app_init: ELF file SHA256:  16dd3032e...
+I (205) app_init: ESP-IDF:          v5.5
+I (208) efuse_init: Min chip rev:     v0.0
+I (212) efuse_init: Max chip rev:     v3.99
+I (216) efuse_init: Chip rev:         v3.1
+I (220) heap_init: Initializing. RAM available for dynamic allocation:
+I (227) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM
+I (232) heap_init: At 3FFB2A90 len 0002D570 (181 KiB): DRAM
+I (237) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM
+I (242) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM
+I (248) heap_init: At 4008D130 len 00012ED0 (75 KiB): IRAM
+I (254) spi_flash: detected chip: generic
+I (257) spi_flash: flash io: dio
+W (260) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.
+I (272) main_task: Started on CPU0
+I (282) main_task: Calling app_main()
+I (282) mpu_check: Kubit ESP32 sensor-only check; no motor outputs or Wi-Fi
+I (282) mpu_check: SDA=GPIO21 SCL=GPIO22, 100 kHz; INT is not used
+I (292) mpu_check: Found device at 0x68; WHO_AM_I=0x68 (MPU6050 expects 0x68)
+I (492) mpu_check: Readings at 5 Hz: acceleration in g; angular rate in degrees/second.
+I (492) mpu_check: Keep still first, then gently tilt. These readings are not calibrated.
+I (492) mpu_check: accel[g] x=+1.048 y=-0.002 z=+0.060 |a|=1.049  gyro[dps] x=-4.60 y=-1.01 z=-0.03
+I (702) mpu_check: accel[g] x=+1.043 y=-0.005 z=+0.070 |a|=1.046  gyro[dps] x=-4.60 y=-2.20 z=-0.15
+I (902) mpu_check: accel[g] x=+1.048 y=-0.007 z=+0.070 |a|=1.051  gyro[dps] x=-4.69 y=+1.53 z=-0.02
+I (1102) mpu_check: accel[g] x=+1.050 y=-0.006 z=+0.064 |a|=1.052  gyro[dps] x=-4.66 y=-0.07 z=-0.11
+I (1302) mpu_check: accel[g] x=+1.050 y=-0.006 z=+0.065 |a|=1.052  gyro[dps] x=-4.60 y=+0.26 z=-0.15
+I (1502) mpu_check: accel[g] x=+1.045 y=-0.005 z=+0.074 |a|=1.048  gyro[dps] x=-4.67 y=+1.73 z=-0.02
+I (1702) mpu_check: accel[g] x=+1.043 y=-0.003 z=+0.089 |a|=1.047  gyro[dps] x=-4.66 y=+3.89 z=+0.05
+I (1902) mpu_check: accel[g] x=+1.046 y=-0.005 z=+0.088 |a|=1.050  gyro[dps] x=-4.62 y=-0.05 z=+0.08
+I (2102) mpu_check: accel[g] x=+1.043 y=-0.006 z=+0.099 |a|=1.048  gyro[dps] x=-4.69 y=+2.36 z=+0.10
+I (2302) mpu_check: accel[g] x=+1.037 y=-0.005 z=+0.112 |a|=1.043  gyro[dps] x=-4.45 y=-0.27 z=+0.10
+I (2502) mpu_check: accel[g] x=+1.043 y=-0.007 z=+0.092 |a|=1.047  gyro[dps] x=-4.59 y=+0.98 z=+0.17
+I (2702) mpu_check: accel[g] x=+1.040 y=-0.006 z=+0.101 |a|=1.045  gyro[dps] x=-4.66 y=+0.77 z=+0.09
+I (2902) mpu_check: accel[g] x=+1.045 y=-0.010 z=+0.101 |a|=1.050  gyro[dps] x=-4.70 y=-1.21 z=+0.12
+I (3102) mpu_check: accel[g] x=+1.048 y=-0.009 z=+0.088 |a|=1.052  gyro[dps] x=-4.66 y=-1.11 z=+0.02
+I (3302) mpu_check: accel[g] x=+1.044 y=-0.006 z=+0.096 |a|=1.049  gyro[dps] x=-4.64 y=+3.05 z=+0.08
+I (3502) mpu_check: accel[g] x=+1.043 y=-0.010 z=+0.094 |a|=1.048  gyro[dps] x=-4.74 y=+1.18 z=-0.08
+I (3702) mpu_check: accel[g] x=+1.046 y=-0.008 z=+0.089 |a|=1.049  gyro[dps] x=-4.76 y=-1.14 z=+0.01
+I (3902) mpu_check: accel[g] x=+1.043 y=-0.015 z=+0.097 |a|=1.048  gyro[dps] x=-4.80 y=+5.25 z=+0.03
+I (4102) mpu_check: accel[g] x=+1.045 y=-0.013 z=+0.096 |a|=1.050  gyro[dps] x=-4.64 y=-1.79 z=+0.15
+I (4302) mpu_check: accel[g] x=+1.049 y=-0.007 z=+0.072 |a|=1.052  gyro[dps] x=-4.62 y=-4.52 z=+0.05
+I (4502) mpu_check: accel[g] x=+1.039 y=-0.003 z=+0.093 |a|=1.043  gyro[dps] x=-4.67 y=-1.86 z=-0.06
+I (4702) mpu_check: accel[g] x=+1.042 y=-0.009 z=+0.092 |a|=1.046  gyro[dps] x=-4.58 y=+0.99 z=+0.11
+I (4902) mpu_check: accel[g] x=+1.044 y=-0.010 z=+0.085 |a|=1.047  gyro[dps] x=-4.66 y=+0.31 z=+0.00
+I (5102) mpu_check: accel[g] x=+1.044 y=-0.011 z=+0.086 |a|=1.047  gyro[dps] x=-4.67 y=-0.01 z=-0.02
+I (5302) mpu_check: accel[g] x=+1.043 y=-0.010 z=+0.087 |a|=1.047  gyro[dps] x=-4.61 y=-1.31 z=-0.02
+I (5502) mpu_check: accel[g] x=+1.044 y=-0.006 z=+0.084 |a|=1.048  gyro[dps] x=-4.63 y=+0.80 z=+0.05
+I (5702) mpu_check: accel[g] x=+1.046 y=-0.006 z=+0.073 |a|=1.048  gyro[dps] x=-4.66 y=-1.13 z=-0.02
+I (5902) mpu_check: accel[g] x=+1.044 y=-0.006 z=+0.078 |a|=1.047  gyro[dps] x=-4.67 y=+0.50 z=-0.05
+I (6102) mpu_check: accel[g] x=+1.048 y=-0.006 z=+0.062 |a|=1.049  gyro[dps] x=-4.63 y=-0.12 z=-0.07
+I (6302) mpu_check: accel[g] x=+1.043 y=-0.010 z=+0.072 |a|=1.046  gyro[dps] x=-4.64 y=-0.39 z=-0.06
+I (6502) mpu_check: accel[g] x=+1.046 y=-0.011 z=+0.082 |a|=1.049  gyro[dps] x=-4.59 y=+1.61 z=+0.03
+I (6702) mpu_check: accel[g] x=+1.046 y=-0.010 z=+0.073 |a|=1.048  gyro[dps] x=-4.58 y=-2.41 z=+0.01
+I (6902) mpu_check: accel[g] x=+1.045 y=-0.008 z=+0.062 |a|=1.047  gyro[dps] x=-4.66 y=-0.91 z=+0.02
+I (7102) mpu_check: accel[g] x=+1.044 y=-0.008 z=+0.063 |a|=1.046  gyro[dps] x=-4.64 y=-0.23 z=-0.03
+I (7302) mpu_check: accel[g] x=+1.048 y=-0.008 z=+0.057 |a|=1.049  gyro[dps] x=-4.69 y=-0.22 z=-0.05
+I (7502) mpu_check: accel[g] x=+1.048 y=-0.007 z=+0.064 |a|=1.050  gyro[dps] x=-4.60 y=-0.77 z=-0.05
+I (7702) mpu_check: accel[g] x=+1.047 y=-0.008 z=+0.069 |a|=1.049  gyro[dps] x=-4.58 y=+0.03 z=-0.02
+I (7902) mpu_check: accel[g] x=+1.042 y=-0.007 z=+0.069 |a|=1.045  gyro[dps] x=-4.53 y=-0.55 z=+0.02
+I (8102) mpu_check: accel[g] x=+1.048 y=-0.024 z=+0.042 |a|=1.049  gyro[dps] x=-4.71 y=-0.18 z=+0.14
+I (8302) mpu_check: accel[g] x=+1.044 y=-0.007 z=+0.055 |a|=1.046  gyro[dps] x=-4.72 y=-1.80 z=-0.06
+I (8502) mpu_check: accel[g] x=+1.044 y=-0.007 z=+0.062 |a|=1.046  gyro[dps] x=-4.60 y=+0.69 z=-0.02
+I (8702) mpu_check: accel[g] x=+1.048 y=-0.006 z=+0.046 |a|=1.049  gyro[dps] x=-4.62 y=+1.34 z=-0.08
+I (8902) mpu_check: accel[g] x=+1.036 y=+0.001 z=+0.130 |a|=1.045  gyro[dps] x=-4.91 y=+1.42 z=-0.64
+I (9102) mpu_check: accel[g] x=+1.050 y=+0.005 z=+0.065 |a|=1.052  gyro[dps] x=-2.83 y=+7.18 z=-4.90
+I (9302) mpu_check: accel[g] x=+1.049 y=+0.040 z=+0.096 |a|=1.054  gyro[dps] x=-5.35 y=+3.57 z=-15.34
+I (9502) mpu_check: accel[g] x=+1.034 y=+0.105 z=+0.101 |a|=1.044  gyro[dps] x=-3.66 y=+0.69 z=-19.63
+I (9702) mpu_check: accel[g] x=+1.036 y=+0.163 z=+0.084 |a|=1.053  gyro[dps] x=-1.67 y=-3.55 z=-21.56
+I (9902) mpu_check: accel[g] x=+1.008 y=+0.231 z=+0.090 |a|=1.038  gyro[dps] x=-2.91 y=-3.50 z=-21.20
+I (10102) mpu_check: accel[g] x=+1.006 y=+0.297 z=+0.063 |a|=1.051  gyro[dps] x=-4.78 y=-10.34 z=-19.54
+I (10302) mpu_check: accel[g] x=+0.984 y=+0.355 z=+0.036 |a|=1.046  gyro[dps] x=-2.66 y=-3.69 z=-20.60
+I (10502) mpu_check: accel[g] x=+0.949 y=+0.432 z=+0.043 |a|=1.044  gyro[dps] x=+0.06 y=+3.64 z=-18.27
+I (10702) mpu_check: accel[g] x=+0.922 y=+0.485 z=+0.048 |a|=1.043  gyro[dps] x=-2.06 y=-2.51 z=-18.68
+I (10902) mpu_check: accel[g] x=+0.895 y=+0.540 z=+0.034 |a|=1.046  gyro[dps] x=-1.56 y=+1.96 z=-14.92
+I (11102) mpu_check: accel[g] x=+0.868 y=+0.586 z=+0.010 |a|=1.048  gyro[dps] x=-1.02 y=-4.50 z=-18.91
+I (11302) mpu_check: accel[g] x=+0.837 y=+0.625 z=+0.004 |a|=1.045  gyro[dps] x=-0.83 y=+0.00 z=-13.35
+I (11502) mpu_check: accel[g] x=+0.787 y=+0.678 z=+0.016 |a|=1.039  gyro[dps] x=-2.48 y=-2.30 z=-21.56
+I (11702) mpu_check: accel[g] x=+0.751 y=+0.717 z=+0.018 |a|=1.039  gyro[dps] x=-3.44 y=+5.15 z=-18.78
+I (11902) mpu_check: accel[g] x=+0.714 y=+0.755 z=-0.000 |a|=1.039  gyro[dps] x=-4.35 y=-0.30 z=-14.95
+I (12102) mpu_check: accel[g] x=+0.670 y=+0.790 z=-0.021 |a|=1.036  gyro[dps] x=-5.84 y=-7.59 z=-12.83
+I (12302) mpu_check: accel[g] x=+0.614 y=+0.826 z=-0.021 |a|=1.030  gyro[dps] x=-3.91 y=-4.00 z=-14.82
+I (12502) mpu_check: accel[g] x=+0.587 y=+0.851 z=-0.021 |a|=1.034  gyro[dps] x=-3.14 y=+2.75 z=-8.40
+I (12702) mpu_check: accel[g] x=+0.574 y=+0.855 z=-0.029 |a|=1.031  gyro[dps] x=-5.31 y=-2.27 z=-7.32
+I (12902) mpu_check: accel[g] x=+0.539 y=+0.870 z=-0.020 |a|=1.024  gyro[dps] x=-2.09 y=+5.89 z=-9.85
+I (13102) mpu_check: accel[g] x=+0.514 y=+0.895 z=-0.029 |a|=1.033  gyro[dps] x=-2.76 y=-0.80 z=-6.90
+I (13302) mpu_check: accel[g] x=+0.474 y=+0.914 z=+0.037 |a|=1.030  gyro[dps] x=-3.02 y=+11.06 z=-17.00
+I (13502) mpu_check: accel[g] x=+0.450 y=+0.921 z=-0.024 |a|=1.025  gyro[dps] x=-4.83 y=+0.25 z=-5.34
+I (13702) mpu_check: accel[g] x=+0.420 y=+0.937 z=-0.007 |a|=1.027  gyro[dps] x=-6.66 y=+1.79 z=-12.86
+I (13902) mpu_check: accel[g] x=+0.381 y=+0.947 z=-0.010 |a|=1.021  gyro[dps] x=-6.23 y=-1.15 z=-8.83
+I (14102) mpu_check: accel[g] x=+0.348 y=+0.962 z=-0.009 |a|=1.023  gyro[dps] x=-4.34 y=-2.18 z=-7.04
+I (14302) mpu_check: accel[g] x=+0.334 y=+0.964 z=-0.016 |a|=1.021  gyro[dps] x=-3.77 y=+1.36 z=-6.04
+I (14502) mpu_check: accel[g] x=+0.306 y=+0.969 z=-0.008 |a|=1.016  gyro[dps] x=-6.42 y=+3.29 z=-8.76
+I (14702) mpu_check: accel[g] x=+0.284 y=+0.979 z=+0.003 |a|=1.019  gyro[dps] x=-5.66 y=-2.66 z=-6.81
+I (14902) mpu_check: accel[g] x=+0.243 y=+0.983 z=-0.011 |a|=1.013  gyro[dps] x=-6.36 y=-2.11 z=-11.36
+I (15102) mpu_check: accel[g] x=+0.230 y=+0.994 z=-0.004 |a|=1.021  gyro[dps] x=-3.39 y=+1.06 z=-4.88
+I (15302) mpu_check: accel[g] x=+0.219 y=+0.993 z=-0.012 |a|=1.017  gyro[dps] x=-6.46 y=+1.85 z=-9.21
+I (15502) mpu_check: accel[g] x=+0.185 y=+0.998 z=-0.003 |a|=1.015  gyro[dps] x=-5.81 y=-1.46 z=-5.36
+I (15702) mpu_check: accel[g] x=+0.161 y=+1.000 z=+0.002 |a|=1.013  gyro[dps] x=-5.21 y=+1.66 z=-4.85
+I (15902) mpu_check: accel[g] x=+0.150 y=+1.009 z=+0.006 |a|=1.020  gyro[dps] x=-5.24 y=+1.44 z=-4.33
+I (16102) mpu_check: accel[g] x=+0.131 y=+1.007 z=-0.009 |a|=1.015  gyro[dps] x=-4.69 y=+1.60 z=-4.53
+I (16302) mpu_check: accel[g] x=+0.124 y=+1.007 z=+0.006 |a|=1.014  gyro[dps] x=-5.84 y=+1.79 z=-3.22
+I (16502) mpu_check: accel[g] x=+0.103 y=+1.011 z=+0.012 |a|=1.016  gyro[dps] x=-5.62 y=-1.24 z=-2.37
+I (16702) mpu_check: accel[g] x=+0.104 y=+1.007 z=-0.001 |a|=1.012  gyro[dps] x=-3.26 y=+0.89 z=-3.15
+I (16902) mpu_check: accel[g] x=+0.075 y=+1.010 z=+0.006 |a|=1.013  gyro[dps] x=-5.02 y=-0.34 z=-2.02
+I (17102) mpu_check: accel[g] x=+0.059 y=+1.014 z=+0.049 |a|=1.017  gyro[dps] x=-4.44 y=+3.36 z=-1.60
+I (17302) mpu_check: accel[g] x=+0.084 y=+1.013 z=+0.011 |a|=1.017  gyro[dps] x=-6.40 y=+0.11 z=-1.05
+I (17502) mpu_check: accel[g] x=+0.080 y=+1.010 z=-0.004 |a|=1.013  gyro[dps] x=-2.55 y=-0.11 z=-1.26
+I (17702) mpu_check: accel[g] x=+0.069 y=+1.011 z=+0.010 |a|=1.013  gyro[dps] x=-5.73 y=+1.41 z=-1.73
+I (17902) mpu_check: accel[g] x=+0.071 y=+1.013 z=-0.004 |a|=1.015  gyro[dps] x=-3.28 y=+0.34 z=-0.24
+I (18102) mpu_check: accel[g] x=+0.063 y=+1.011 z=+0.012 |a|=1.013  gyro[dps] x=-5.28 y=+1.32 z=-1.62
+I (18302) mpu_check: accel[g] x=+0.072 y=+1.006 z=+0.006 |a|=1.008  gyro[dps] x=-5.44 y=+1.62 z=-1.73
+I (18502) mpu_check: accel[g] x=+0.068 y=+1.009 z=+0.009 |a|=1.011  gyro[dps] x=-4.48 y=-0.15 z=+0.87
+I (18702) mpu_check: accel[g] x=+0.059 y=+1.011 z=+0.013 |a|=1.013  gyro[dps] x=-4.95 y=+0.37 z=-0.50
+I (18902) mpu_check: accel[g] x=+0.049 y=+1.013 z=+0.022 |a|=1.015  gyro[dps] x=-6.51 y=+0.28 z=-0.47
+I (19102) mpu_check: accel[g] x=+0.058 y=+1.012 z=+0.026 |a|=1.014  gyro[dps] x=-8.09 y=+0.15 z=-0.44
+I (19302) mpu_check: accel[g] x=+0.059 y=+1.011 z=+0.029 |a|=1.013  gyro[dps] x=-5.31 y=+0.21 z=-0.05
+I (19502) mpu_check: accel[g] x=+0.067 y=+1.011 z=+0.016 |a|=1.013  gyro[dps] x=-4.43 y=+0.46 z=-0.66
+I (19702) mpu_check: accel[g] x=+0.062 y=+1.012 z=+0.030 |a|=1.014  gyro[dps] x=-4.57 y=+0.18 z=-0.19
+I (19902) mpu_check: accel[g] x=+0.057 y=+1.010 z=+0.021 |a|=1.012  gyro[dps] x=-6.56 y=+0.02 z=-0.21
+I (20102) mpu_check: accel[g] x=+0.057 y=+1.011 z=+0.032 |a|=1.013  gyro[dps] x=-4.65 y=+0.51 z=-0.92
+I (20302) mpu_check: accel[g] x=+0.057 y=+1.012 z=+0.027 |a|=1.014  gyro[dps] x=-4.02 y=+0.02 z=-0.04
+I (20502) mpu_check: accel[g] x=+0.057 y=+1.011 z=+0.025 |a|=1.013  gyro[dps] x=-2.92 y=-0.05 z=-0.15
+I (20702) mpu_check: accel[g] x=+0.057 y=+1.010 z=+0.022 |a|=1.012  gyro[dps] x=-5.35 y=+0.11 z=-0.21
+I (20902) mpu_check: accel[g] x=+0.058 y=+1.010 z=+0.018 |a|=1.012  gyro[dps] x=-4.26 y=+0.08 z=-0.23
+I (21102) mpu_check: accel[g] x=+0.059 y=+1.012 z=+0.020 |a|=1.014  gyro[dps] x=-4.66 y=-0.19 z=+0.37
+I (21302) mpu_check: accel[g] x=+0.051 y=+1.012 z=+0.018 |a|=1.013  gyro[dps] x=-4.82 y=-0.06 z=-0.07
+I (21502) mpu_check: accel[g] x=+0.054 y=+1.010 z=+0.025 |a|=1.012  gyro[dps] x=-4.81 y=-0.07 z=+0.01
+I (21702) mpu_check: accel[g] x=+0.052 y=+1.011 z=+0.029 |a|=1.013  gyro[dps] x=-2.86 y=+0.16 z=-0.34
+I (21902) mpu_check: accel[g] x=+0.056 y=+1.012 z=+0.021 |a|=1.014  gyro[dps] x=-4.82 y=-0.40 z=+0.63
+I (22102) mpu_check: accel[g] x=+0.059 y=+1.009 z=+0.022 |a|=1.011  gyro[dps] x=-4.74 y=+0.04 z=-0.18
+I (22302) mpu_check: accel[g] x=+0.056 y=+1.011 z=+0.024 |a|=1.013  gyro[dps] x=-3.57 y=-0.05 z=+0.08
+I (22502) mpu_check: accel[g] x=+0.056 y=+1.014 z=+0.025 |a|=1.015  gyro[dps] x=-5.21 y=-0.15 z=+0.13
+I (22702) mpu_check: accel[g] x=+0.058 y=+1.011 z=+0.023 |a|=1.013  gyro[dps] x=-4.52 y=+0.01 z=-0.08
+I (22902) mpu_check: accel[g] x=+0.054 y=+1.011 z=+0.027 |a|=1.013  gyro[dps] x=-4.89 y=-0.08 z=+0.03
+I (23102) mpu_check: accel[g] x=+0.052 y=+1.011 z=+0.025 |a|=1.012  gyro[dps] x=-4.60 y=-0.15 z=+0.10
+I (23302) mpu_check: accel[g] x=+0.057 y=+1.013 z=+0.023 |a|=1.015  gyro[dps] x=-4.50 y=+0.01 z=-0.23
+I (23502) mpu_check: accel[g] x=+0.059 y=+1.010 z=+0.026 |a|=1.012  gyro[dps] x=-4.43 y=-0.12 z=+0.14
+I (23702) mpu_check: accel[g] x=+0.059 y=+1.014 z=+0.026 |a|=1.016  gyro[dps] x=-5.26 y=-0.27 z=+0.57
+I (23902) mpu_check: accel[g] x=+0.058 y=+1.011 z=+0.022 |a|=1.013  gyro[dps] x=-4.35 y=+0.05 z=-0.16
+I (24102) mpu_check: accel[g] x=+0.056 y=+1.011 z=+0.025 |a|=1.013  gyro[dps] x=-4.47 y=-0.30 z=+0.54
+I (24302) mpu_check: accel[g] x=+0.057 y=+1.012 z=+0.029 |a|=1.014  gyro[dps] x=-4.60 y=-0.12 z=+0.09
+I (24502) mpu_check: accel[g] x=+0.057 y=+1.011 z=+0.024 |a|=1.013  gyro[dps] x=-4.52 y=-0.09 z=-0.27
+I (24702) mpu_check: accel[g] x=+0.056 y=+1.012 z=+0.029 |a|=1.014  gyro[dps] x=-4.66 y=-0.11 z=+0.13
+I (24902) mpu_check: accel[g] x=+0.062 y=+1.012 z=+0.025 |a|=1.014  gyro[dps] x=-5.08 y=-0.22 z=+0.26
+I (25102) mpu_check: accel[g] x=+0.052 y=+1.011 z=+0.028 |a|=1.012  gyro[dps] x=-4.01 y=-0.08 z=+0.08
+I (25302) mpu_check: accel[g] x=+0.056 y=+1.011 z=+0.021 |a|=1.013  gyro[dps] x=-3.59 y=-0.20 z=+0.16
+I (25502) mpu_check: accel[g] x=+0.059 y=+1.011 z=+0.023 |a|=1.013  gyro[dps] x=-4.40 y=+0.06 z=-0.37
+I (25702) mpu_check: accel[g] x=+0.056 y=+1.013 z=+0.023 |a|=1.015  gyro[dps] x=-4.32 y=-0.18 z=+0.47
+I (25902) mpu_check: accel[g] x=+0.060 y=+1.011 z=+0.021 |a|=1.013  gyro[dps] x=-6.00 y=+0.00 z=+0.07
+I (26102) mpu_check: accel[g] x=+0.057 y=+1.011 z=+0.023 |a|=1.013  gyro[dps] x=-4.40 y=+0.02 z=-0.09
+I (26302) mpu_check: accel[g] x=+0.054 y=+1.012 z=+0.030 |a|=1.014  gyro[dps] x=-4.47 y=-0.24 z=+0.22
+I (26502) mpu_check: accel[g] x=+0.056 y=+1.011 z=+0.025 |a|=1.012  gyro[dps] x=-4.80 y=-0.37 z=+0.70
+I (26702) mpu_check: accel[g] x=+0.063 y=+1.015 z=+0.022 |a|=1.017  gyro[dps] x=-4.48 y=-0.53 z=+0.81
+I (26902) mpu_check: accel[g] x=+0.061 y=+1.009 z=+0.024 |a|=1.011  gyro[dps] x=-3.25 y=-0.22 z=+0.28
+I (27102) mpu_check: accel[g] x=+0.064 y=+1.012 z=+0.016 |a|=1.014  gyro[dps] x=-3.54 y=-0.18 z=+0.11
+I (27302) mpu_check: accel[g] x=+0.061 y=+1.008 z=+0.016 |a|=1.010  gyro[dps] x=-4.44 y=+0.03 z=-0.16
+I (27502) mpu_check: accel[g] x=+0.063 y=+1.012 z=+0.020 |a|=1.014  gyro[dps] x=-4.31 y=+0.07 z=-0.35
+I (27702) mpu_check: accel[g] x=+0.063 y=+1.011 z=+0.012 |a|=1.013  gyro[dps] x=-4.09 y=-0.09 z=+0.02
+I (27902) mpu_check: accel[g] x=+0.062 y=+1.012 z=+0.016 |a|=1.014  gyro[dps] x=-4.44 y=+0.06 z=-0.08
+I (28102) mpu_check: accel[g] x=+0.065 y=+1.016 z=+0.006 |a|=1.018  gyro[dps] x=-5.23 y=+0.10 z=-0.12
+I (28302) mpu_check: accel[g] x=+0.064 y=+1.011 z=+0.012 |a|=1.013  gyro[dps] x=-4.42 y=-0.06 z=+0.00
+I (28502) mpu_check: accel[g] x=+0.064 y=+1.011 z=+0.009 |a|=1.013  gyro[dps] x=-4.16 y=+0.04 z=-0.08
+I (28702) mpu_check: accel[g] x=+0.060 y=+1.013 z=+0.004 |a|=1.015  gyro[dps] x=-4.56 y=-0.01 z=+0.02
+I (28902) mpu_check: accel[g] x=+0.060 y=+1.010 z=+0.008 |a|=1.012  gyro[dps] x=-4.83 y=-0.04 z=-0.08
+I (29102) mpu_check: accel[g] x=+0.064 y=+1.009 z=+0.004 |a|=1.011  gyro[dps] x=-3.39 y=-0.03 z=-0.08
+I (29302) mpu_check: accel[g] x=+0.061 y=+1.010 z=+0.010 |a|=1.012  gyro[dps] x=-4.49 y=-0.10 z=+0.14
+I (29502) mpu_check: accel[g] x=+0.064 y=+1.011 z=+0.005 |a|=1.013  gyro[dps] x=-3.82 y=-0.17 z=+0.18
+I (29702) mpu_check: accel[g] x=+0.063 y=+1.010 z=+0.004 |a|=1.012  gyro[dps] x=-5.05 y=-0.16 z=+0.27
+I (29902) mpu_check: accel[g] x=+0.062 y=+1.010 z=+0.002 |a|=1.012  gyro[dps] x=-4.30 y=-0.05 z=-0.06
+I (30102) mpu_check: accel[g] x=+0.060 y=+1.010 z=+0.008 |a|=1.011  gyro[dps] x=-4.08 y=-0.01 z=+0.14
+I (30302) mpu_check: accel[g] x=+0.064 y=+1.010 z=+0.001 |a|=1.012  gyro[dps] x=-3.79 y=-0.60 z=+0.81
+I (30502) mpu_check: accel[g] x=+0.070 y=+1.008 z=+0.018 |a|=1.011  gyro[dps] x=-7.20 y=-0.23 z=+2.63
+I (30702) mpu_check: accel[g] x=+0.068 y=+1.015 z=+0.011 |a|=1.017  gyro[dps] x=-4.12 y=+0.79 z=+1.11
+I (30902) mpu_check: accel[g] x=+0.083 y=+1.012 z=+0.002 |a|=1.016  gyro[dps] x=-4.10 y=-0.29 z=+1.94
+I (31102) mpu_check: accel[g] x=+0.081 y=+1.011 z=+0.013 |a|=1.014  gyro[dps] x=-4.51 y=-0.08 z=+0.14
+I (31302) mpu_check: accel[g] x=+0.086 y=+1.011 z=+0.002 |a|=1.015  gyro[dps] x=-4.81 y=+0.05 z=-0.08
+I (31502) mpu_check: accel[g] x=+0.079 y=+1.012 z=+0.008 |a|=1.015  gyro[dps] x=-4.34 y=+0.15 z=-0.69
+I (31702) mpu_check: accel[g] x=+0.094 y=+1.000 z=-0.004 |a|=1.004  gyro[dps] x=-5.21 y=+0.50 z=+0.26
+I (31902) mpu_check: accel[g] x=+0.103 y=+1.000 z=-0.030 |a|=1.006  gyro[dps] x=-6.03 y=+1.83 z=+1.30
+I (32102) mpu_check: accel[g] x=+0.097 y=+1.015 z=+0.012 |a|=1.020  gyro[dps] x=-5.30 y=+3.37 z=+8.02
+I (32302) mpu_check: accel[g] x=+0.141 y=+1.015 z=+0.010 |a|=1.025  gyro[dps] x=-2.51 y=+1.61 z=+16.56
+I (32502) mpu_check: accel[g] x=+0.211 y=+0.992 z=+0.005 |a|=1.014  gyro[dps] x=-7.69 y=+3.10 z=+13.60
+I (32702) mpu_check: accel[g] x=+0.270 y=+0.983 z=+0.008 |a|=1.020  gyro[dps] x=-8.17 y=+3.14 z=+15.48
+I (32902) mpu_check: accel[g] x=+0.324 y=+0.974 z=+0.016 |a|=1.026  gyro[dps] x=-8.86 y=-1.50 z=+17.83
+I (33102) mpu_check: accel[g] x=+0.385 y=+0.948 z=+0.030 |a|=1.023  gyro[dps] x=-8.69 y=-3.08 z=+18.89
+I (33302) mpu_check: accel[g] x=+0.447 y=+0.913 z=+0.062 |a|=1.018  gyro[dps] x=-4.44 y=+0.69 z=+22.01
+I (33502) mpu_check: accel[g] x=+0.535 y=+0.881 z=+0.023 |a|=1.031  gyro[dps] x=-5.47 y=-7.83 z=+23.91
+I (33702) mpu_check: accel[g] x=+0.605 y=+0.837 z=+0.046 |a|=1.034  gyro[dps] x=-5.04 y=-2.01 z=+27.82
+I (33902) mpu_check: accel[g] x=+0.692 y=+0.813 z=-0.077 |a|=1.070  gyro[dps] x=+0.54 y=-19.56 z=+41.62
+I (34102) mpu_check: accel[g] x=+0.801 y=+0.655 z=-0.005 |a|=1.035  gyro[dps] x=-4.11 y=-1.84 z=+32.02
+I (34302) mpu_check: accel[g] x=+0.869 y=+0.605 z=-0.016 |a|=1.059  gyro[dps] x=-3.01 y=-11.21 z=+39.05
+I (34502) mpu_check: accel[g] x=+0.950 y=+0.468 z=-0.053 |a|=1.060  gyro[dps] x=-3.02 y=-8.95 z=+34.85
+I (34702) mpu_check: accel[g] x=+0.990 y=+0.339 z=-0.066 |a|=1.048  gyro[dps] x=+0.03 y=+0.20 z=+26.39
+I (34902) mpu_check: accel[g] x=+1.011 y=+0.312 z=-0.047 |a|=1.059  gyro[dps] x=-1.41 y=+1.48 z=+16.01
+I (35102) mpu_check: accel[g] x=+1.031 y=+0.217 z=-0.052 |a|=1.055  gyro[dps] x=-3.70 y=-1.24 z=+16.05
+I (35302) mpu_check: accel[g] x=+1.032 y=+0.176 z=-0.026 |a|=1.047  gyro[dps] x=-5.00 y=-1.30 z=+10.32
+I (35502) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (35702) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (35902) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (36102) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (36302) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (36502) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (36702) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (36902) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (37102) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (37302) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (37502) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (37702) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (37902) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (38102) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (38302) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (38502) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (38702) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (38902) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (39102) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (39302) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (39502) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (39702) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (39902) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (40102) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (40302) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (40502) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (40702) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (40902) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (41102) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (41302) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (41502) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (41702) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (41902) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (42102) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (42302) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (42502) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (42702) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (42902) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (43102) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (43302) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (43502) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+I (43702) mpu_check: accel[g] x=+0.000 y=+0.000 z=+0.000 |a|=0.000  gyro[dps] x=+0.00 y=+0.00 z=+0.00
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6380
+ho 0 tail 12 room 4
+load:0x40078000,len:15916
+load:0x40080400,len:3860
+--- 0x40080400: _invalid_pc_placeholder at /home/rbj/.espressif/v5.5/esp-idf/components/xtensa/xtensa_vectors.S:2235
+entry 0x40080638
+--- 0x40080638: call_start_cpu0 at /home/rbj/.espressif/v5.5/esp-idf/components/bootloader/subproject/main/bootloader_start.c:25
+I (29) boot: ESP-IDF v5.5 2nd stage bootloader
+I (29) boot: compile time Nov  2 2026 17:40:11
+I (29) boot: Multicore bootloader
+I (30) boot: chip revision: v3.1
+I (33) boot.esp32: SPI Speed      : 40MHz
+I (37) boot.esp32: SPI Mode       : DIO
+I (40) boot.esp32: SPI Flash Size : 2MB
+I (44) boot: Enabling RNG early entropy source...
+I (49) boot: Partition Table:
+I (51) boot: ## Label            Usage          Type ST Offset   Length
+I (57) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (64) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+I (71) boot:  2 factory          factory app      00 00 00010000 00100000
+I (77) boot: End of partition table
+I (80) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=09638h ( 38456) map
+I (101) esp_image: segment 1: paddr=00019660 vaddr=3ff80000 size=00020h (    32) load
+I (101) esp_image: segment 2: paddr=00019688 vaddr=3ffb0000 size=02208h (  8712) load
+I (108) esp_image: segment 3: paddr=0001b898 vaddr=40080000 size=04780h ( 18304) load
+I (120) esp_image: segment 4: paddr=00020020 vaddr=400d0020 size=13d44h ( 81220) map
+I (148) esp_image: segment 5: paddr=00033d6c vaddr=40084780 size=089b0h ( 35248) load
+I (168) boot: Loaded app from partition at offset 0x10000
+I (168) boot: Disabling RNG early entropy source...
+I (179) cpu_start: Multicore app
+I (187) cpu_start: Pro cpu start user code
+I (187) cpu_start: cpu freq: 160000000 Hz
+I (187) app_init: Application information:
+I (187) app_init: Project name:     kubit_mpu6050_check
+I (192) app_init: App version:      1
+I (195) app_init: Compile time:     Nov  2 2026 17:39:16
+I (200) app_init: ELF file SHA256:  16dd3032e...
+I (205) app_init: ESP-IDF:          v5.5
+I (208) efuse_init: Min chip rev:     v0.0
+I (212) efuse_init: Max chip rev:     v3.99
+I (216) efuse_init: Chip rev:         v3.1
+I (220) heap_init: Initializing. RAM available for dynamic allocation:
+I (227) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM
+I (232) heap_init: At 3FFB2A90 len 0002D570 (181 KiB): DRAM
+I (237) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM
+I (242) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM
+I (248) heap_init: At 4008D130 len 00012ED0 (75 KiB): IRAM
+I (254) spi_flash: detected chip: generic
+I (257) spi_flash: flash io: dio
+W (260) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.
+I (272) main_task: Started on CPU0
+I (282) main_task: Calling app_main()
+I (282) mpu_check: Kubit ESP32 sensor-only check; no motor outputs or Wi-Fi
+I (282) mpu_check: SDA=GPIO21 SCL=GPIO22, 100 kHz; INT is not used
+I (292) mpu_check: Found device at 0x68; WHO_AM_I=0x68 (MPU6050 expects 0x68)
+I (492) mpu_check: Readings at 5 Hz: acceleration in g; angular rate in degrees/second.
+I (492) mpu_check: Keep still first, then gently tilt. These readings are not calibrated.
+I (492) mpu_check: accel[g] x=+0.996 y=-0.277 z=+0.042 |a|=1.035  gyro[dps] x=-5.41 y=+16.40 z=-9.93
+I (702) mpu_check: accel[g] x=+1.012 y=-0.298 z=+0.067 |a|=1.058  gyro[dps] x=-3.14 y=-0.19 z=+10.99
+I (902) mpu_check: accel[g] x=+0.944 y=-0.351 z=+0.086 |a|=1.011  gyro[dps] x=-5.36 y=-13.41 z=+19.99
+I (1102) mpu_check: accel[g] x=+0.951 y=-0.411 z=+0.019 |a|=1.036  gyro[dps] x=-6.44 y=-6.55 z=+24.95
+I (1302) mpu_check: accel[g] x=+0.887 y=-0.494 z=+0.001 |a|=1.016  gyro[dps] x=-5.63 y=-5.52 z=+27.24
+I (1502) mpu_check: accel[g] x=+0.852 y=-0.574 z=+0.002 |a|=1.027  gyro[dps] x=-13.81 y=+16.92 z=+33.98
+I (1702) mpu_check: accel[g] x=+0.763 y=-0.665 z=-0.037 |a|=1.012  gyro[dps] x=-8.27 y=-9.08 z=+39.07
+I (1902) mpu_check: accel[g] x=+0.641 y=-0.769 z=-0.050 |a|=1.002  gyro[dps] x=-6.73 y=-2.89 z=+38.92
+I (2102) mpu_check: accel[g] x=+0.536 y=-0.846 z=-0.057 |a|=1.003  gyro[dps] x=-6.11 y=-3.74 z=+35.47
+I (2302) mpu_check: accel[g] x=+0.425 y=-0.900 z=-0.116 |a|=1.002  gyro[dps] x=-5.18 y=-16.06 z=+39.76
+I (2502) mpu_check: accel[g] x=+0.320 y=-0.932 z=-0.163 |a|=0.999  gyro[dps] x=-4.89 y=-18.02 z=+23.09
+I (2702) mpu_check: accel[g] x=+0.243 y=-0.957 z=-0.121 |a|=0.995  gyro[dps] x=-1.49 y=-0.77 z=+16.23
+I (2902) mpu_check: accel[g] x=+0.216 y=-0.958 z=-0.127 |a|=0.990  gyro[dps] x=-1.17 y=-1.73 z=+9.24
+I (3102) mpu_check: accel[g] x=+0.189 y=-0.960 z=-0.119 |a|=0.986  gyro[dps] x=-3.98 y=-3.04 z=+5.80
+I (3302) mpu_check: accel[g] x=+0.143 y=-0.970 z=-0.101 |a|=0.986  gyro[dps] x=-5.82 y=-2.31 z=+4.30
+I (3502) mpu_check: accel[g] x=+0.130 y=-0.973 z=-0.099 |a|=0.987  gyro[dps] x=-2.83 y=-10.69 z=-1.07
+I (3702) mpu_check: accel[g] x=+0.120 y=-0.976 z=-0.082 |a|=0.986  gyro[dps] x=-1.59 y=+8.82 z=+3.21
+I (3902) mpu_check: accel[g] x=+0.133 y=-0.970 z=-0.105 |a|=0.985  gyro[dps] x=-2.91 y=-0.47 z=-1.31
+I (4102) mpu_check: accel[g] x=+0.138 y=-0.973 z=-0.108 |a|=0.988  gyro[dps] x=+1.66 y=+0.93 z=+0.11
+I (4302) mpu_check: accel[g] x=+0.144 y=-0.973 z=-0.088 |a|=0.988  gyro[dps] x=-1.02 y=+0.31 z=-0.21
+I (4502) mpu_check: accel[g] x=+0.160 y=-0.973 z=-0.107 |a|=0.992  gyro[dps] x=-2.14 y=-5.55 z=-3.14
+I (4702) mpu_check: accel[g] x=+0.151 y=-0.974 z=-0.059 |a|=0.988  gyro[dps] x=-1.79 y=-0.15 z=-2.05
+I (4902) mpu_check: accel[g] x=+0.115 y=-0.985 z=-0.040 |a|=0.993  gyro[dps] x=-2.96 y=+4.40 z=+2.72
+I (5102) mpu_check: accel[g] x=+0.123 y=-0.983 z=-0.030 |a|=0.991  gyro[dps] x=-3.95 y=+0.66 z=+4.27
+I (5302) mpu_check: accel[g] x=+0.099 y=-0.987 z=-0.055 |a|=0.994  gyro[dps] x=-1.54 y=-3.28 z=+1.50
+I (5502) mpu_check: accel[g] x=+0.135 y=-0.980 z=-0.017 |a|=0.990  gyro[dps] x=-0.93 y=+2.39 z=-4.42
+I (5702) mpu_check: accel[g] x=+0.089 y=-0.988 z=-0.021 |a|=0.992  gyro[dps] x=-0.72 y=-4.24 z=+4.86
+I (5902) mpu_check: accel[g] x=+0.098 y=-0.986 z=+0.020 |a|=0.991  gyro[dps] x=-0.56 y=+3.57 z=+2.28
+I (6102) mpu_check: accel[g] x=+0.089 y=-0.989 z=+0.012 |a|=0.993  gyro[dps] x=-2.11 y=-1.54 z=-0.63
+I (6302) mpu_check: accel[g] x=+0.076 y=-0.994 z=+0.009 |a|=0.997  gyro[dps] x=-5.03 y=+4.09 z=-2.06
+I (6502) mpu_check: accel[g] x=+0.118 y=-0.983 z=+0.040 |a|=0.991  gyro[dps] x=-2.40 y=+6.50 z=+3.86
+I (6702) mpu_check: accel[g] x=+0.118 y=-0.984 z=+0.052 |a|=0.993  gyro[dps] x=+1.35 y=-1.12 z=-5.82
+I (6902) mpu_check: accel[g] x=+0.066 y=-0.993 z=+0.015 |a|=0.995  gyro[dps] x=-8.23 y=+9.40 z=+12.95
+I (7102) mpu_check: accel[g] x=+0.086 y=-0.982 z=+0.047 |a|=0.987  gyro[dps] x=-2.05 y=+0.46 z=-3.18
+I (7302) mpu_check: accel[g] x=+0.061 y=-0.996 z=+0.032 |a|=0.998  gyro[dps] x=-3.48 y=+0.52 z=-2.37
+I (7502) mpu_check: accel[g] x=+0.105 y=-0.983 z=+0.061 |a|=0.990  gyro[dps] x=-2.71 y=-4.33 z=-0.31
+I (7702) mpu_check: accel[g] x=+0.116 y=-0.980 z=+0.069 |a|=0.990  gyro[dps] x=-3.27 y=-2.69 z=-4.08
+I (7902) mpu_check: accel[g] x=+0.103 y=-0.987 z=+0.067 |a|=0.995  gyro[dps] x=-4.13 y=+0.52 z=+0.64
+I (8102) mpu_check: accel[g] x=+0.093 y=-0.985 z=+0.070 |a|=0.992  gyro[dps] x=-5.31 y=+2.86 z=+2.10
+I (8302) mpu_check: accel[g] x=+0.103 y=-0.983 z=+0.075 |a|=0.991  gyro[dps] x=-4.42 y=-2.36 z=-1.69
+I (8502) mpu_check: accel[g] x=+0.103 y=-0.983 z=+0.064 |a|=0.991  gyro[dps] x=-3.98 y=-3.82 z=+1.56
+I (8702) mpu_check: accel[g] x=+0.093 y=-0.985 z=+0.067 |a|=0.992  gyro[dps] x=-6.05 y=+0.85 z=+1.81
+I (8902) mpu_check: accel[g] x=+0.061 y=-0.992 z=+0.047 |a|=0.995  gyro[dps] x=-4.98 y=+1.17 z=-0.02
+I (9102) mpu_check: accel[g] x=+0.100 y=-0.982 z=+0.069 |a|=0.989  gyro[dps] x=-3.80 y=-1.27 z=+0.21
+I (9302) mpu_check: accel[g] x=+0.072 y=-0.990 z=+0.053 |a|=0.994  gyro[dps] x=-4.47 y=-0.60 z=+0.25
+I (9502) mpu_check: accel[g] x=+0.067 y=-0.991 z=+0.060 |a|=0.995  gyro[dps] x=-7.13 y=+0.15 z=+2.04
+I (9702) mpu_check: accel[g] x=+0.076 y=-0.984 z=+0.061 |a|=0.988  gyro[dps] x=-6.61 y=-0.67 z=+3.66
+I (9902) mpu_check: accel[g] x=+0.048 y=-0.989 z=+0.038 |a|=0.991  gyro[dps] x=-6.74 y=-0.47 z=+5.20
+I (10102) mpu_check: accel[g] x=+0.055 y=-0.984 z=+0.049 |a|=0.987  gyro[dps] x=-3.23 y=-5.23 z=-0.40
+I (10302) mpu_check: accel[g] x=+0.043 y=-0.984 z=+0.040 |a|=0.985  gyro[dps] x=-4.02 y=-9.39 z=+5.31
+I (10502) mpu_check: accel[g] x=+0.020 y=-0.984 z=+0.043 |a|=0.986  gyro[dps] x=-4.94 y=-0.18 z=-0.50
+I (10702) mpu_check: accel[g] x=+0.014 y=-0.986 z=+0.034 |a|=0.987  gyro[dps] x=-4.06 y=-0.02 z=-0.08
+I (10902) mpu_check: accel[g] x=+0.016 y=-0.990 z=+0.029 |a|=0.990  gyro[dps] x=-3.97 y=-0.09 z=-0.02
+I (11102) mpu_check: accel[g] x=+0.012 y=-0.987 z=+0.036 |a|=0.987  gyro[dps] x=-3.36 y=+0.13 z=+0.50
+I (11302) mpu_check: accel[g] x=+0.009 y=-0.988 z=+0.033 |a|=0.989  gyro[dps] x=-3.28 y=-0.07 z=-0.15
+I (11502) mpu_check: accel[g] x=+0.010 y=-0.986 z=+0.047 |a|=0.987  gyro[dps] x=-5.24 y=-0.11 z=-0.51
+I (11702) mpu_check: accel[g] x=-0.003 y=-0.988 z=+0.026 |a|=0.988  gyro[dps] x=-5.06 y=-0.05 z=-0.05
+I (11902) mpu_check: accel[g] x=+0.014 y=-0.989 z=+0.039 |a|=0.990  gyro[dps] x=-3.92 y=-0.06 z=+0.05
+I (12102) mpu_check: accel[g] x=+0.013 y=-0.986 z=+0.042 |a|=0.987  gyro[dps] x=-3.60 y=-0.05 z=-0.17
+I (12302) mpu_check: accel[g] x=+0.009 y=-0.987 z=+0.031 |a|=0.988  gyro[dps] x=-4.57 y=-0.06 z=-0.03
+I (12502) mpu_check: accel[g] x=+0.008 y=-0.991 z=+0.039 |a|=0.992  gyro[dps] x=-5.67 y=-0.07 z=-0.11
+I (12702) mpu_check: accel[g] x=+0.001 y=-0.989 z=+0.028 |a|=0.990  gyro[dps] x=-5.65 y=+0.00 z=-0.40
+I (12902) mpu_check: accel[g] x=+0.018 y=-0.985 z=+0.040 |a|=0.986  gyro[dps] x=-5.00 y=-0.14 z=-0.62
+I (13102) mpu_check: accel[g] x=+0.007 y=-0.989 z=+0.035 |a|=0.990  gyro[dps] x=-3.89 y=-0.01 z=+0.21
+I (13302) mpu_check: accel[g] x=+0.010 y=-0.988 z=+0.043 |a|=0.989  gyro[dps] x=-3.79 y=+0.05 z=+0.31
+I (13502) mpu_check: accel[g] x=+0.012 y=-0.992 z=+0.037 |a|=0.992  gyro[dps] x=-4.03 y=+0.02 z=-0.05
+I (13702) mpu_check: accel[g] x=+0.005 y=-0.988 z=+0.037 |a|=0.988  gyro[dps] x=-4.66 y=+0.00 z=+0.08
+I (13902) mpu_check: accel[g] x=+0.008 y=-0.988 z=+0.047 |a|=0.989  gyro[dps] x=-4.31 y=-0.05 z=+0.01
+I (14102) mpu_check: accel[g] x=+0.012 y=-0.986 z=+0.042 |a|=0.987  gyro[dps] x=-4.24 y=-0.02 z=-0.09
+I (14302) mpu_check: accel[g] x=+0.010 y=-0.990 z=+0.049 |a|=0.991  gyro[dps] x=-5.18 y=-0.08 z=+0.22
+I (14502) mpu_check: accel[g] x=+0.010 y=-0.988 z=+0.046 |a|=0.989  gyro[dps] x=-4.80 y=-0.07 z=-0.20
+I (14702) mpu_check: accel[g] x=+0.010 y=-0.987 z=+0.039 |a|=0.988  gyro[dps] x=-4.57 y=+0.00 z=-0.35
+I (14902) mpu_check: accel[g] x=+0.008 y=-0.989 z=+0.038 |a|=0.990  gyro[dps] x=-4.44 y=-0.05 z=+0.08
+I (15102) mpu_check: accel[g] x=+0.014 y=-0.990 z=+0.041 |a|=0.991  gyro[dps] x=-4.62 y=-0.08 z=-0.26
+I (15302) mpu_check: accel[g] x=+0.005 y=-0.990 z=+0.040 |a|=0.991  gyro[dps] x=-4.85 y=-0.03 z=+0.09
+I (15502) mpu_check: accel[g] x=+0.008 y=-0.986 z=+0.047 |a|=0.987  gyro[dps] x=-4.47 y=-0.02 z=+0.08
+I (15702) mpu_check: accel[g] x=+0.014 y=-0.984 z=+0.052 |a|=0.986  gyro[dps] x=-3.36 y=-0.03 z=+0.40
+I (15902) mpu_check: accel[g] x=+0.006 y=-0.988 z=+0.045 |a|=0.989  gyro[dps] x=-5.21 y=+0.04 z=-0.19
+I (16102) mpu_check: accel[g] x=+0.009 y=-0.988 z=+0.045 |a|=0.989  gyro[dps] x=-3.79 y=-0.08 z=+0.11
+I (16302) mpu_check: accel[g] x=+0.006 y=-0.988 z=+0.048 |a|=0.989  gyro[dps] x=-4.95 y=+0.02 z=+0.08
+I (16502) mpu_check: accel[g] x=+0.009 y=-0.984 z=+0.054 |a|=0.986  gyro[dps] x=-3.45 y=-0.18 z=+0.47
+I (16702) mpu_check: accel[g] x=+0.013 y=-0.985 z=+0.051 |a|=0.987  gyro[dps] x=-4.61 y=-0.03 z=-0.09
+I (16902) mpu_check: accel[g] x=+0.006 y=-0.987 z=+0.047 |a|=0.988  gyro[dps] x=-4.95 y=-0.03 z=-0.13
+I (17102) mpu_check: accel[g] x=+0.013 y=-0.985 z=+0.049 |a|=0.987  gyro[dps] x=-4.50 y=-0.06 z=+0.05
+I (17302) mpu_check: accel[g] x=+0.014 y=-0.990 z=+0.042 |a|=0.991  gyro[dps] x=-4.16 y=-0.20 z=+0.28
+I (17502) mpu_check: accel[g] x=+0.009 y=-0.988 z=+0.049 |a|=0.989  gyro[dps] x=-6.47 y=+0.17 z=-1.09
+I (17702) mpu_check: accel[g] x=+0.010 y=-0.987 z=+0.048 |a|=0.988  gyro[dps] x=-5.40 y=-0.08 z=-0.14
+I (17902) mpu_check: accel[g] x=+0.007 y=-0.988 z=+0.044 |a|=0.989  gyro[dps] x=-4.27 y=-0.01 z=-0.10
+I (18102) mpu_check: accel[g] x=+0.007 y=-0.987 z=+0.036 |a|=0.988  gyro[dps] x=-5.06 y=-0.10 z=-0.07
+I (18302) mpu_check: accel[g] x=+0.005 y=-0.989 z=+0.047 |a|=0.990  gyro[dps] x=-4.33 y=-0.02 z=+0.00
+I (18502) mpu_check: accel[g] x=+0.012 y=-0.988 z=+0.047 |a|=0.989  gyro[dps] x=-4.45 y=-0.02 z=-0.14
+I (18702) mpu_check: accel[g] x=+0.007 y=-0.988 z=+0.049 |a|=0.990  gyro[dps] x=-4.91 y=-0.07 z=-0.05
+I (18902) mpu_check: accel[g] x=+0.003 y=-0.990 z=+0.047 |a|=0.992  gyro[dps] x=-4.13 y=-0.11 z=+0.31
+I (19102) mpu_check: accel[g] x=+0.011 y=-0.987 z=+0.048 |a|=0.988  gyro[dps] x=-4.88 y=+0.03 z=-0.38
+I (19302) mpu_check: accel[g] x=+0.014 y=-0.988 z=+0.047 |a|=0.989  gyro[dps] x=-4.52 y=-0.10 z=+0.05
+I (19502) mpu_check: accel[g] x=+0.011 y=-0.990 z=+0.047 |a|=0.991  gyro[dps] x=-4.38 y=-0.07 z=-0.09
+I (19702) mpu_check: accel[g] x=-0.001 y=-0.986 z=+0.054 |a|=0.988  gyro[dps] x=-4.63 y=-0.13 z=+0.39
+I (19902) mpu_check: accel[g] x=+0.006 y=-0.986 z=+0.057 |a|=0.988  gyro[dps] x=-5.74 y=+0.09 z=-0.47
+I (20102) mpu_check: accel[g] x=+0.007 y=-0.989 z=+0.042 |a|=0.990  gyro[dps] x=-4.61 y=+0.03 z=+0.37
+I (20302) mpu_check: accel[g] x=+0.010 y=-0.985 z=+0.046 |a|=0.986  gyro[dps] x=-4.09 y=+0.03 z=+0.02
+I (20502) mpu_check: accel[g] x=+0.007 y=-0.988 z=+0.058 |a|=0.990  gyro[dps] x=-3.92 y=+0.07 z=-0.05
+I (20702) mpu_check: accel[g] x=+0.008 y=-0.989 z=+0.037 |a|=0.990  gyro[dps] x=-4.24 y=+0.09 z=-0.22
+I (20902) mpu_check: accel[g] x=+0.014 y=-0.984 z=+0.054 |a|=0.985  gyro[dps] x=-3.31 y=-0.10 z=+0.13
+I (21102) mpu_check: accel[g] x=+0.014 y=-0.986 z=+0.062 |a|=0.988  gyro[dps] x=-3.37 y=-0.10 z=+0.18
+I (21302) mpu_check: accel[g] x=+0.009 y=-0.983 z=+0.069 |a|=0.985  gyro[dps] x=-4.56 y=-0.10 z=-0.07
+I (21502) mpu_check: accel[g] x=+0.012 y=-0.988 z=+0.058 |a|=0.990  gyro[dps] x=-5.40 y=-0.02 z=-0.29
+I (21702) mpu_check: accel[g] x=+0.010 y=-0.984 z=+0.075 |a|=0.987  gyro[dps] x=-5.60 y=-0.01 z=-0.08
+I (21902) mpu_check: accel[g] x=+0.011 y=-0.988 z=+0.061 |a|=0.990  gyro[dps] x=-4.64 y=+0.21 z=-0.24
+I (22102) mpu_check: accel[g] x=+0.013 y=-0.987 z=+0.063 |a|=0.989  gyro[dps] x=-5.61 y=-0.08 z=+0.17
+I (22302) mpu_check: accel[g] x=+0.013 y=-0.987 z=+0.047 |a|=0.989  gyro[dps] x=-4.83 y=+0.05 z=-0.15
+I (22502) mpu_check: accel[g] x=+0.013 y=-0.985 z=+0.053 |a|=0.987  gyro[dps] x=-3.99 y=+0.08 z=-0.32
+I (22702) mpu_check: accel[g] x=+0.013 y=-0.984 z=+0.057 |a|=0.986  gyro[dps] x=-3.17 y=-0.17 z=+0.42
+I (22902) mpu_check: accel[g] x=+0.006 y=-0.989 z=+0.056 |a|=0.990  gyro[dps] x=-4.37 y=-0.02 z=+0.01
+I (23102) mpu_check: accel[g] x=+0.008 y=-0.986 z=+0.062 |a|=0.988  gyro[dps] x=-4.40 y=+0.07 z=-0.08
+I (23302) mpu_check: accel[g] x=+0.008 y=-0.987 z=+0.063 |a|=0.989  gyro[dps] x=-4.59 y=-0.13 z=+0.11
+I (23502) mpu_check: accel[g] x=+0.009 y=-0.987 z=+0.045 |a|=0.988  gyro[dps] x=+35.04 y=-1.07 z=+5.68
+I (23702) mpu_check: accel[g] x=-0.087 y=-0.893 z=+0.321 |a|=0.953  gyro[dps] x=+81.65 y=-44.44 z=+18.22
+I (23902) mpu_check: accel[g] x=-0.100 y=-0.894 z=+0.447 |a|=1.004  gyro[dps] x=+32.92 y=-24.37 z=+18.58
+I (24102) mpu_check: accel[g] x=+0.021 y=-0.736 z=+0.786 |a|=1.077  gyro[dps] x=+95.18 y=-96.63 z=+14.82
+I (24302) mpu_check: accel[g] x=-0.099 y=-0.545 z=+1.031 |a|=1.171  gyro[dps] x=+95.98 y=-18.60 z=+43.31
+I (24502) mpu_check: accel[g] x=-0.051 y=-0.251 z=+1.119 |a|=1.148  gyro[dps] x=+40.55 y=-7.84 z=+41.57
+I (24702) mpu_check: accel[g] x=-0.046 y=-0.124 z=+1.025 |a|=1.033  gyro[dps] x=-2.38 y=-1.74 z=+13.85
+I (24902) mpu_check: accel[g] x=-0.025 y=-0.153 z=+1.050 |a|=1.062  gyro[dps] x=+9.37 y=-38.65 z=+6.50
+I (25102) mpu_check: accel[g] x=-0.017 y=-0.064 z=+1.091 |a|=1.093  gyro[dps] x=-4.35 y=+3.49 z=+1.33
+I (25302) mpu_check: accel[g] x=-0.329 y=-0.197 z=+1.666 |a|=1.709  gyro[dps] x=-13.83 y=+79.61 z=-1.19
+I (25502) mpu_check: accel[g] x=-0.081 y=-0.005 z=+1.106 |a|=1.109  gyro[dps] x=-5.27 y=+0.66 z=+0.01
+I (25702) mpu_check: accel[g] x=-0.054 y=+0.011 z=+1.068 |a|=1.070  gyro[dps] x=-4.71 y=-0.12 z=-0.07
+I (25902) mpu_check: accel[g] x=-0.050 y=+0.007 z=+1.075 |a|=1.076  gyro[dps] x=-4.57 y=+0.01 z=-0.01
+I (26102) mpu_check: accel[g] x=-0.052 y=+0.010 z=+1.070 |a|=1.071  gyro[dps] x=-4.58 y=-0.10 z=+0.03
