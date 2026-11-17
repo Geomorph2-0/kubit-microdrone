@@ -1,0 +1,171 @@
+{
+  "date": "2026-11-02",
+  "root": "/home/rbj/Documents/Projects/microDrone",
+  "moves": [
+    {
+      "source": "PROJECT_HANDOFF.md",
+      "destination": "docs/planning/PROJECT_HANDOFF.md",
+      "sha256": "46d4828fde60f3e121eb7df7e6ade775faf8be67d690b10b3d3c031a319ea88d",
+      "mode": "0o600"
+    },
+    {
+      "source": "BUILD_PLAN_FORM.md",
+      "destination": "docs/planning/BUILD_PLAN_FORM.md",
+      "sha256": "94c5b942efc978efadcf95161447ed47af0537ce8382c00241a6e7f5796ebaca",
+      "mode": "0o600"
+    },
+    {
+      "source": "COMPONENT_REVIEW.md",
+      "destination": "docs/hardware/COMPONENT_REVIEW.md",
+      "sha256": "330d63825665a49abcdcbcf05cdd6a10fac4c0fc472b1b922cb3bc52cd249d99",
+      "mode": "0o664"
+    },
+    {
+      "source": "BOM_WORKSHEET.md",
+      "destination": "docs/hardware/BOM_WORKSHEET.md",
+      "sha256": "4fdd206a6b2bc0d9e50fbdd5554006cc6e4acba0c36c9b88481e1fb4392dc84f",
+      "mode": "0o600"
+    },
+    {
+      "source": "BOM_WORKSHEET_MOBILE.md",
+      "destination": "docs/hardware/BOM_WORKSHEET_MOBILE.md",
+      "sha256": "13ed74b95afbae168ba2d99879d7fe9e64ecc646d1e64f63bd913e56a8bc2fc3",
+      "mode": "0o600"
+    },
+    {
+      "source": "FORGE_BOM_REQUEST.md",
+      "destination": "docs/procurement/FORGE_BOM_REQUEST.md",
+      "sha256": "46710e5d09dee3254dc0d0e9f705bece3ba2d6537104e42cea7631f52c294048",
+      "mode": "0o600"
+    },
+    {
+      "source": "COWRYWISE_APPLICATION.md",
+      "destination": "docs/applications/COWRYWISE_APPLICATION.md",
+      "sha256": "19ce434babab304b89429f1247214e95150f862700475f0255fb0322bd0912b2",
+      "mode": "0o600"
+    },
+    {
+      "source": "PUBLIC_PAGE.md",
+      "destination": "docs/public/PUBLIC_PAGE.md",
+      "sha256": "2ee74fe01ae0d75a557c27d950204dc614b713b6735905337ffd3a6b446fa82b",
+      "mode": "0o664"
+    },
+    {
+      "source": "BUILD_PLAN_DRAFT.md",
+      "destination": "archive/drafts/BUILD_PLAN_DRAFT.md",
+      "sha256": "69c1d8cecf06bb24759d887eddbf831ffccc76e6d21eb48a5077a9438a71e318",
+      "mode": "0o600"
+    },
+    {
+      "source": "BUILD_PLAN_SUBMISSION.md",
+      "destination": "archive/drafts/BUILD_PLAN_SUBMISSION.md",
+      "sha256": "f6522c47606b621994f457c4da342c0530dccc65bdccf9984888d31beed54d47",
+      "mode": "0o600"
+    },
+    {
+      "source": "ESP32_DevKit_38pin_Pinout.jpg",
+      "destination": "references/hardware/ESP32_DevKit_38pin_Pinout.jpg",
+      "sha256": "332e152fa42488f4d9219b77a7295b41bf4f13670db42b2e93e69107059dd2cc",
+      "mode": "0o664"
+    },
+    {
+      "source": "pyvenv.cfg",
+      "destination": "archive/environment/pyvenv.cfg",
+      "sha256": "82526a51cb95c1accb7440d8de878ed2f5ba09b34261c8e878846a8fc3b68231",
+      "mode": "0o664"
+    },
+    {
+      "source": "BLOCK_DIAGRAM.pdf",
+      "destination": "archive/exports/2026-10-31/BLOCK_DIAGRAM.pdf",
+      "sha256": "8c4e52de426f5be458754d0c094d0a99eabd481eb2bbee7ef922201ae2598160",
+      "mode": "0o600"
+    },
+    {
+      "source": "BOM_WORKSHEET.pdf",
+      "destination": "archive/exports/2026-10-31/BOM_WORKSHEET.pdf",
+      "sha256": "ff2533453fc8e7398e6cdde3311fe0db837a740259dac4866e3661db371f1b20",
+      "mode": "0o600"
+    },
+    {
+      "source": "BOM_WORKSHEET_MOBILE.pdf",
+      "destination": "archive/exports/2026-10-31/BOM_WORKSHEET_MOBILE.pdf",
+      "sha256": "c6d3ba6aff5e39cc7223b59eb325c0cd9678be04e559b2b2416f83babe844daa",
+      "mode": "0o600"
+    },
+    {
+      "source": "BUILD_PLAN_DRAFT.pdf",
+      "destination": "archive/exports/2026-10-31/BUILD_PLAN_DRAFT.pdf",
+      "sha256": "8d651f9b168387632fd7442077c71aa8d15226432369c5d41d5e46a724ebe416",
+      "mode": "0o600"
+    },
+    {
+      "source": "BUILD_PLAN_FORM.pdf",
+      "destination": "archive/exports/2026-10-31/BUILD_PLAN_FORM.pdf",
+      "sha256": "f7dff55b76b22b393f486cf4fa9f1939fe66836e7c613d5298ace4fa951f99e4",
+      "mode": "0o600"
+    },
+    {
+      "source": "BUILD_PLAN_SUBMISSION.pdf",
+      "destination": "archive/exports/2026-10-31/BUILD_PLAN_SUBMISSION.pdf",
+      "sha256": "008773d9937f63d1274e64426135453469c2921c9178fe4c47c001b4daa3338a",
+      "mode": "0o600"
+    },
+    {
+      "source": "COWRYWISE_APPLICATION.pdf",
+      "destination": "archive/exports/2026-10-31/COWRYWISE_APPLICATION.pdf",
+      "sha256": "09f21a20a5163c4944f6e9aa1d967ccf7285a544b8130d5016d2b8c2b2ab600c",
+      "mode": "0o600"
+    },
+    {
+      "source": "FORGE_BOM_REQUEST.pdf",
+      "destination": "archive/exports/2026-10-31/FORGE_BOM_REQUEST.pdf",
+      "sha256": "c1f0cdeccff839bad4e15f3236769533d93ef8621b58a8ff093a45b4aae6b6d4",
+      "mode": "0o600"
+    },
+    {
+      "source": "PROJECT_HANDOFF.pdf",
+      "destination": "archive/exports/2026-10-31/PROJECT_HANDOFF.pdf",
+      "sha256": "f313daec3645c64e660a90dbe6fe083b9ca4ea79b162243e4b07dcdbcbe99364",
+      "mode": "0o600"
+    },
+    {
+      "source": "BLOCK_DIAGRAM.png",
+      "destination": "archive/exports/2026-10-31/BLOCK_DIAGRAM.png",
+      "sha256": "745d178398da5c6cd6423f6842994798aa2174af41708a21ddb5f2deb5620440",
+      "mode": "0o600"
+    }
+  ],
+  "protected_trees": {
+    "esp-drone": {
+      "files": 2570,
+      "sha256": "55b3652e545b6f06586c3b82b9d1ca1cd441efba53d8c3f88a03bf89cd2e8135"
+    },
+    "crazyflie-clients-python": {
+      "files": 335,
+      "sha256": "4c12880eeda052606b23d23afb4125fc499d5ea5b261695340a875d2a0e96d49"
+    },
+    ".venv": {
+      "files": 17312,
+      "sha256": "f62c347610be7f54731e7f51edc94058276880b7f65b75a6a6515bcc10dffeba"
+    },
+    "firmware-archives": {
+      "files": 9,
+      "sha256": "4bb1988cf6d27246d28d3a92748cb39d9dad8215bc7267141536c02a2427c63d"
+    }
+  },
+  "repositories": {
+    "esp-drone": {
+      "head": "9d5a4f85199ea056f40472b2248e10dcb6988b5c",
+      "status": " M README.md\n?? docs/kubit-esp32.md\n?? sdkconfig.defaults.esp32\n",
+      "diff": "diff --git a/README.md b/README.md\nindex 1b6aedd..5a6ce29 100644\n--- a/README.md\n+++ b/README.md\n@@ -1,6 +1,10 @@\n \n ## ESP-Drone\n \n+**Local Kubit setup:** see [Kubit ESP32 setup](docs/kubit-esp32.md) for the\n+ESP32-D0WD-V3 / 38-pin WROOM-32 DevKit diagnostic configuration and build steps.\n+Board outputs remain disabled pending hardware integration.\n+\n * [\u4e2d\u6587](./README_cn.md)\n \n [![Build project](https://github.com/espressif/esp-drone/actions/workflows/build_project.yml/badge.svg)](https://github.com/espressif/esp-drone/actions/workflows/build_project.yml)\n",
+      "staged_diff": ""
+    },
+    "crazyflie-clients-python": {
+      "head": "76d509343d37bd6e0292adb62295d8deb0fc7d1a",
+      "status": " M RELEASE-VERSION\n M setup.py\n",
+      "diff": "diff --git a/RELEASE-VERSION b/RELEASE-VERSION\nindex a51b143..e37adca 100644\n--- a/RELEASE-VERSION\n+++ b/RELEASE-VERSION\n@@ -1 +1 @@\n-2024.7.1\n+2019.09.post780.dev0+76d5093\ndiff --git a/setup.py b/setup.py\nindex 9b7cedc..bf2e980 100644\n--- a/setup.py\n+++ b/setup.py\n@@ -91,7 +91,7 @@ setup(\n     },\n \n     install_requires=['cflib @ git+https://github.com/leeebo/crazyflie-lib-python.git',\n-                      'setuptools',\n+                      'setuptools<82',  # cfclient and cflib still use pkg_resources\n                       'appdirs~=1.4.0',\n                       'pyzmq~=25.0',\n                       'pyqtgraph~=0.13',\n",
+      "staged_diff": ""
+    }
+  },
+  "pre_existing_missing_links": []
+}
