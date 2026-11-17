@@ -24,16 +24,39 @@ Before any change, the following were backed up to the session scratchpad:
 
 ## 2. Repository layout now
 
+Updated 17 Nov 2026, after the uploads:
+
 ```
-microDrone/            Git repo, branch main (this repo)
-├── esp-drone/         separate repo; Kubit work on branch kubit/main; ignored here for now
-└── crazyflie-clients-python/   separate repo; Kubit fix on branch kubit/main; ignored here
+microDrone/            Git repo, branch main
+│                      remote origin = github.com/Geomorph2-0/kubit-microdrone (PRIVATE)
+├── esp-drone/         SUBMODULE → github.com/Geomorph2-0/esp-drone (PUBLIC fork),
+│                      branch kubit/main, pinned at 2c4fed2
+│                      (inside: origin = Espressif, kubit = fork; master = upstream 9d5a4f8)
+└── crazyflie-clients-python/   separate repo, ignored here; Kubit fix on local kubit/main only
 ```
 
 - In both clones, `master` is unchanged and still equals upstream.
-- No remotes were added and nothing was pushed.
 - Upstream history is preserved in both clones. No reset, stash, clean,
   checkout of files, rebase or force was used anywhere.
+- Earlier the same day, before the uploads were approved, `esp-drone/` was
+  ignored here and no remotes existed (commit `e1d3d1a`).
+
+### Cloning
+
+```bash
+git clone --recurse-submodules https://github.com/Geomorph2-0/kubit-microdrone.git
+```
+
+The main repo is private, so each teammate needs access to it. The firmware
+fork is public. Ignored items (`.venv`, build output, the reference STLs, the
+prototype zip, cfclient) are not included in a clone. Rebuild them as the
+README and `CLAUDE.md` describe.
+
+### After a firmware change
+
+1. Commit in `esp-drone` on `kubit/main`.
+2. Run `git -C esp-drone push`.
+3. In the root, run `git add esp-drone`, commit the new pointer, then `git push`.
 
 ## 3. ESP-Drone integration strategy
 
@@ -42,13 +65,17 @@ on the user's fork. The fork's `master` stays a plain mirror of Espressif, so
 GitHub's "Sync fork" keeps working, and upstream updates can be merged into
 `kubit/main` deliberately.
 
-**Status:** this is not done yet. The user has not approved uploading
-`kubit/main` to the fork. Until that upload happens, a submodule link would
-point at a commit that no one else can download. So `esp-drone/` is listed in
-`.gitignore` for now.
+**Status: Done, 17 Nov 2026** (user approved the upload plan).
+- `kubit/main` was pushed to the fork, where it is `2c4fed2`. The fork's
+  `master` is still `9d5a4f8`.
+- The existing clone was adopted in place as a submodule
+  (`git submodule add` reported "Adding existing repo").
+- Submodule commit: `5a8f9aa`.
 
-**To finish it later.** Each step needs the user's OK. Nothing is moved or
-re-cloned, so `.venv` and the build directories are not affected.
+**Earlier:** until the user approved the upload, `esp-drone/` was listed in
+`.gitignore`. Without the upload, a submodule link would have pointed at a
+commit that no one else could download. These are the commands that were then
+run. Nothing was moved or re-cloned.
 
 ```bash
 git -C esp-drone remote add kubit https://github.com/Geomorph2-0/esp-drone.git
@@ -148,7 +175,9 @@ pre-recovery working tree.
 | `39c720f` | test: record ESP-Drone motor-bench runs and link-timeout tool |
 | `b88eb2e` | docs: add project tracker, evidence register, handoff, README and agent rules |
 | `e1d3d1a` | chore: ignore esp-drone clone until its fork branch is pushed |
-| (this file) | docs: add Git history recovery record |
+| `e969c30` | docs: add Git history recovery record |
+| `5a8f9aa` | chore: add ESP-Drone fork as submodule pinned to kubit/main |
+| (this update) | docs: record GitHub remotes and submodule link |
 
 How the root commits were built:
 - A script assigned each of the 393 candidate files to exactly one commit, and
@@ -181,8 +210,9 @@ The secrets scan found no credentials:
 - Root: none. `git status` is clean.
 - esp-drone: none. Only ignored build output remains.
 - cfclient: `RELEASE-VERSION` (left uncommitted on purpose).
-- Pending, and needs the user's decision: pushing `kubit/main` to the fork and
-  converting esp-drone to a submodule (section 3).
+- Uploads: done 17 Nov 2026. esp-drone `kubit/main` is on the public fork,
+  and root `main` is on the private `kubit-microdrone` repo. Nothing is pending.
+  (Earlier: both uploads were waiting on the user's decision.)
 
 ## 8. Build and test results (run 17 Nov 2026 from this tree)
 
