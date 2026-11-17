@@ -1,0 +1,21 @@
+{
+  "status": "PROVISIONAL estimates, 13 Nov 2026 — none weighed. Replace each value with a 0.1 g scale reading.",
+  "masses_g": {
+    "motor_each": 3.75,
+    "prop_each": 0.35,
+    "battery": 13.5,
+    "esp32_board": 8.5,
+    "mpu_module": 2.0,
+    "drivers_and_adapters": 1.6,
+    "wiring_tape_solder": 3.0
+  },
+  "notes": {
+    "motor_each": "8520 brushed, estimate 3-4.5 g",
+    "prop_each": "45 mm 2-blade, estimate 0.3-0.4 g",
+    "battery": "BETAFPV BT2.0 1S 550 mAh, estimate 12-15 g",
+    "esp32_board": "38-pin DevKit with pins-down headers, estimate 7-10 g",
+    "mpu_module": "HW-123 / GY-521 with headers, estimate 1.5-2.5 g",
+    "drivers_and_adapters": "4 x AO3400 on SOT-23-to-DIP adapters, estimate 0.3-0.5 g each",
+    "wiring_tape_solder": "estimate 2-5 g"
+  }
+}
