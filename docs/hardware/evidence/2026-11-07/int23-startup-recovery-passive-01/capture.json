@@ -1,0 +1,11 @@
+{
+  "utc_end": "2026-11-07T15:01:27.764139+00:00",
+  "duration_s": 30.086,
+  "baud": 115200,
+  "dtr_requested": false,
+  "rts_requested": false,
+  "deliberate_reset": false,
+  "bytes": 20067,
+  "newlines": 425,
+  "note": "Signals deasserted before open; no explicit reset command. Driver transients at open not independently measured."
+}

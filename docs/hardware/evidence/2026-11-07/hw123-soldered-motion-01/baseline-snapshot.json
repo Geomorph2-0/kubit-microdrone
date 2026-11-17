@@ -1,0 +1,70 @@
+{
+  "source": "docs/hardware/evidence/2026-11-07/hw123-soldered-motion-01/serial.log",
+  "sha256": "28a5ac55dfee76ce3f5fc16cc0153af163127409e5c9a5b47e34b1b9c8dffead",
+  "parsed_unclipped_samples": 696,
+  "excluded_samples": [
+    {
+      "line": 499,
+      "reason": "malformed sample"
+    }
+  ],
+  "fault_records": [],
+  "application_start_lines": [
+    174
+  ],
+  "samples_outside_windows": 546,
+  "windows": [
+    {
+      "label": "component_up_initial_hands_free",
+      "start_ms": 90000,
+      "end_ms": 120000,
+      "samples": 150,
+      "observed_span_ms": 29860,
+      "largest_gap_ms": 210,
+      "raw": {
+        "mean_norm_g": 1.0719540398219511,
+        "population_sd_g": 0.0021348779978450985,
+        "absolute_mean_error_g": 0.07195403982195114,
+        "mean_axes_g": [
+          0.0008439333333333333,
+          0.0165502,
+          1.0718232
+        ],
+        "population_sd_axes_g": [
+          0.0017949098015096901,
+          0.0016247738181051539,
+          0.0021368672771138616
+        ]
+      },
+      "corrected": {
+        "mean_norm_g": 1.000651612050121,
+        "population_sd_g": 0.002094188664145815,
+        "absolute_mean_error_g": 0.0006516120501209866,
+        "mean_axes_g": [
+          -0.037172133333333336,
+          0.005074266666666666,
+          0.9999451333333333
+        ],
+        "population_sd_axes_g": [
+          0.0017876165087127107,
+          0.0016329345145745706,
+          0.0020944977875906714
+        ]
+      },
+      "gyro_raw": {
+        "mean_axes_dps": [
+          -5.360406666666667,
+          -0.6343666666666666,
+          -0.3591666666666667
+        ],
+        "population_sd_axes_dps": [
+          0.027144083865345073,
+          0.030280558485969566,
+          0.034851765458231175
+        ]
+      },
+      "improvement_g": 0.07130242777183016
+    }
+  ],
+  "acceptance": "Manual review required: fresh provenance, six stable faces, resets/faults, per-face improvement and return consistency."
+}

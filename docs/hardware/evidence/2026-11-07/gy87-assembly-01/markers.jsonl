@@ -1,0 +1,3 @@
+{"label": "capture_start; intentional reset to capture startup", "utc": "2026-11-07T11:38:19.296025+00:00", "elapsed_s": 0.198, "latest_device_ms": null}
+{"label": "STOP", "utc": "2026-11-07T11:38:42.811625+00:00", "elapsed_s": 23.714, "latest_device_ms": 333}
+{"label": "capture_end", "utc": "2026-11-07T11:38:42.811723+00:00", "elapsed_s": 23.714, "latest_device_ms": 333}

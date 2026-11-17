@@ -1,0 +1,6 @@
+{"label": "capture_start; intentional reset to capture startup", "utc": "2026-11-07T12:55:31.149845+00:00", "elapsed_s": 0.196, "latest_device_ms": null}
+{"label": "header_down_ready_hand_supported; planned_window_10000_40000", "utc": "2026-11-07T12:55:41.007075+00:00", "elapsed_s": 10.053, "latest_device_ms": 9743}
+{"label": "user_requested_start_again; previous_window_superseded_retain_data", "utc": "2026-11-07T12:56:18.067067+00:00", "elapsed_s": 47.113, "latest_device_ms": 46823}
+{"label": "header_down_restart_complete_52000_82000", "utc": "2026-11-07T12:57:12.061467+00:00", "elapsed_s": 101.108, "latest_device_ms": 100733}
+{"label": "STOP", "utc": "2026-11-07T12:57:12.147809+00:00", "elapsed_s": 101.194, "latest_device_ms": 100733}
+{"label": "capture_end", "utc": "2026-11-07T12:57:12.147882+00:00", "elapsed_s": 101.194, "latest_device_ms": 100733}

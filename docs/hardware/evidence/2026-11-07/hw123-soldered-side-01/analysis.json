@@ -1,0 +1,74 @@
+{
+  "source": "docs/hardware/evidence/2026-11-07/hw123-soldered-side-01/serial.log",
+  "sha256": "1b9840ee7e0b4e36a7430ec00f233189d5cf8c43062a90675d46b2e6ae53aa75",
+  "parsed_unclipped_samples": 255,
+  "excluded_samples": [
+    {
+      "line": 326,
+      "reason": "malformed sample"
+    },
+    {
+      "line": 330,
+      "reason": "malformed sample"
+    }
+  ],
+  "fault_records": [],
+  "application_start_lines": [
+    57
+  ],
+  "samples_outside_windows": 106,
+  "windows": [
+    {
+      "label": "first_remaining_side_hand_supported",
+      "start_ms": 10000,
+      "end_ms": 40000,
+      "samples": 149,
+      "observed_span_ms": 29660,
+      "largest_gap_ms": 210,
+      "raw": {
+        "mean_norm_g": 1.0157002534954997,
+        "population_sd_g": 0.0015415522715676458,
+        "absolute_mean_error_g": 0.01570025349549975,
+        "mean_axes_g": [
+          0.049501140939597316,
+          1.0096538926174496,
+          0.09890322147651007
+        ],
+        "population_sd_axes_g": [
+          0.002226823520973058,
+          0.0015260343445295517,
+          0.0029834141670052705
+        ]
+      },
+      "corrected": {
+        "mean_norm_g": 1.0040115931345388,
+        "population_sd_g": 0.0015352599966222391,
+        "absolute_mean_error_g": 0.0040115931345388045,
+        "mean_axes_g": [
+          0.011283825503355705,
+          1.0028677852348993,
+          0.046418724832214764
+        ],
+        "population_sd_axes_g": [
+          0.002217403281280336,
+          0.0015328960377666897,
+          0.002924402374234835
+        ]
+      },
+      "gyro_raw": {
+        "mean_axes_dps": [
+          -5.28755033557047,
+          -0.6376912751677852,
+          -0.36191275167785236
+        ],
+        "population_sd_axes_dps": [
+          0.2210431776655974,
+          0.10779348259667769,
+          0.17891953622067536
+        ]
+      },
+      "improvement_g": 0.011688660360960945
+    }
+  ],
+  "acceptance": "Hand-supported orientation/connection observation; not stationary accuracy/noise acceptance."
+}

@@ -1,0 +1,24 @@
+{
+  "files": {
+    "serial.log": {
+      "bytes": 99179,
+      "sha256": "239b76b1354a943f17ede0afb1978d17bf710b6f749e4c82ca566368ef8876b8"
+    },
+    "markers.jsonl": {
+      "bytes": 865,
+      "sha256": "2af3f8dc40c4f5dcbffa53a7c9cc245ec9112b40e2a5f170146dbc688ea8c05b"
+    },
+    "windows.json": {
+      "bytes": 574,
+      "sha256": "aa3931bda3c30af54461474ed10991ab1fc1b4dd2db36d6903486427ca1f9b93"
+    },
+    "analysis.json": {
+      "bytes": 1958,
+      "sha256": "ba69b46e4a494e349aada8ba5a6450cf2a7e97ca6c7ff50c26a018e2ebb293f3"
+    },
+    "NOTES.md": {
+      "bytes": 1650,
+      "sha256": "a66d7806559b9dce026c9c2511f98e2c4a089776daba6c895cfc005648eafcf7"
+    }
+  }
+}

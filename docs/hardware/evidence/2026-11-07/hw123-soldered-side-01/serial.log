@@ -1,0 +1,330 @@
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6380
+ho 0 tail 12 room 4
+load:0x40078000,len:15916
+load:0x40080400,len:3860
+entry 0x40080638
+I (29) boot: ESP-IDF v5.5 2nd stage bootloader
+I (29) boot: compile time Nov  2 2026 17:40:11
+I (29) boot: Multicore bootloader
+I (30) boot: chip revision: v3.1
+I (33) boot.esp32: SPI Speed      : 40MHz
+I (37) boot.esp32: SPI Mode       : DIO
+I (40) boot.esp32: SPI Flash Size : 2MB
+I (44) boot: Enabling RNG early entropy source...
+I (49) boot: Partition Table:
+I (51) boot: ## Label            Usage          Type ST Offset   Length
+I (57) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (64) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+I (71) boot:  2 factory          factory app      00 00 00010000 00100000
+I (77) boot: End of partition table
+I (80) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=09848h ( 38984) map
+I (101) esp_image: segment 1: paddr=00019870 vaddr=3ff80000 size=00020h (    32) load
+I (101) esp_image: segment 2: paddr=00019898 vaddr=3ffb0000 size=02208h (  8712) load
+I (108) esp_image: segment 3: paddr=0001baa8 vaddr=40080000 size=04570h ( 17776) load
+I (120) esp_image: segment 4: paddr=00020020 vaddr=400d0020 size=13ef0h ( 81648) map
+I (148) esp_image: segment 5: paddr=00033f18 vaddr=40084570 size=08bc0h ( 35776) load
+I (169) boot: Loaded app from partition at offset 0x10000
+I (169) boot: Disabling RNG early entropy source...
+I (179) cpu_start: Multicore app
+I (187) cpu_start: Pro cpu start user code
+I (187) cpu_start: cpu freq: 160000000 Hz
+I (188) app_init: Application information:
+I (188) app_init: Project name:     kubit_mpu6050_check
+I (193) app_init: App version:      1
+I (196) app_init: Compile time:     Nov  2 2026 17:39:16
+I (201) app_init: ELF file SHA256:  98e6c3f60...
+I (205) app_init: ESP-IDF:          v5.5
+I (209) efuse_init: Min chip rev:     v0.0
+I (213) efuse_init: Max chip rev:     v3.99 
+I (217) efuse_init: Chip rev:         v3.1
+I (221) heap_init: Initializing. RAM available for dynamic allocation:
+I (227) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM
+I (232) heap_init: At 3FFB2A90 len 0002D570 (181 KiB): DRAM
+I (237) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM
+I (243) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM
+I (248) heap_init: At 4008D130 len 00012ED0 (75 KiB): IRAM
+I (254) spi_flash: detected chip: generic
+I (257) spi_flash: flash io: dio
+W (260) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.
+I (273) main_task: Started on CPU0
+I (283) main_task: Calling app_main()
+I (283) mpu_check: Kubit ESP32 sensor-only check; no motor outputs or Wi-Fi
+I (283) mpu_check: SDA=GPIO21 SCL=GPIO22, 100 kHz; INT is not used
+I (283) mpu_check: 5 November HW-123 candidate: bench-only acceleration correction; +/-2 g, gyro raw +/-250 dps
+I (293) mpu_check: Candidate is specific to this HW-123; not validated for GY-521 or flight.
+I (303) mpu_check: Found device at 0x68; WHO_AM_I=0x68 (MPU6050 expects 0x68)
+I (513) mpu_check: Readings at 5 Hz: acceleration in g; angular rate in degrees/second.
+I (513) mpu_check: Raw and candidate-corrected acceleration side by side; gyro is uncorrected.
+I (513) mpu_check: raw_accel[g]=+0.05847,+1.00952,+0.09021 raw_norm=1.01523 corrected_accel[g]=+0.02022,+1.00273,+0.03790 corrected_norm=1.00365 gyro_raw[dps]=-5.267,-0.626,-0.298
+I (733) mpu_check: raw_accel[g]=+0.05762,+1.01050,+0.08887 raw_norm=1.01603 corrected_accel[g]=+0.01937,+1.00372,+0.03658 corrected_norm=1.00457 gyro_raw[dps]=-5.412,-0.626,-0.443
+I (933) mpu_check: raw_accel[g]=+0.05432,+1.01135,+0.09167 raw_norm=1.01695 corrected_accel[g]=+0.01608,+1.00457,+0.03933 corrected_norm=1.00547 gyro_raw[dps]=-5.557,-0.496,-0.466
+I (1133) mpu_check: raw_accel[g]=+0.05481,+1.00854,+0.08948 raw_norm=1.01399 corrected_accel[g]=+0.01657,+1.00175,+0.03718 corrected_norm=1.00258 gyro_raw[dps]=-5.351,-0.626,-0.267
+I (1333) mpu_check: raw_accel[g]=+0.05798,+1.01050,+0.08704 raw_norm=1.01590 corrected_accel[g]=+0.01973,+1.00372,+0.03479 corrected_norm=1.00451 gyro_raw[dps]=-5.443,-0.550,-0.565
+I (1533) mpu_check: raw_accel[g]=+0.05591,+1.00818,+0.08508 raw_norm=1.01331 corrected_accel[g]=+0.01766,+1.00139,+0.03287 corrected_norm=1.00208 gyro_raw[dps]=-5.374,-0.779,+0.008
+I (1733) mpu_check: raw_accel[g]=+0.06372,+1.01196,+0.09448 raw_norm=1.01836 corrected_accel[g]=+0.02545,+1.00519,+0.04209 corrected_norm=1.00639 gyro_raw[dps]=-4.672,-0.824,+0.550
+I (1933) mpu_check: raw_accel[g]=+0.05457,+1.01184,+0.08984 raw_norm=1.01729 corrected_accel[g]=+0.01633,+1.00506,+0.03754 corrected_norm=1.00590 gyro_raw[dps]=-5.458,-0.679,-0.107
+I (2133) mpu_check: raw_accel[g]=+0.05176,+1.00879,+0.09106 raw_norm=1.01421 corrected_accel[g]=+0.01353,+1.00200,+0.03874 corrected_norm=1.00284 gyro_raw[dps]=-4.626,-0.595,-0.359
+I (2333) mpu_check: raw_accel[g]=+0.05017,+1.01355,+0.09253 raw_norm=1.01900 corrected_accel[g]=+0.01195,+1.00678,+0.04017 corrected_norm=1.00765 gyro_raw[dps]=-4.344,-0.725,+0.145
+I (2533) mpu_check: raw_accel[g]=+0.04065,+1.01050,+0.09241 raw_norm=1.01553 corrected_accel[g]=+0.00247,+1.00372,+0.04005 corrected_norm=1.00452 gyro_raw[dps]=-6.122,-0.519,-0.565
+I (2733) mpu_check: raw_accel[g]=+0.04395,+1.00891,+0.09692 raw_norm=1.01451 corrected_accel[g]=+0.00575,+1.00212,+0.04448 corrected_norm=1.00312 gyro_raw[dps]=-7.344,-0.282,-2.649
+I (2933) mpu_check: raw_accel[g]=+0.04419,+1.00061,+0.10266 raw_norm=1.00683 corrected_accel[g]=+0.00599,+0.99378,+0.05010 corrected_norm=0.99506 gyro_raw[dps]=-6.672,-0.252,-2.000
+I (3133) mpu_check: raw_accel[g]=+0.04456,+1.00818,+0.10229 raw_norm=1.01433 corrected_accel[g]=+0.00636,+1.00139,+0.04974 corrected_norm=1.00264 gyro_raw[dps]=-6.412,-0.809,-0.649
+I (3333) mpu_check: raw_accel[g]=+0.04773,+1.00854,+0.09363 raw_norm=1.01401 corrected_accel[g]=+0.00952,+1.00175,+0.04125 corrected_norm=1.00265 gyro_raw[dps]=-5.489,-0.473,-0.840
+I (3533) mpu_check: raw_accel[g]=+0.05298,+1.01501,+0.09363 raw_norm=1.02070 corrected_accel[g]=+0.01475,+1.00825,+0.04125 corrected_norm=1.00920 gyro_raw[dps]=-4.542,-0.870,-0.130
+I (3733) mpu_check: raw_accel[g]=+0.05249,+1.01025,+0.09778 raw_norm=1.01633 corrected_accel[g]=+0.01426,+1.00347,+0.04532 corrected_norm=1.00459 gyro_raw[dps]=-6.099,-0.122,-0.504
+I (3933) mpu_check: raw_accel[g]=+0.05322,+1.00525,+0.09607 raw_norm=1.01123 corrected_accel[g]=+0.01499,+0.99844,+0.04364 corrected_norm=0.99951 gyro_raw[dps]=-5.611,-0.450,-0.366
+I (4133) mpu_check: raw_accel[g]=+0.05249,+1.01318,+0.09656 raw_norm=1.01913 corrected_accel[g]=+0.01426,+1.00641,+0.04412 corrected_norm=1.00748 gyro_raw[dps]=-4.656,-1.290,+0.687
+I (4333) mpu_check: raw_accel[g]=+0.06433,+1.02356,+0.09875 raw_norm=1.03032 corrected_accel[g]=+0.02605,+1.01684,+0.04627 corrected_norm=1.01822 gyro_raw[dps]=-3.756,-0.870,-0.076
+I (4533) mpu_check: raw_accel[g]=+0.05469,+1.01428,+0.10437 raw_norm=1.02110 corrected_accel[g]=+0.01645,+1.00752,+0.05178 corrected_norm=1.00898 gyro_raw[dps]=-5.725,-0.611,-0.237
+I (4733) mpu_check: raw_accel[g]=+0.04956,+1.00647,+0.09558 raw_norm=1.01221 corrected_accel[g]=+0.01134,+0.99967,+0.04316 corrected_norm=1.00066 gyro_raw[dps]=-5.252,-0.489,-0.542
+I (4933) mpu_check: raw_accel[g]=+0.04883,+1.01135,+0.09155 raw_norm=1.01666 corrected_accel[g]=+0.01061,+1.00457,+0.03922 corrected_norm=1.00540 gyro_raw[dps]=-4.695,-0.527,-0.626
+I (5133) mpu_check: raw_accel[g]=+0.05273,+1.00781,+0.09753 raw_norm=1.01389 corrected_accel[g]=+0.01450,+1.00102,+0.04508 corrected_norm=1.00214 gyro_raw[dps]=-4.939,-0.557,-0.466
+I (5333) mpu_check: raw_accel[g]=+0.05212,+1.01355,+0.09570 raw_norm=1.01939 corrected_accel[g]=+0.01390,+1.00678,+0.04328 corrected_norm=1.00781 gyro_raw[dps]=-5.435,-0.687,-0.466
+I (5333) mpu_check: Read totals: valid=25 invalid=0 transport_failed=0
+I (5543) mpu_check: raw_accel[g]=+0.05200,+1.00720,+0.09802 raw_norm=1.01330 corrected_accel[g]=+0.01377,+1.00040,+0.04556 corrected_norm=1.00154 gyro_raw[dps]=-5.885,-0.382,-0.580
+I (5743) mpu_check: raw_accel[g]=+0.05151,+1.00781,+0.10120 raw_norm=1.01419 corrected_accel[g]=+0.01329,+1.00102,+0.04867 corrected_norm=1.00229 gyro_raw[dps]=-5.397,-0.687,-0.420
+I (5943) mpu_check: raw_accel[g]=+0.04932,+1.00964,+0.09314 raw_norm=1.01513 corrected_accel[g]=+0.01110,+1.00286,+0.04077 corrected_norm=1.00375 gyro_raw[dps]=-5.618,-0.527,-0.641
+I (6143) mpu_check: raw_accel[g]=+0.04895,+1.00989,+0.09436 raw_norm=1.01547 corrected_accel[g]=+0.01074,+1.00310,+0.04197 corrected_norm=1.00404 gyro_raw[dps]=-5.321,-0.656,-0.420
+I (6343) mpu_check: raw_accel[g]=+0.05078,+1.00757,+0.09875 raw_norm=1.01367 corrected_accel[g]=+0.01256,+1.00077,+0.04627 corrected_norm=1.00192 gyro_raw[dps]=-5.702,-0.573,-0.336
+I (6543) mpu_check: raw_accel[g]=+0.05444,+1.00903,+0.09485 raw_norm=1.01494 corrected_accel[g]=+0.01621,+1.00224,+0.04245 corrected_norm=1.00327 gyro_raw[dps]=-4.954,-0.809,-0.115
+I (6743) mpu_check: raw_accel[g]=+0.05066,+1.01038,+0.09241 raw_norm=1.01586 corrected_accel[g]=+0.01244,+1.00359,+0.04005 corrected_norm=1.00447 gyro_raw[dps]=-5.023,-0.794,-0.298
+I (6943) mpu_check: raw_accel[g]=+0.05005,+1.00952,+0.09460 raw_norm=1.01518 corrected_accel[g]=+0.01183,+1.00273,+0.04221 corrected_norm=1.00369 gyro_raw[dps]=-6.115,-0.374,-1.031
+I (7143) mpu_check: raw_accel[g]=+0.05103,+1.01025,+0.09729 raw_norm=1.01621 corrected_accel[g]=+0.01280,+1.00347,+0.04484 corrected_norm=1.00455 gyro_raw[dps]=-5.504,-0.710,-0.397
+I (7343) mpu_check: raw_accel[g]=+0.05078,+1.01184,+0.09399 raw_norm=1.01747 corrected_accel[g]=+0.01256,+1.00506,+0.04161 corrected_norm=1.00600 gyro_raw[dps]=-5.527,-0.534,-0.359
+I (7543) mpu_check: raw_accel[g]=+0.05164,+1.00916,+0.09839 raw_norm=1.01525 corrected_accel[g]=+0.01341,+1.00237,+0.04591 corrected_norm=1.00351 gyro_raw[dps]=-4.969,-0.672,-0.244
+I (7743) mpu_check: raw_accel[g]=+0.05103,+1.00818,+0.09705 raw_norm=1.01412 corrected_accel[g]=+0.01280,+1.00139,+0.04460 corrected_norm=1.00246 gyro_raw[dps]=-5.282,-0.641,-0.305
+I (7943) mpu_check: raw_accel[g]=+0.05042,+1.01050,+0.09351 raw_norm=1.01607 corrected_accel[g]=+0.01219,+1.00372,+0.04113 corrected_norm=1.00463 gyro_raw[dps]=-5.183,-0.763,-0.321
+I (8143) mpu_check: raw_accel[g]=+0.05078,+1.01123,+0.09668 raw_norm=1.01711 corrected_accel[g]=+0.01256,+1.00445,+0.04424 corrected_norm=1.00550 gyro_raw[dps]=-5.298,-0.641,-0.298
+I (8343) mpu_check: raw_accel[g]=+0.05237,+1.00781,+0.09570 raw_norm=1.01370 corrected_accel[g]=+0.01414,+1.00102,+0.04328 corrected_norm=1.00205 gyro_raw[dps]=-5.084,-0.626,-0.313
+I (8543) mpu_check: raw_accel[g]=+0.04724,+1.00916,+0.09546 raw_norm=1.01476 corrected_accel[g]=+0.00903,+1.00237,+0.04304 corrected_norm=1.00333 gyro_raw[dps]=-5.023,-0.718,-0.351
+I (8743) mpu_check: raw_accel[g]=+0.04883,+1.00977,+0.09448 raw_norm=1.01535 corrected_accel[g]=+0.01061,+1.00298,+0.04209 corrected_norm=1.00392 gyro_raw[dps]=-5.359,-0.550,-0.321
+I (8943) mpu_check: raw_accel[g]=+0.04822,+1.01135,+0.08972 raw_norm=1.01647 corrected_accel[g]=+0.01001,+1.00457,+0.03742 corrected_norm=1.00532 gyro_raw[dps]=-4.878,-0.748,-0.229
+I (9143) mpu_check: raw_accel[g]=+0.05432,+1.01343,+0.09546 raw_norm=1.01936 corrected_accel[g]=+0.01608,+1.00666,+0.04304 corrected_norm=1.00771 gyro_raw[dps]=-5.565,-0.382,-0.229
+I (9343) mpu_check: raw_accel[g]=+0.05103,+1.01062,+0.09619 raw_norm=1.01647 corrected_accel[g]=+0.01280,+1.00384,+0.04376 corrected_norm=1.00487 gyro_raw[dps]=-5.290,-0.527,-0.221
+I (9543) mpu_check: raw_accel[g]=+0.05176,+1.01160,+0.09924 raw_norm=1.01777 corrected_accel[g]=+0.01353,+1.00482,+0.04675 corrected_norm=1.00600 gyro_raw[dps]=-5.550,-0.595,-0.420
+I (9743) mpu_check: raw_accel[g]=+0.05115,+1.00940,+0.09924 raw_norm=1.01556 corrected_accel[g]=+0.01292,+1.00261,+0.04675 corrected_norm=1.00378 gyro_raw[dps]=-5.359,-0.527,-0.275
+I (9943) mpu_check: raw_accel[g]=+0.04919,+1.01062,+0.09631 raw_norm=1.01639 corrected_accel[g]=+0.01098,+1.00384,+0.04388 corrected_norm=1.00486 gyro_raw[dps]=-5.664,-0.405,-0.794
+I (10143) mpu_check: raw_accel[g]=+0.04968,+1.00928,+0.10388 raw_norm=1.01583 corrected_accel[g]=+0.01147,+1.00249,+0.05130 corrected_norm=1.00387 gyro_raw[dps]=-5.275,-0.832,-0.542
+I (10343) mpu_check: raw_accel[g]=+0.05029,+1.00842,+0.10205 raw_norm=1.01482 corrected_accel[g]=+0.01207,+1.00163,+0.04950 corrected_norm=1.00293 gyro_raw[dps]=-5.710,-0.580,-0.496
+I (10343) mpu_check: Read totals: valid=50 invalid=0 transport_failed=0
+I (10553) mpu_check: raw_accel[g]=+0.05225,+1.00732,+0.10254 raw_norm=1.01388 corrected_accel[g]=+0.01402,+1.00053,+0.04998 corrected_norm=1.00187 gyro_raw[dps]=-5.191,-0.527,-0.298
+I (10753) mpu_check: raw_accel[g]=+0.04871,+1.01099,+0.10107 raw_norm=1.01719 corrected_accel[g]=+0.01049,+1.00421,+0.04855 corrected_norm=1.00543 gyro_raw[dps]=-5.695,-0.489,-0.649
+I (10953) mpu_check: raw_accel[g]=+0.04871,+1.01099,+0.09692 raw_norm=1.01679 corrected_accel[g]=+0.01049,+1.00421,+0.04448 corrected_norm=1.00525 gyro_raw[dps]=-5.122,-0.649,-0.206
+I (11153) mpu_check: raw_accel[g]=+0.05029,+1.00916,+0.10449 raw_norm=1.01580 corrected_accel[g]=+0.01207,+1.00237,+0.05190 corrected_norm=1.00378 gyro_raw[dps]=-4.947,-0.496,-0.489
+I (11353) mpu_check: raw_accel[g]=+0.04956,+1.01208,+0.10132 raw_norm=1.01835 corrected_accel[g]=+0.01134,+1.00531,+0.04879 corrected_norm=1.00656 gyro_raw[dps]=-5.153,-0.809,-0.221
+I (11553) mpu_check: raw_accel[g]=+0.05188,+1.00916,+0.10181 raw_norm=1.01560 corrected_accel[g]=+0.01365,+1.00237,+0.04926 corrected_norm=1.00367 gyro_raw[dps]=-4.511,-0.939,+0.221
+I (11753) mpu_check: raw_accel[g]=+0.05151,+1.01025,+0.10059 raw_norm=1.01655 corrected_accel[g]=+0.01329,+1.00347,+0.04807 corrected_norm=1.00471 gyro_raw[dps]=-5.237,-0.450,-0.221
+I (11953) mpu_check: raw_accel[g]=+0.05090,+1.00867,+0.10266 raw_norm=1.01515 corrected_accel[g]=+0.01268,+1.00188,+0.05010 corrected_norm=1.00321 gyro_raw[dps]=-5.565,-0.672,-0.344
+I (12153) mpu_check: raw_accel[g]=+0.04895,+1.00720,+0.10046 raw_norm=1.01338 corrected_accel[g]=+0.01074,+1.00040,+0.04795 corrected_norm=1.00161 gyro_raw[dps]=-6.046,-0.466,-0.595
+I (12353) mpu_check: raw_accel[g]=+0.04749,+1.00879,+0.10034 raw_norm=1.01488 corrected_accel[g]=+0.00928,+1.00200,+0.04783 corrected_norm=1.00318 gyro_raw[dps]=-5.504,-0.771,-0.290
+I (12553) mpu_check: raw_accel[g]=+0.04871,+1.01172,+0.09875 raw_norm=1.01769 corrected_accel[g]=+0.01049,+1.00494,+0.04627 corrected_norm=1.00606 gyro_raw[dps]=-5.198,-0.756,-0.237
+I (12753) mpu_check: raw_accel[g]=+0.04907,+1.01086,+0.10217 raw_norm=1.01720 corrected_accel[g]=+0.01086,+1.00408,+0.04962 corrected_norm=1.00537 gyro_raw[dps]=-4.786,-0.847,-0.122
+I (12953) mpu_check: raw_accel[g]=+0.04895,+1.01038,+0.10010 raw_norm=1.01650 corrected_accel[g]=+0.01074,+1.00359,+0.04759 corrected_norm=1.00478 gyro_raw[dps]=-5.656,-0.420,-0.550
+I (13153) mpu_check: raw_accel[g]=+0.05005,+1.01050,+0.09827 raw_norm=1.01650 corrected_accel[g]=+0.01183,+1.00372,+0.04580 corrected_norm=1.00483 gyro_raw[dps]=-5.405,-0.626,-0.573
+I (13353) mpu_check: raw_accel[g]=+0.05273,+1.01013,+0.09790 raw_norm=1.01623 corrected_accel[g]=+0.01450,+1.00335,+0.04544 corrected_norm=1.00448 gyro_raw[dps]=-5.053,-0.641,-0.397
+I (13553) mpu_check: raw_accel[g]=+0.05273,+1.00928,+0.10352 raw_norm=1.01594 corrected_accel[g]=+0.01450,+1.00249,+0.05094 corrected_norm=1.00389 gyro_raw[dps]=-5.176,-0.763,-0.427
+I (13753) mpu_check: raw_accel[g]=+0.04749,+1.00879,+0.09949 raw_norm=1.01479 corrected_accel[g]=+0.00928,+1.00200,+0.04699 corrected_norm=1.00314 gyro_raw[dps]=-5.466,-0.763,-0.435
+I (13953) mpu_check: raw_accel[g]=+0.04797,+1.01001,+0.10120 raw_norm=1.01620 corrected_accel[g]=+0.00976,+1.00322,+0.04867 corrected_norm=1.00445 gyro_raw[dps]=-5.191,-0.748,-0.191
+I (14153) mpu_check: raw_accel[g]=+0.04797,+1.00732,+0.09949 raw_norm=1.01336 corrected_accel[g]=+0.00976,+1.00053,+0.04699 corrected_norm=1.00168 gyro_raw[dps]=-5.176,-0.618,-0.450
+I (14353) mpu_check: raw_accel[g]=+0.05298,+1.01013,+0.10071 raw_norm=1.01652 corrected_accel[g]=+0.01475,+1.00335,+0.04819 corrected_norm=1.00461 gyro_raw[dps]=-5.550,-0.511,-0.664
+I (14553) mpu_check: raw_accel[g]=+0.05310,+1.00854,+0.09900 raw_norm=1.01478 corrected_accel[g]=+0.01487,+1.00175,+0.04651 corrected_norm=1.00294 gyro_raw[dps]=-5.298,-0.672,-0.496
+I (14753) mpu_check: raw_accel[g]=+0.04883,+1.01147,+0.09827 raw_norm=1.01741 corrected_accel[g]=+0.01061,+1.00470,+0.04580 corrected_norm=1.00580 gyro_raw[dps]=-5.366,-0.740,-0.389
+I (14953) mpu_check: raw_accel[g]=+0.05396,+1.00867,+0.10010 raw_norm=1.01506 corrected_accel[g]=+0.01572,+1.00188,+0.04759 corrected_norm=1.00313 gyro_raw[dps]=-5.389,-0.626,-0.351
+I (15153) mpu_check: raw_accel[g]=+0.05347,+1.00940,+0.09924 raw_norm=1.01567 corrected_accel[g]=+0.01523,+1.00261,+0.04675 corrected_norm=1.00382 gyro_raw[dps]=-5.550,-0.557,-0.595
+I (15353) mpu_check: raw_accel[g]=+0.05286,+1.00757,+0.09717 raw_norm=1.01362 corrected_accel[g]=+0.01463,+1.00077,+0.04472 corrected_norm=1.00188 gyro_raw[dps]=-5.359,-0.626,-0.420
+I (15353) mpu_check: Read totals: valid=75 invalid=0 transport_failed=0
+I (15563) mpu_check: raw_accel[g]=+0.05176,+1.01013,+0.10156 raw_norm=1.01654 corrected_accel[g]=+0.01353,+1.00335,+0.04903 corrected_norm=1.00464 gyro_raw[dps]=-5.473,-0.649,-0.244
+I (15763) mpu_check: raw_accel[g]=+0.04883,+1.00916,+0.09839 raw_norm=1.01512 corrected_accel[g]=+0.01061,+1.00237,+0.04591 corrected_norm=1.00347 gyro_raw[dps]=-5.160,-0.702,-0.427
+I (15963) mpu_check: raw_accel[g]=+0.04980,+1.00781,+0.10083 raw_norm=1.01407 corrected_accel[g]=+0.01159,+1.00102,+0.04831 corrected_norm=1.00225 gyro_raw[dps]=-5.321,-0.626,-0.435
+I (16163) mpu_check: raw_accel[g]=+0.04822,+1.01196,+0.09961 raw_norm=1.01800 corrected_accel[g]=+0.01001,+1.00519,+0.04711 corrected_norm=1.00634 gyro_raw[dps]=-5.107,-0.756,-0.313
+I (16363) mpu_check: raw_accel[g]=+0.05042,+1.01013,+0.09863 raw_norm=1.01619 corrected_accel[g]=+0.01219,+1.00335,+0.04615 corrected_norm=1.00448 gyro_raw[dps]=-5.176,-0.733,-0.313
+I (16563) mpu_check: raw_accel[g]=+0.04688,+1.00818,+0.09888 raw_norm=1.01410 corrected_accel[g]=+0.00867,+1.00139,+0.04639 corrected_norm=1.00250 gyro_raw[dps]=-5.053,-0.740,-0.252
+I (16763) mpu_check: raw_accel[g]=+0.04773,+1.01038,+0.09814 raw_norm=1.01625 corrected_accel[g]=+0.00952,+1.00359,+0.04568 corrected_norm=1.00468 gyro_raw[dps]=-5.145,-0.634,-0.420
+I (16963) mpu_check: raw_accel[g]=+0.04773,+1.01172,+0.09717 raw_norm=1.01749 corrected_accel[g]=+0.00952,+1.00494,+0.04472 corrected_norm=1.00598 gyro_raw[dps]=-5.221,-0.573,-0.496
+I (17163) mpu_check: raw_accel[g]=+0.04871,+1.01013,+0.09827 raw_norm=1.01607 corrected_accel[g]=+0.01049,+1.00335,+0.04580 corrected_norm=1.00445 gyro_raw[dps]=-5.481,-0.519,-0.458
+I (17363) mpu_check: raw_accel[g]=+0.04724,+1.00696,+0.09753 raw_norm=1.01277 corrected_accel[g]=+0.00903,+1.00016,+0.04508 corrected_norm=1.00121 gyro_raw[dps]=-5.099,-0.679,-0.260
+I (17563) mpu_check: raw_accel[g]=+0.05151,+1.00977,+0.09875 raw_norm=1.01589 corrected_accel[g]=+0.01329,+1.00298,+0.04627 corrected_norm=1.00413 gyro_raw[dps]=-5.389,-0.542,+0.000
+I (17763) mpu_check: raw_accel[g]=+0.04749,+1.00964,+0.09607 raw_norm=1.01531 corrected_accel[g]=+0.00928,+1.00286,+0.04364 corrected_norm=1.00385 gyro_raw[dps]=-5.313,-0.542,-0.336
+I (17963) mpu_check: raw_accel[g]=+0.04871,+1.01001,+0.09912 raw_norm=1.01603 corrected_accel[g]=+0.01049,+1.00322,+0.04663 corrected_norm=1.00436 gyro_raw[dps]=-5.405,-0.740,-0.267
+I (18163) mpu_check: raw_accel[g]=+0.04956,+1.01233,+0.09888 raw_norm=1.01835 corrected_accel[g]=+0.01134,+1.00556,+0.04639 corrected_norm=1.00669 gyro_raw[dps]=-5.229,-0.611,-0.580
+I (18363) mpu_check: raw_accel[g]=+0.04980,+1.01086,+0.09961 raw_norm=1.01698 corrected_accel[g]=+0.01159,+1.00408,+0.04711 corrected_norm=1.00525 gyro_raw[dps]=-5.153,-0.756,-0.397
+I (18563) mpu_check: raw_accel[g]=+0.04822,+1.00732,+0.09912 raw_norm=1.01334 corrected_accel[g]=+0.01001,+1.00053,+0.04663 corrected_norm=1.00166 gyro_raw[dps]=-5.496,-0.595,-0.397
+I (18763) mpu_check: raw_accel[g]=+0.04565,+1.00952,+0.10217 raw_norm=1.01571 corrected_accel[g]=+0.00745,+1.00273,+0.04962 corrected_norm=1.00399 gyro_raw[dps]=-5.580,-0.481,-0.641
+I (18963) mpu_check: raw_accel[g]=+0.04907,+1.00952,+0.10217 raw_norm=1.01586 corrected_accel[g]=+0.01086,+1.00273,+0.04962 corrected_norm=1.00402 gyro_raw[dps]=-5.115,-0.702,-0.145
+I (19163) mpu_check: raw_accel[g]=+0.04736,+1.00769,+0.09229 raw_norm=1.01302 corrected_accel[g]=+0.00916,+1.00089,+0.03993 corrected_norm=1.00173 gyro_raw[dps]=-5.198,-0.672,-0.382
+I (19363) mpu_check: raw_accel[g]=+0.04639,+1.00952,+0.09900 raw_norm=1.01542 corrected_accel[g]=+0.00818,+1.00273,+0.04651 corrected_norm=1.00385 gyro_raw[dps]=-5.313,-0.595,-0.366
+I (19563) mpu_check: raw_accel[g]=+0.04529,+1.00793,+0.09375 raw_norm=1.01330 corrected_accel[g]=+0.00709,+1.00114,+0.04137 corrected_norm=1.00202 gyro_raw[dps]=-5.580,-0.573,-0.534
+I (19763) mpu_check: raw_accel[g]=+0.04822,+1.01196,+0.10181 raw_norm=1.01821 corrected_accel[g]=+0.01001,+1.00519,+0.04926 corrected_norm=1.00644 gyro_raw[dps]=-5.511,-0.382,-0.504
+I (19963) mpu_check: raw_accel[g]=+0.04907,+1.00684,+0.09985 raw_norm=1.01296 corrected_accel[g]=+0.01086,+1.00004,+0.04735 corrected_norm=1.00122 gyro_raw[dps]=-5.458,-0.565,-0.473
+I (20163) mpu_check: raw_accel[g]=+0.04736,+1.01001,+0.10120 raw_norm=1.01617 corrected_accel[g]=+0.00916,+1.00322,+0.04867 corrected_norm=1.00445 gyro_raw[dps]=-5.588,-0.374,-0.374
+I (20363) mpu_check: raw_accel[g]=+0.04993,+1.01038,+0.10168 raw_norm=1.01671 corrected_accel[g]=+0.01171,+1.00359,+0.04914 corrected_norm=1.00486 gyro_raw[dps]=-5.824,-0.412,-1.038
+I (20363) mpu_check: Read totals: valid=100 invalid=0 transport_failed=0
+I (20573) mpu_check: raw_accel[g]=+0.04492,+1.00757,+0.10229 raw_norm=1.01374 corrected_accel[g]=+0.00672,+1.00077,+0.04974 corrected_norm=1.00203 gyro_raw[dps]=-5.031,-0.603,-0.153
+I (20773) mpu_check: raw_accel[g]=+0.04407,+1.00977,+0.10486 raw_norm=1.01615 corrected_accel[g]=+0.00587,+1.00298,+0.05226 corrected_norm=1.00436 gyro_raw[dps]=-5.893,-0.626,-0.779
+I (20973) mpu_check: raw_accel[g]=+0.04321,+1.00952,+0.10181 raw_norm=1.01556 corrected_accel[g]=+0.00502,+1.00273,+0.04926 corrected_norm=1.00396 gyro_raw[dps]=-4.870,-0.519,-0.443
+I (21173) mpu_check: raw_accel[g]=+0.04553,+1.00952,+0.10315 raw_norm=1.01580 corrected_accel[g]=+0.00733,+1.00273,+0.05058 corrected_norm=1.00404 gyro_raw[dps]=-4.901,-0.557,-0.344
+I (21373) mpu_check: raw_accel[g]=+0.04602,+1.01062,+0.10071 raw_norm=1.01667 corrected_accel[g]=+0.00782,+1.00384,+0.04819 corrected_norm=1.00502 gyro_raw[dps]=-5.550,-0.504,-0.450
+I (21573) mpu_check: raw_accel[g]=+0.04749,+1.00977,+0.10925 raw_norm=1.01677 corrected_accel[g]=+0.00928,+1.00298,+0.05656 corrected_norm=1.00462 gyro_raw[dps]=-4.725,-0.656,-0.183
+I (21773) mpu_check: raw_accel[g]=+0.04590,+1.00928,+0.10376 raw_norm=1.01563 corrected_accel[g]=+0.00770,+1.00249,+0.05118 corrected_norm=1.00382 gyro_raw[dps]=-5.099,-0.611,-0.305
+I (21973) mpu_check: raw_accel[g]=+0.04797,+1.01172,+0.10461 raw_norm=1.01824 corrected_accel[g]=+0.00976,+1.00494,+0.05202 corrected_norm=1.00633 gyro_raw[dps]=-5.031,-0.748,-0.176
+I (22173) mpu_check: raw_accel[g]=+0.04663,+1.00830,+0.10449 raw_norm=1.01477 corrected_accel[g]=+0.00843,+1.00151,+0.05190 corrected_norm=1.00289 gyro_raw[dps]=-5.092,-0.710,-0.389
+I (22373) mpu_check: raw_accel[g]=+0.04871,+1.01111,+0.10059 raw_norm=1.01727 corrected_accel[g]=+0.01049,+1.00433,+0.04807 corrected_norm=1.00553 gyro_raw[dps]=-5.214,-0.595,-0.290
+I (22573) mpu_check: raw_accel[g]=+0.04651,+1.00891,+0.10364 raw_norm=1.01529 corrected_accel[g]=+0.00830,+1.00212,+0.05106 corrected_norm=1.00346 gyro_raw[dps]=-5.351,-0.374,-1.076
+I (22773) mpu_check: raw_accel[g]=+0.04858,+1.01233,+0.10034 raw_norm=1.01845 corrected_accel[g]=+0.01037,+1.00556,+0.04783 corrected_norm=1.00675 gyro_raw[dps]=-4.641,-0.863,+0.626
+I (22973) mpu_check: raw_accel[g]=+0.04431,+1.00842,+0.10229 raw_norm=1.01457 corrected_accel[g]=+0.00612,+1.00163,+0.04974 corrected_norm=1.00288 gyro_raw[dps]=-5.229,-0.588,-0.076
+I (23173) mpu_check: raw_accel[g]=+0.05078,+1.01013,+0.09839 raw_norm=1.01618 corrected_accel[g]=+0.01256,+1.00335,+0.04591 corrected_norm=1.00448 gyro_raw[dps]=-5.328,-0.618,-0.267
+I (23373) mpu_check: raw_accel[g]=+0.05029,+1.00879,+0.09985 raw_norm=1.01497 corrected_accel[g]=+0.01207,+1.00200,+0.04735 corrected_norm=1.00319 gyro_raw[dps]=-5.206,-0.626,-0.389
+I (23573) mpu_check: raw_accel[g]=+0.04700,+1.00977,+0.09790 raw_norm=1.01559 corrected_accel[g]=+0.00879,+1.00298,+0.04544 corrected_norm=1.00405 gyro_raw[dps]=-5.420,-0.679,-0.336
+I (23773) mpu_check: raw_accel[g]=+0.04858,+1.01086,+0.09631 raw_norm=1.01660 corrected_accel[g]=+0.01037,+1.00408,+0.04388 corrected_norm=1.00510 gyro_raw[dps]=-5.130,-0.756,-0.382
+I (23973) mpu_check: raw_accel[g]=+0.04907,+1.00671,+0.10022 raw_norm=1.01288 corrected_accel[g]=+0.01086,+0.99991,+0.04771 corrected_norm=1.00111 gyro_raw[dps]=-5.305,-0.672,-0.405
+I (24173) mpu_check: raw_accel[g]=+0.04932,+1.01392,+0.09424 raw_norm=1.01948 corrected_accel[g]=+0.01110,+1.00715,+0.04185 corrected_norm=1.00808 gyro_raw[dps]=-5.443,-0.664,-0.611
+I (24373) mpu_check: raw_accel[g]=+0.04517,+1.00989,+0.10461 raw_norm=1.01630 corrected_accel[g]=+0.00697,+1.00310,+0.05202 corrected_norm=1.00447 gyro_raw[dps]=-5.366,-0.626,-0.374
+I (24573) mpu_check: raw_accel[g]=+0.04773,+1.00879,+0.10107 raw_norm=1.01496 corrected_accel[g]=+0.00952,+1.00200,+0.04855 corrected_norm=1.00322 gyro_raw[dps]=-5.260,-0.573,-0.328
+I (24773) mpu_check: raw_accel[g]=+0.04578,+1.00903,+0.09534 raw_norm=1.01456 corrected_accel[g]=+0.00757,+1.00224,+0.04292 corrected_norm=1.00319 gyro_raw[dps]=-5.634,-0.634,-0.618
+I (24973) mpu_check: raw_accel[g]=+0.05200,+1.01062,+0.09900 raw_norm=1.01679 corrected_accel[g]=+0.01377,+1.00384,+0.04651 corrected_norm=1.00501 gyro_raw[dps]=-5.412,-0.595,-0.374
+I (25173) mpu_check: raw_accel[g]=+0.04370,+1.01013,+0.10352 raw_norm=1.01636 corrected_accel[g]=+0.00551,+1.00335,+0.05094 corrected_norm=1.00465 gyro_raw[dps]=-5.191,-0.771,-0.321
+I (25373) mpu_check: raw_accel[g]=+0.04602,+1.01013,+0.10181 raw_norm=1.01629 corrected_accel[g]=+0.00782,+1.00335,+0.04926 corrected_norm=1.00459 gyro_raw[dps]=-5.115,-0.756,-0.282
+I (25373) mpu_check: Read totals: valid=125 invalid=0 transport_failed=0
+I (25583) mpu_check: raw_accel[g]=+0.04907,+1.01038,+0.09753 raw_norm=1.01626 corrected_accel[g]=+0.01086,+1.00359,+0.04508 corrected_norm=1.00466 gyro_raw[dps]=-5.573,-0.473,-0.611
+I (25783) mpu_check: raw_accel[g]=+0.05042,+1.00952,+0.10193 raw_norm=1.01591 corrected_accel[g]=+0.01219,+1.00273,+0.04938 corrected_norm=1.00402 gyro_raw[dps]=-5.221,-0.710,-0.267
+I (25983) mpu_check: raw_accel[g]=+0.04993,+1.00757,+0.09863 raw_norm=1.01361 corrected_accel[g]=+0.01171,+1.00077,+0.04615 corrected_norm=1.00190 gyro_raw[dps]=-5.229,-0.733,-0.115
+I (26183) mpu_check: raw_accel[g]=+0.04956,+1.01208,+0.09949 raw_norm=1.01817 corrected_accel[g]=+0.01134,+1.00531,+0.04699 corrected_norm=1.00647 gyro_raw[dps]=-5.557,-0.542,-0.389
+I (26383) mpu_check: raw_accel[g]=+0.05103,+1.01160,+0.10034 raw_norm=1.01784 corrected_accel[g]=+0.01280,+1.00482,+0.04783 corrected_norm=1.00604 gyro_raw[dps]=-5.420,-0.626,-0.275
+I (26583) mpu_check: raw_accel[g]=+0.04858,+1.01160,+0.10120 raw_norm=1.01781 corrected_accel[g]=+0.01037,+1.00482,+0.04867 corrected_norm=1.00605 gyro_raw[dps]=-5.504,-0.580,-0.481
+I (26783) mpu_check: raw_accel[g]=+0.05225,+1.01160,+0.10181 raw_norm=1.01805 corrected_accel[g]=+0.01402,+1.00482,+0.04926 corrected_norm=1.00612 gyro_raw[dps]=-5.092,-0.626,-0.260
+I (26983) mpu_check: raw_accel[g]=+0.04980,+1.01062,+0.09961 raw_norm=1.01674 corrected_accel[g]=+0.01159,+1.00384,+0.04711 corrected_norm=1.00501 gyro_raw[dps]=-5.176,-0.672,-0.389
+I (27183) mpu_check: raw_accel[g]=+0.04956,+1.01160,+0.10059 raw_norm=1.01779 corrected_accel[g]=+0.01134,+1.00482,+0.04807 corrected_norm=1.00603 gyro_raw[dps]=-5.481,-0.618,-0.565
+I (27383) mpu_check: raw_accel[g]=+0.05115,+1.01050,+0.09924 raw_norm=1.01665 corrected_accel[g]=+0.01292,+1.00372,+0.04675 corrected_norm=1.00489 gyro_raw[dps]=-5.527,-0.573,-0.473
+I (27583) mpu_check: raw_accel[g]=+0.05054,+1.00708,+0.10278 raw_norm=1.01357 corrected_accel[g]=+0.01232,+1.00028,+0.05022 corrected_norm=1.00162 gyro_raw[dps]=-5.374,-0.634,-0.298
+I (27783) mpu_check: raw_accel[g]=+0.05005,+1.01050,+0.09778 raw_norm=1.01645 corrected_accel[g]=+0.01183,+1.00372,+0.04532 corrected_norm=1.00481 gyro_raw[dps]=-5.260,-0.618,-0.366
+I (27983) mpu_check: raw_accel[g]=+0.05066,+1.01013,+0.09705 raw_norm=1.01605 corrected_accel[g]=+0.01244,+1.00335,+0.04460 corrected_norm=1.00442 gyro_raw[dps]=-5.198,-0.672,-0.183
+I (28183) mpu_check: raw_accel[g]=+0.04968,+1.00903,+0.09851 raw_norm=1.01505 corrected_accel[g]=+0.01147,+1.00224,+0.04603 corrected_norm=1.00337 gyro_raw[dps]=-4.992,-0.771,-0.130
+I (28383) mpu_check: raw_accel[g]=+0.05334,+1.01282,+0.09924 raw_norm=1.01907 corrected_accel[g]=+0.01511,+1.00605,+0.04675 corrected_norm=1.00724 gyro_raw[dps]=-5.382,-0.542,-0.275
+I (28583) mpu_check: raw_accel[g]=+0.04968,+1.00745,+0.09656 raw_norm=1.01328 corrected_accel[g]=+0.01147,+1.00065,+0.04412 corrected_norm=1.00169 gyro_raw[dps]=-5.290,-0.656,-0.313
+I (28783) mpu_check: raw_accel[g]=+0.05188,+1.01160,+0.09900 raw_norm=1.01775 corrected_accel[g]=+0.01365,+1.00482,+0.04651 corrected_norm=1.00599 gyro_raw[dps]=-5.267,-0.603,-0.359
+I (28983) mpu_check: raw_accel[g]=+0.05090,+1.00830,+0.09839 raw_norm=1.01437 corrected_accel[g]=+0.01268,+1.00151,+0.04591 corrected_norm=1.00264 gyro_raw[dps]=-5.405,-0.534,-0.405
+I (29183) mpu_check: raw_accel[g]=+0.05176,+1.00879,+0.09888 raw_norm=1.01494 corrected_accel[g]=+0.01353,+1.00200,+0.04639 corrected_norm=1.00316 gyro_raw[dps]=-5.130,-0.740,-0.252
+I (29383) mpu_check: raw_accel[g]=+0.04871,+1.01013,+0.09766 raw_norm=1.01601 corrected_accel[g]=+0.01049,+1.00335,+0.04520 corrected_norm=1.00442 gyro_raw[dps]=-5.290,-0.603,-0.275
+I (29583) mpu_check: raw_accel[g]=+0.04944,+1.01025,+0.09460 raw_norm=1.01588 corrected_accel[g]=+0.01122,+1.00347,+0.04221 corrected_norm=1.00442 gyro_raw[dps]=-5.267,-0.603,-0.374
+I (29783) mpu_check: raw_accel[g]=+0.05127,+1.00879,+0.10022 raw_norm=1.01505 corrected_accel[g]=+0.01305,+1.00200,+0.04771 corrected_norm=1.00322 gyro_raw[dps]=-5.244,-0.565,-0.359
+I (29983) mpu_check: raw_accel[g]=+0.04810,+1.01208,+0.09717 raw_norm=1.01788 corrected_accel[g]=+0.00988,+1.00531,+0.04472 corrected_norm=1.00635 gyro_raw[dps]=-5.061,-0.794,-0.275
+I (30183) mpu_check: raw_accel[g]=+0.05054,+1.01270,+0.09973 raw_norm=1.01885 corrected_accel[g]=+0.01232,+1.00592,+0.04723 corrected_norm=1.00711 gyro_raw[dps]=-5.374,-0.618,-0.489
+I (30383) mpu_check: raw_accel[g]=+0.04858,+1.01025,+0.09570 raw_norm=1.01594 corrected_accel[g]=+0.01037,+1.00347,+0.04328 corrected_norm=1.00446 gyro_raw[dps]=-5.275,-0.672,-0.443
+I (30383) mpu_check: Read totals: valid=150 invalid=0 transport_failed=0
+I (30593) mpu_check: raw_accel[g]=+0.05103,+1.00818,+0.09827 raw_norm=1.01424 corrected_accel[g]=+0.01280,+1.00139,+0.04580 corrected_norm=1.00251 gyro_raw[dps]=-4.779,-0.908,-0.145
+I (30793) mpu_check: raw_accel[g]=+0.04907,+1.00989,+0.09558 raw_norm=1.01559 corrected_accel[g]=+0.01086,+1.00310,+0.04316 corrected_norm=1.00409 gyro_raw[dps]=-5.069,-0.863,-0.260
+I (30993) mpu_check: raw_accel[g]=+0.05103,+1.00793,+0.09180 raw_norm=1.01339 corrected_accel[g]=+0.01280,+1.00114,+0.03945 corrected_norm=1.00200 gyro_raw[dps]=-5.466,-0.588,-0.595
+I (31193) mpu_check: raw_accel[g]=+0.05139,+1.01135,+0.09778 raw_norm=1.01737 corrected_accel[g]=+0.01317,+1.00457,+0.04532 corrected_norm=1.00568 gyro_raw[dps]=-5.237,-0.702,-0.305
+I (31393) mpu_check: raw_accel[g]=+0.04712,+1.00818,+0.09998 raw_norm=1.01422 corrected_accel[g]=+0.00891,+1.00139,+0.04747 corrected_norm=1.00255 gyro_raw[dps]=-5.366,-0.695,-0.282
+I (31593) mpu_check: raw_accel[g]=+0.04858,+1.01086,+0.10168 raw_norm=1.01713 corrected_accel[g]=+0.01037,+1.00408,+0.04914 corrected_norm=1.00534 gyro_raw[dps]=-5.366,-0.634,-0.275
+I (31793) mpu_check: raw_accel[g]=+0.05261,+1.00952,+0.09534 raw_norm=1.01538 corrected_accel[g]=+0.01438,+1.00273,+0.04292 corrected_norm=1.00376 gyro_raw[dps]=-5.137,-0.702,-0.115
+I (31993) mpu_check: raw_accel[g]=+0.05066,+1.00732,+0.09607 raw_norm=1.01316 corrected_accel[g]=+0.01244,+1.00053,+0.04364 corrected_norm=1.00156 gyro_raw[dps]=-5.313,-0.580,-0.397
+I (32193) mpu_check: raw_accel[g]=+0.04944,+1.00745,+0.09985 raw_norm=1.01359 corrected_accel[g]=+0.01122,+1.00065,+0.04735 corrected_norm=1.00183 gyro_raw[dps]=-5.405,-0.519,-0.298
+I (32393) mpu_check: raw_accel[g]=+0.05090,+1.00879,+0.09863 raw_norm=1.01488 corrected_accel[g]=+0.01268,+1.00200,+0.04615 corrected_norm=1.00314 gyro_raw[dps]=-5.321,-0.664,-0.359
+I (32593) mpu_check: raw_accel[g]=+0.04932,+1.00879,+0.09558 raw_norm=1.01451 corrected_accel[g]=+0.01110,+1.00200,+0.04316 corrected_norm=1.00299 gyro_raw[dps]=-5.504,-0.458,-0.427
+I (32793) mpu_check: raw_accel[g]=+0.05042,+1.00928,+0.09778 raw_norm=1.01526 corrected_accel[g]=+0.01219,+1.00249,+0.04532 corrected_norm=1.00359 gyro_raw[dps]=-5.237,-0.649,-0.466
+I (32993) mpu_check: raw_accel[g]=+0.04919,+1.01135,+0.09814 raw_norm=1.01729 corrected_accel[g]=+0.01098,+1.00457,+0.04568 corrected_norm=1.00567 gyro_raw[dps]=-5.527,-0.527,-0.427
+I (33193) mpu_check: raw_accel[g]=+0.04907,+1.00977,+0.09229 raw_norm=1.01516 corrected_accel[g]=+0.01086,+1.00298,+0.03993 corrected_norm=1.00383 gyro_raw[dps]=-5.221,-0.641,-0.450
+I (33393) mpu_check: raw_accel[g]=+0.04761,+1.00952,+0.09778 raw_norm=1.01536 corrected_accel[g]=+0.00940,+1.00273,+0.04532 corrected_norm=1.00380 gyro_raw[dps]=-5.237,-0.672,-0.328
+I (33593) mpu_check: raw_accel[g]=+0.05273,+1.00659,+0.09790 raw_norm=1.01272 corrected_accel[g]=+0.01450,+0.99979,+0.04544 corrected_norm=1.00093 gyro_raw[dps]=-5.359,-0.611,-0.405
+I (33793) mpu_check: raw_accel[g]=+0.05225,+1.00720,+0.09619 raw_norm=1.01313 corrected_accel[g]=+0.01402,+1.00040,+0.04376 corrected_norm=1.00146 gyro_raw[dps]=-5.336,-0.588,-0.382
+I (33993) mpu_check: raw_accel[g]=+0.05225,+1.01025,+0.09583 raw_norm=1.01613 corrected_accel[g]=+0.01402,+1.00347,+0.04340 corrected_norm=1.00451 gyro_raw[dps]=-5.267,-0.710,-0.412
+I (34193) mpu_check: raw_accel[g]=+0.05200,+1.01086,+0.09680 raw_norm=1.01682 corrected_accel[g]=+0.01377,+1.00408,+0.04436 corrected_norm=1.00516 gyro_raw[dps]=-5.153,-0.710,-0.313
+I (34393) mpu_check: raw_accel[g]=+0.05176,+1.00830,+0.09924 raw_norm=1.01449 corrected_accel[g]=+0.01353,+1.00151,+0.04675 corrected_norm=1.00269 gyro_raw[dps]=-5.252,-0.664,-0.237
+I (34593) mpu_check: raw_accel[g]=+0.05090,+1.00903,+0.09705 raw_norm=1.01497 corrected_accel[g]=+0.01268,+1.00224,+0.04460 corrected_norm=1.00332 gyro_raw[dps]=-4.985,-0.809,-0.252
+I (34793) mpu_check: raw_accel[g]=+0.04883,+1.01147,+0.09204 raw_norm=1.01683 corrected_accel[g]=+0.01061,+1.00470,+0.03969 corrected_norm=1.00554 gyro_raw[dps]=-5.061,-0.748,-0.183
+I (34993) mpu_check: raw_accel[g]=+0.05176,+1.01196,+0.09485 raw_norm=1.01772 corrected_accel[g]=+0.01353,+1.00519,+0.04245 corrected_norm=1.00617 gyro_raw[dps]=-5.160,-0.817,-0.275
+I (35193) mpu_check: raw_accel[g]=+0.05139,+1.01001,+0.09644 raw_norm=1.01590 corrected_accel[g]=+0.01317,+1.00322,+0.04400 corrected_norm=1.00428 gyro_raw[dps]=-5.389,-0.573,-0.282
+I (35393) mpu_check: raw_accel[g]=+0.05090,+1.00830,+0.09607 raw_norm=1.01415 corrected_accel[g]=+0.01268,+1.00151,+0.04364 corrected_norm=1.00254 gyro_raw[dps]=-5.099,-0.725,-0.160
+I (35393) mpu_check: Read totals: valid=175 invalid=0 transport_failed=0
+I (35603) mpu_check: raw_accel[g]=+0.04822,+1.01135,+0.09375 raw_norm=1.01683 corrected_accel[g]=+0.01001,+1.00457,+0.04137 corrected_norm=1.00548 gyro_raw[dps]=-5.031,-0.817,-0.359
+I (35803) mpu_check: raw_accel[g]=+0.05273,+1.00842,+0.09595 raw_norm=1.01435 corrected_accel[g]=+0.01450,+1.00163,+0.04352 corrected_norm=1.00268 gyro_raw[dps]=-5.427,-0.519,-0.420
+I (36003) mpu_check: raw_accel[g]=+0.04822,+1.00781,+0.09424 raw_norm=1.01336 corrected_accel[g]=+0.01001,+1.00102,+0.04185 corrected_norm=1.00194 gyro_raw[dps]=-5.298,-0.656,-0.252
+I (36203) mpu_check: raw_accel[g]=+0.05054,+1.00916,+0.09900 raw_norm=1.01526 corrected_accel[g]=+0.01232,+1.00237,+0.04651 corrected_norm=1.00352 gyro_raw[dps]=-5.267,-0.550,-0.321
+I (36403) mpu_check: raw_accel[g]=+0.04944,+1.00818,+0.09326 raw_norm=1.01369 corrected_accel[g]=+0.01122,+1.00139,+0.04089 corrected_norm=1.00228 gyro_raw[dps]=-5.237,-0.656,-0.298
+I (36603) mpu_check: raw_accel[g]=+0.05029,+1.00916,+0.09912 raw_norm=1.01526 corrected_accel[g]=+0.01207,+1.00237,+0.04663 corrected_norm=1.00352 gyro_raw[dps]=-5.588,-0.458,-0.389
+I (36803) mpu_check: raw_accel[g]=+0.05286,+1.01062,+0.09595 raw_norm=1.01654 corrected_accel[g]=+0.01463,+1.00384,+0.04352 corrected_norm=1.00489 gyro_raw[dps]=-5.267,-0.672,-0.336
+I (37003) mpu_check: raw_accel[g]=+0.04883,+1.00781,+0.09741 raw_norm=1.01369 corrected_accel[g]=+0.01061,+1.00102,+0.04496 corrected_norm=1.00208 gyro_raw[dps]=-5.244,-0.679,-0.427
+I (37203) mpu_check: raw_accel[g]=+0.04639,+1.01074,+0.09387 raw_norm=1.01615 corrected_accel[g]=+0.00818,+1.00396,+0.04149 corrected_norm=1.00485 gyro_raw[dps]=-5.443,-0.573,-0.427
+I (37403) mpu_check: raw_accel[g]=+0.05347,+1.00952,+0.09766 raw_norm=1.01564 corrected_accel[g]=+0.01523,+1.00273,+0.04520 corrected_norm=1.00387 gyro_raw[dps]=-5.206,-0.687,-0.443
+I (37603) mpu_check: raw_accel[g]=+0.05286,+1.01074,+0.09814 raw_norm=1.01687 corrected_accel[g]=+0.01463,+1.00396,+0.04568 corrected_norm=1.00511 gyro_raw[dps]=-5.015,-0.840,-0.267
+I (37803) mpu_check: raw_accel[g]=+0.05042,+1.00952,+0.09619 raw_norm=1.01535 corrected_accel[g]=+0.01219,+1.00273,+0.04376 corrected_norm=1.00376 gyro_raw[dps]=-5.313,-0.626,-0.328
+I (38003) mpu_check: raw_accel[g]=+0.04968,+1.01184,+0.09521 raw_norm=1.01752 corrected_accel[g]=+0.01147,+1.00506,+0.04280 corrected_norm=1.00604 gyro_raw[dps]=-5.099,-0.718,-0.252
+I (38203) mpu_check: raw_accel[g]=+0.05396,+1.01123,+0.09558 raw_norm=1.01717 corrected_accel[g]=+0.01572,+1.00445,+0.04316 corrected_norm=1.00550 gyro_raw[dps]=-5.504,-0.534,-0.382
+I (38403) mpu_check: raw_accel[g]=+0.05078,+1.01172,+0.09680 raw_norm=1.01761 corrected_accel[g]=+0.01256,+1.00494,+0.04436 corrected_norm=1.00600 gyro_raw[dps]=-5.260,-0.672,-0.282
+I (38603) mpu_check: raw_accel[g]=+0.05164,+1.00671,+0.09985 raw_norm=1.01297 corrected_accel[g]=+0.01341,+0.99991,+0.04735 corrected_norm=1.00112 gyro_raw[dps]=-5.420,-0.550,-0.443
+I (38803) mpu_check: raw_accel[g]=+0.04871,+1.00964,+0.10205 raw_norm=1.01596 corrected_accel[g]=+0.01049,+1.00286,+0.04950 corrected_norm=1.00413 gyro_raw[dps]=-5.496,-0.412,-0.359
+I (39003) mpu_check: raw_accel[g]=+0.05078,+1.00647,+0.09717 raw_norm=1.01242 corrected_accel[g]=+0.01256,+0.99967,+0.04472 corrected_norm=1.00075 gyro_raw[dps]=-5.290,-0.588,-0.527
+I (39203) mpu_check: raw_accel[g]=+0.04834,+1.00854,+0.09277 raw_norm=1.01396 corrected_accel[g]=+0.01013,+1.00175,+0.04041 corrected_norm=1.00262 gyro_raw[dps]=-5.389,-0.611,-0.496
+I (39403) mpu_check: raw_accel[g]=+0.05237,+1.00891,+0.09583 raw_norm=1.01480 corrected_accel[g]=+0.01414,+1.00212,+0.04340 corrected_norm=1.00316 gyro_raw[dps]=-5.389,-0.618,-0.420
+I (39603) mpu_check: raw_accel[g]=+0.04932,+1.00781,+0.09741 raw_norm=1.01371 corrected_accel[g]=+0.01110,+1.00102,+0.04496 corrected_norm=1.00209 gyro_raw[dps]=-5.290,-0.618,-0.298
+I (39803) mpu_check: raw_accel[g]=+0.04980,+1.01086,+0.09473 raw_norm=1.01651 corrected_accel[g]=+0.01159,+1.00408,+0.04233 corrected_norm=1.00504 gyro_raw[dps]=-5.137,-0.756,-0.344
+I (40003) mpu_check: raw_accel[g]=+0.04980,+1.00830,+0.09412 raw_norm=1.01391 corrected_accel[g]=+0.01159,+1.00151,+0.04173 corrected_norm=1.00244 gyro_raw[dps]=-5.351,-0.702,-0.282
+I (40203) mpu_check: raw_accel[g]=+0.05066,+1.00903,+0.09802 raw_norm=1.01505 corrected_accel[g]=+0.01244,+1.00224,+0.04556 corrected_norm=1.00336 gyro_raw[dps]=-4.916,-0.817,-0.229
+I (40403) mpu_check: raw_accel[g]=+0.05334,+1.00818,+0.09705 raw_norm=1.01424 corrected_accel[g]=+0.01511,+1.00139,+0.04460 corrected_norm=1.00249 gyro_raw[dps]=-5.206,-0.725,-0.282
+I (40403) mpu_check: Read totals: valid=200 invalid=0 transport_failed=0
+I (40613) mpu_check: raw_accel[g]=+0.05103,+1.01038,+0.09644 raw_norm=1.01625 corrected_accel[g]=+0.01280,+1.00359,+0.04400 corrected_norm=1.00464 gyro_raw[dps]=-5.374,-0.687,-0.244
+I (40813) mpu_check: raw_accel[g]=+0.05078,+1.00989,+0.09802 raw_norm=1.01590 corrected_accel[g]=+0.01256,+1.00310,+0.04556 corrected_norm=1.00421 gyro_raw[dps]=-5.084,-0.748,-0.153
+I (41013) mpu_check: raw_accel[g]=+0.05359,+1.01111,+0.09534 raw_norm=1.01701 corrected_accel[g]=+0.01536,+1.00433,+0.04292 corrected_norm=1.00536 gyro_raw[dps]=-5.328,-0.611,-0.298
+I (41213) mpu_check: raw_accel[g]=+0.05151,+1.01343,+0.09485 raw_norm=1.01916 corrected_accel[g]=+0.01329,+1.00666,+0.04245 corrected_norm=1.00764 gyro_raw[dps]=-5.588,-0.359,-0.359
+I (41413) mpu_check: raw_accel[g]=+0.04944,+1.00708,+0.09387 raw_norm=1.01265 corrected_accel[g]=+0.01122,+1.00028,+0.04149 corrected_norm=1.00120 gyro_raw[dps]=-5.313,-0.618,-0.321
+I (41613) mpu_check: raw_accel[g]=+0.05078,+1.00952,+0.09619 raw_norm=1.01536 corrected_accel[g]=+0.01256,+1.00273,+0.04376 corrected_norm=1.00377 gyro_raw[dps]=-5.198,-0.710,-0.366
+I (41813) mpu_check: raw_accel[g]=+0.05359,+1.01208,+0.09631 raw_norm=1.01807 corrected_accel[g]=+0.01536,+1.00531,+0.04388 corrected_norm=1.00638 gyro_raw[dps]=-5.237,-0.710,-0.450
+I (42013) mpu_check: raw_accel[g]=+0.05322,+1.00769,+0.10083 raw_norm=1.01412 corrected_accel[g]=+0.01499,+1.00089,+0.04831 corrected_norm=1.00217 gyro_raw[dps]=-5.466,-0.534,-0.412
+I (42213) mpu_check: raw_accel[g]=+0.04773,+1.01172,+0.09534 raw_norm=1.01732 corrected_accel[g]=+0.00952,+1.00494,+0.04292 corrected_norm=1.00590 gyro_raw[dps]=-5.489,-0.496,-0.550
+I (42413) mpu_check: raw_accel[g]=+0.04980,+1.00879,+0.09375 raw_norm=1.01436 corrected_accel[g]=+0.01159,+1.00200,+0.04137 corrected_norm=1.00292 gyro_raw[dps]=-5.252,-0.710,-0.206
+I (42613) mpu_check: raw_accel[g]=+0.05164,+1.00842,+0.09692 raw_norm=1.01439 corrected_accel[g]=+0.01341,+1.00163,+0.04448 corrected_norm=1.00271 gyro_raw[dps]=-5.099,-0.718,-0.198
+I (42813) mpu_check: raw_accel[g]=+0.05432,+1.00989,+0.09717 raw_norm=1.01600 corrected_accel[g]=+0.01608,+1.00310,+0.04472 corrected_norm=1.00423 gyro_raw[dps]=-4.611,-1.069,-0.115
+I (43013) mpu_check: raw_accel[g]=+0.04993,+1.00891,+0.09631 raw_norm=1.01473 corrected_accel[g]=+0.01171,+1.00212,+0.04388 corrected_norm=1.00315 gyro_raw[dps]=-5.267,-0.573,-0.244
+I (43213) mpu_check: raw_accel[g]=+0.05200,+1.00989,+0.09399 raw_norm=1.01558 corrected_accel[g]=+0.01377,+1.00310,+0.04161 corrected_norm=1.00406 gyro_raw[dps]=-5.237,-0.580,-0.267
+I (43413) mpu_check: raw_accel[g]=+0.04968,+1.00940,+0.09290 raw_norm=1.01488 corrected_accel[g]=+0.01147,+1.00261,+0.04053 corrected_norm=1.00350 gyro_raw[dps]=-5.389,-0.649,-0.328
+I (43613) mpu_check: raw_accel[g]=+0.04968,+1.00940,+0.08716 raw_norm=1.01437 corrected_accel[g]=+0.01147,+1.00261,+0.03491 corrected_norm=1.00328 gyro_raw[dps]=-4.885,-0.847,-0.519
+I (43813) mpu_check: raw_accel[g]=+0.05212,+1.01038,+0.09692 raw_norm=1.01635 corrected_accel[g]=+0.01390,+1.00359,+0.04448 corrected_norm=1.00467 gyro_raw[dps]=-5.229,-0.718,-0.389
+I (44013) mpu_check: raw_accel[g]=+0.05151,+1.01221,+0.09412 raw_norm=1.01788 corrected_accel[g]=+0.01329,+1.00543,+0.04173 corrected_norm=1.00639 gyro_raw[dps]=-5.160,-0.649,-0.473
+I (44213) mpu_check: raw_accel[g]=+0.05237,+1.01074,+0.09631 raw_norm=1.01667 corrected_accel[g]=+0.01414,+1.00396,+0.04388 corrected_norm=1.00502 gyro_raw[dps]=-5.237,-0.626,-0.405
+I (44413) mpu_check: raw_accel[g]=+0.05151,+1.00964,+0.09692 raw_norm=1.01559 corrected_accel[g]=+0.01329,+1.00286,+0.04448 corrected_norm=1.00393 gyro_raw[dps]=-5.084,-0.809,-0.267
+I (44613) mpu_check: raw_accel[g]=+0.05249,+1.00989,+0.09033 raw_norm=1.01528 corrected_accel[g]=+0.01426,+1.00310,+0.03802 corrected_norm=1.00392 gyro_raw[dps]=-5.336,-0.664,-0.496
+I (44813) mpu_check: raw_accel[g]=+0.04919,+1.01123,+0.09900 raw_norm=1.01726 corrected_accel[g]=+0.01098,+1.00445,+0.04651 corrected_norm=1.00559 gyro_raw[dps]=-5.191,-0.611,-0.282
+I (45013) mpu_check: raw_accel[g]=+0.04993,+1.00903,+0.09790 raw_norm=1.01500 corrected_accel[g]=+0.01171,+1.00224,+0.04544 corrected_norm=1.00334 gyro_raw[dps]=-5.382,-0.527,-0.366
+I (45213) mpu_check: raw_accel[g]=+0.05054,+1.01355,+0.09509 raw_norm=1.01925 corrected_accel[g]=+0.01232,+1.00678,+0.04268 corrected_norm=1.00776 gyro_raw[dps]=-5.046,-0.763,-0.366
+I (45413) mpu_check: raw_accel[g]=+0.04980,+1.00854,+0.09949 raw_norm=1.01466 corrected_accel[g]=+0.01159,+1.00175,+0.04699 corrected_norm=1.00292 gyro_raw[dps]=-5.351,-0.573,-0.382
+I (45413) mpu_check: Read totals: valid=225 invalid=0 transport_failed=0
+I (45623) mpu_check: raw_accel[g]=+0.05322,+1.00793,+0.09460 raw_norm=1.01376 corrected_accel[g]=+0.01499,+1.00114,+0.04221 corrected_norm=1.00214 gyro_raw[dps]=-5.489,-0.557,-0.557
+I (45823) mpu_check: raw_accel[g]=+0.05469,+1.01160,+0.09412 raw_norm=1.01744 corrected_accel[g]=+0.01645,+1.00482,+0.04173 corrected_norm=1.00582 gyro_raw[dps]=-5.427,-0.519,-0.504
+I (46023) mpu_check: raw_accel[g]=+0.04980,+1.00806,+0.09082 raw_norm=1.01336 corrected_accel[g]=+0.01159,+1.00126,+0.03850 corrected_norm=1.00207 gyro_raw[dps]=-5.618,-0.374,-0.496
+I (46223) mpu_check: raw_accel[g]=+0.04956,+1.01123,+0.09595 raw_norm=1.01698 corrected_accel[g]=+0.01134,+1.00445,+0.04352 corrected_norm=1.00546 gyro_raw[dps]=-5.542,-0.527,-0.351
+I (46423) mpu_check: raw_accel[g]=+0.05127,+1.00989,+0.09387 raw_norm=1.01554 corrected_accel[g]=+0.01305,+1.00310,+0.04149 corrected_norm=1.00404 gyro_raw[dps]=-5.351,-0.534,-0.229
+I (46623) mpu_check: raw_accel[g]=+0.05017,+1.00989,+0.09485 raw_norm=1.01557 corrected_accel[g]=+0.01195,+1.00310,+0.04245 corrected_norm=1.00407 gyro_raw[dps]=-5.145,-0.725,-0.397
+I (46823) mpu_check: raw_accel[g]=+0.05066,+1.00989,+0.09167 raw_norm=1.01530 corrected_accel[g]=+0.01244,+1.00310,+0.03933 corrected_norm=1.00395 gyro_raw[dps]=-5.168,-0.634,-0.336
+I (47023) mpu_check: raw_accel[g]=+0.05042,+1.00696,+0.09314 raw_norm=1.01251 corrected_accel[g]=+0.01219,+1.00016,+0.04077 corrected_norm=1.00106 gyro_raw[dps]=-5.191,-0.649,-0.275
+I (47223) mpu_check: raw_accel[g]=+0.05383,+1.01038,+0.09045 raw_norm=1.01584 corrected_accel[g]=+0.01560,+1.00359,+0.03814 corrected_norm=1.00444 gyro_raw[dps]=-5.176,-0.710,-0.282
+I (47423) mpu_check: raw_accel[g]=+0.05054,+1.01025,+0.09399 raw_norm=1.01587 corrected_accel[g]=+0.01232,+1.00347,+0.04161 corrected_norm=1.00441 gyro_raw[dps]=-5.656,-0.450,-0.573
+I (47623) mpu_check: raw_accel[g]=+0.05176,+1.01062,+0.09485 raw_norm=1.01638 corrected_accel[g]=+0.01353,+1.00384,+0.04245 corrected_norm=1.00483 gyro_raw[dps]=-5.481,-0.542,-0.405
+I (47823) mpu_check: raw_accel[g]=+0.05359,+1.00696,+0.09412 raw_norm=1.01277 corrected_accel[g]=+0.01536,+1.00016,+0.04173 corrected_norm=1.00115 gyro_raw[dps]=-5.489,-0.550,-0.580
+I (48023) mpu_check: raw_accel[g]=+0.04932,+1.00964,+0.09424 raw_norm=1.01523 corrected_accel[g]=+0.01110,+1.00286,+0.04185 corrected_norm=1.00379 gyro_raw[dps]=-4.855,-0.947,-0.176
+I (48223) mpu_check: raw_accel[g]=+0.04846,+1.00793,+0.09436 raw_norm=1.01350 corrected_accel[g]=+0.01025,+1.00114,+0.04197 corrected_norm=1.00207 gyro_raw[dps]=-5.344,-0.542,-0.496
+I (48423) mpu_check: raw_accel[g]=+0.05164,+1.01172,+0.09521 raw_norm=1.01750 corrected_accel[g]=+0.01341,+1.00494,+0.04280 corrected_norm=1.00594 gyro_raw[dps]=-5.542,-0.458,-0.740
+I (48623) mpu_check: raw_accel[g]=+0.05212,+1.00830,+0.09644 raw_norm=1.01424 corrected_accel[g]=+0.01390,+1.00151,+0.04400 corrected_norm=1.00257 gyro_raw[dps]=-5.588,-0.473,-0.122
+I (48823) mpu_check: raw_accel[g]=+0.04944,+1.00903,+0.09424 raw_norm=1.01463 corrected_accel[g]=+0.01122,+1.00224,+0.04185 corrected_norm=1.00318 gyro_raw[dps]=-5.237,-0.618,-0.435
+I (49023) mpu_check: raw_accel[g]=+0.05554,+1.00659,+0.09277 raw_norm=1.01238 corrected_accel[g]=+0.01730,+0.99979,+0.04041 corrected_norm=1.00076 gyro_raw[dps]=-5.267,-0.626,-0.374
+I (49223) mpu_check: raw_accel[g]=+0.05078,+1.01245,+0.09412 raw_norm=1.01808 corrected_accel[g]=+0.01256,+1.00568,+0.04173 corrected_norm=1.00662 gyro_raw[dps]=-5.473,-0.496,-0.382
+I (49423) mpu_check: raw_accel[g]=+0.05054,+1.01221,+0.09644 raw_norm=1.01805 corrected_accel[g]=+0.01232,+1.00543,+0.04400 corrected_norm=1.00647 gyro_raw[dps]=-5.359,-0.603,-0.366
+I (49623) mpu_check: raw_accel[g]=+0.05090,+1.00806,+0.09766 raw_norm=1.01405 corrected_accel[g]=+0.01268,+1.00126,+0.04520 corrected_norm=1.00236 gyro_raw[dps]=-4.939,-0.802,-0.122
+I (49823) mpu_check: raw_accel[g]=+0.04932,+1.01147,+0.09668 raw_norm=1.01728 corrected_accel[g]=+0.01110,+1.00470,+0.04424 corrected_norm=1.00573 gyro_raw[dps]=-5.489,-0.550,-0.427
+I (50023) mpu_check: raw_accel[g]=+0.05090,+1.01123,+0.09326 raw_norm=1.01680 corrected_accel[g]=+0.01268,+1.00445,+0.04089 corrected_norm=1.00536 gyro_raw[dps]=-5.229,-0.756,-0.443
+I (50223) mpu_check: raw_accel[g]=+0.05176,+1.00720,+0.09387 raw_norm=1.01289 corrected_accel[g]=+0.01353,+1.00040,+0.04149 corrected_norm=1.00136 gyro_raw[dps]=-5.527,-0.496,-0.496
+I (50423) mpu_check: raw_accel[g]=+0.05212,+1.01013,+0.09644 raw_norm=1.01606 corrected_accel[g]=+0.01390,+1.00335,+0.04400 corrected_norm=1.00441 gyro_raw[dps]=-5.107,-0.748,-0.359
+I (50423) mpu_check: Read totals: valid=250 invalid=0 transport_failed=0
+I (50633) mpu_check: raw_accel[g]=+0.04871,+1.01135,+0.09570 raw_norm=1.01704 corrected_accel[g]=+0.01049,+1.00457,+0.04328 corrected_norm=1.00556 gyro_raw[dps]=-5.420,-0.618,-0.519
+I (50833) mpu_check: raw_accel[g]=+0.04883,+1.00781,+0.09460 raw_norm=1.01342 corrected_accel[g]=+0.01061,+1.00102,+0.04221 corrected_norm=1.00196 gyro_raw[dps]=-5.237,-0.580,-0.282
+ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ]=+0.04968,+1.01013,+0.09717 raw_norm=1.01601 corrected_accel[g]=+0.01147,+1.00335,+0.04472 corrected_norm=1.00441 gyro_raw[dps]=-5.130,-0.756,-0.267
+I (51233) mpu_check: raw_accel[g]=+0.05212,+1.01111,+0.09143 raw_norm=1.01657 corrected_accel[g]=+0.01390,+1.00433,+0.03910 corrected_norm=1.00519 gyro_raw[dps]=-5.702,-0.466,-0.519
+I (51433) mpu_check: raw_accel[g]=+0.04980,+1.00745,+0.09680 raw_norm=1.01331 corrected_accel[g]=+0.01159,+1.00065,+0.04436 corrected_norm=1.00170 gyro_raw[dps]=-5.298,-0.618,-0.260
+I (51633) mpu_check: raw_accel[g]=+0.05005,+1.01025,+0.09412 raw_norm=1.01586 corrected_accel[g]=+0.01183,+1.00347,+0.04173 corrected_norm=1.00441 gyro_raw[dps]=-5.092,-0.634,-0.252
+I (51833) mpu_check: raw_accel[g

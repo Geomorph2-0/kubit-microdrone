@@ -1,0 +1,16 @@
+{
+  "files": {
+    "serial.log": {
+      "bytes": 4126,
+      "sha256": "5d25feea4c980da9900dd8518db26d2ed5a4985058ee0cf35d51dceaea2d17f4"
+    },
+    "markers.jsonl": {
+      "bytes": 377,
+      "sha256": "ca69f280c068e066d7a7879dab32ef6b8314b7243ca9412dfcc67e0c5d3aeea7"
+    },
+    "NOTES.md": {
+      "bytes": 826,
+      "sha256": "2906fc25af8e6359362906ea95f2789c8eb67fb0b4e8453fba187f2e16746653"
+    }
+  }
+}

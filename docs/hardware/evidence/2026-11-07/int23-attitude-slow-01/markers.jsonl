@@ -1,0 +1,4 @@
+{"label": "capture_start; intentional reset to capture startup", "utc": "2026-11-07T13:18:48.483513+00:00", "elapsed_s": 0.205, "latest_device_ms": null}
+{"label": "stationary_observation_user_away; planned_analysis_50000_350000", "utc": "2026-11-07T13:19:48.290117+00:00", "elapsed_s": 60.012, "latest_device_ms": 59685}
+{"label": "capture time limit reached", "utc": "2026-11-07T13:24:48.362154+00:00", "elapsed_s": 360.084, "latest_device_ms": 359740}
+{"label": "capture_end", "utc": "2026-11-07T13:24:48.895247+00:00", "elapsed_s": 360.617, "latest_device_ms": 359740}

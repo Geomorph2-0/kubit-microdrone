@@ -1,0 +1,70 @@
+{
+  "source": "docs/hardware/evidence/2026-11-07/hw123-soldered-header-down-01/serial.log",
+  "sha256": "239b76b1354a943f17ede0afb1978d17bf710b6f749e4c82ca566368ef8876b8",
+  "parsed_unclipped_samples": 500,
+  "excluded_samples": [
+    {
+      "line": 455,
+      "reason": "malformed sample"
+    }
+  ],
+  "fault_records": [],
+  "application_start_lines": [
+    155
+  ],
+  "samples_outside_windows": 351,
+  "windows": [
+    {
+      "label": "header_down_hand_supported_restart",
+      "start_ms": 52000,
+      "end_ms": 82000,
+      "samples": 149,
+      "observed_span_ms": 29860,
+      "largest_gap_ms": 400,
+      "raw": {
+        "mean_norm_g": 1.0430751249857517,
+        "population_sd_g": 0.001678172259611753,
+        "absolute_mean_error_g": 0.04307512498575172,
+        "mean_axes_g": [
+          1.040903422818792,
+          0.02492234899328859,
+          0.06233657718120805
+        ],
+        "population_sd_axes_g": [
+          0.0016957680336380967,
+          0.0015663060417615447,
+          0.004036794823295499
+        ]
+      },
+      "corrected": {
+        "mean_norm_g": 0.998745049024091,
+        "population_sd_g": 0.0016851324406673108,
+        "absolute_mean_error_g": 0.0012549509759089972,
+        "mean_axes_g": [
+          0.9985888590604027,
+          0.013485436241610738,
+          0.010581543624161074
+        ],
+        "population_sd_axes_g": [
+          0.0016884739665866217,
+          0.0015737351299877902,
+          0.003955949851548008
+        ]
+      },
+      "gyro_raw": {
+        "mean_axes_dps": [
+          -5.298610738255033,
+          -0.6939731543624161,
+          -0.353751677852349
+        ],
+        "population_sd_axes_dps": [
+          0.03341195208915515,
+          0.6153155129584865,
+          0.05294760054265991
+        ]
+      },
+      "improvement_g": 0.041820174009842725
+    }
+  ],
+  "acceptance": "Hand-supported orientation and connection check only; no stationary accuracy/noise acceptance."
+}

@@ -1,0 +1,12 @@
+esptool 4.12.0; /dev/ttyUSB0; 115200 baud; automatic reset
+Connecting.....
+Chip: ESP32-D0WD-V3 (revision v3.1)
+Reading UART divider and ROM calibration inputs (three samples):
+1: UART_CLKDIV=0x0080015f RTC_CALI=0x00038500 CK8M_CAL=0x38
+   UART-based estimate: 40.435 MHz; ROM-calibration estimate: 39.419 MHz
+2: UART_CLKDIV=0x0080015f RTC_CALI=0x00038500 CK8M_CAL=0x38
+   UART-based estimate: 40.435 MHz; ROM-calibration estimate: 39.419 MHz
+3: UART_CLKDIV=0x0080015f RTC_CALI=0x00038480 CK8M_CAL=0x38
+   UART-based estimate: 40.435 MHz; ROM-calibration estimate: 39.397 MHz
+Share the complete output. No crystal setting has been selected or changed.
+Hard resetting via RTS pin...

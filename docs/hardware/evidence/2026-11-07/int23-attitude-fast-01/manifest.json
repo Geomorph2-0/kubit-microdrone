@@ -1,0 +1,32 @@
+{
+  "files": {
+    "serial.log": {
+      "bytes": 295770,
+      "sha256": "4f07940c33b34223df767ca5e05f267d6d30ebe8bb07d77291026348f264158d"
+    },
+    "markers.jsonl": {
+      "bytes": 566,
+      "sha256": "dedbb0a23cd43dd399b43a669780024829c4addccc59e2e86e7f4ba62d799ea0"
+    },
+    "windows.json": {
+      "bytes": 215,
+      "sha256": "85c4a47f91f95c98a3011deaa1acc8e63279221f6771cf42da438b403ad9f7cd"
+    },
+    "analysis.json": {
+      "bytes": 4664,
+      "sha256": "261cd2d9747b31fddfbe15262055e4615570a3d9e3812bbe85307c662954f45c"
+    },
+    "NOTES.md": {
+      "bytes": 1633,
+      "sha256": "0446afbb5ee6587a40de5ad2854a4871655c1882e346d276e10e117b8dbe9d45"
+    },
+    "sdkconfig": {
+      "bytes": 68561,
+      "sha256": "87d7746c03fae8199da4ec3d210a853c802d8fe7e29e84ea557ae82760a37f85"
+    },
+    "flash.log": {
+      "bytes": 1406,
+      "sha256": "1b8c2b6cbc6018f8dbbaef30dbf94460da15850a4f363b4a621f51dca980ee13"
+    }
+  }
+}

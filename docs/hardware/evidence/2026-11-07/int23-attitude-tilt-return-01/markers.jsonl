@@ -1,0 +1,4 @@
+{"label": "capture_start; intentional reset to capture startup", "utc": "2026-11-07T13:59:43.720546+00:00", "elapsed_s": 0.196, "latest_device_ms": null}
+{"label": "stop_startup_I2C_timeout; no_motion_trial_or_calibration_started", "utc": "2026-11-07T14:00:33.407449+00:00", "elapsed_s": 49.883, "latest_device_ms": 5849}
+{"label": "STOP", "utc": "2026-11-07T14:00:33.508049+00:00", "elapsed_s": 49.983, "latest_device_ms": 5849}
+{"label": "capture_end", "utc": "2026-11-07T14:00:33.508139+00:00", "elapsed_s": 49.983, "latest_device_ms": 5849}

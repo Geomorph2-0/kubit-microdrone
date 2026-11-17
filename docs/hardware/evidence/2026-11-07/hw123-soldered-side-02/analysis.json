@@ -1,0 +1,70 @@
+{
+  "source": "docs/hardware/evidence/2026-11-07/hw123-soldered-side-02/serial.log",
+  "sha256": "c76ff1b8042f8da5fd371501e880e42314e1f4bc5b2fef308423c328f9485891",
+  "parsed_unclipped_samples": 292,
+  "excluded_samples": [
+    {
+      "line": 367,
+      "reason": "malformed sample"
+    }
+  ],
+  "fault_records": [],
+  "application_start_lines": [
+    57
+  ],
+  "samples_outside_windows": 143,
+  "windows": [
+    {
+      "label": "opposite_side_hand_supported",
+      "start_ms": 10000,
+      "end_ms": 40000,
+      "samples": 149,
+      "observed_span_ms": 29660,
+      "largest_gap_ms": 210,
+      "raw": {
+        "mean_norm_g": 0.9941839015844511,
+        "population_sd_g": 0.018888618553388827,
+        "absolute_mean_error_g": 0.005816098415548865,
+        "mean_axes_g": [
+          0.0660028187919463,
+          -0.9903114765100671,
+          0.055108657718120804
+        ],
+        "population_sd_axes_g": [
+          0.013924903676147366,
+          0.01835789848392491,
+          0.010832264300511306
+        ]
+      },
+      "corrected": {
+        "mean_norm_g": 1.0070705743971444,
+        "population_sd_g": 0.01900047119292953,
+        "absolute_mean_error_g": 0.007070574397144425,
+        "mean_axes_g": [
+          0.02771791946308725,
+          -1.006541812080537,
+          0.00349744966442953
+        ],
+        "population_sd_axes_g": [
+          0.01386767543050611,
+          0.018444713691443335,
+          0.010616268518372062
+        ]
+      },
+      "gyro_raw": {
+        "mean_axes_dps": [
+          -5.165912751677852,
+          -0.6269261744966443,
+          -0.46030872483221474
+        ],
+        "population_sd_axes_dps": [
+          0.8076270979235912,
+          1.2551624996748683,
+          1.3740706579886472
+        ]
+      },
+      "improvement_g": -0.0012544759815955597
+    }
+  ],
+  "acceptance": "Hand-supported -Y orientation/connection observation only. High variation and no mean-error improvement in this window; stationary calibration validation remains inconclusive."
+}

@@ -1,0 +1,191 @@
+{
+  "source": "docs/hardware/evidence/2026-11-07/int23-attitude-tilt-return-03/serial.log",
+  "sha256": "eb0f256a158073c0f6df31dad74f22c9937cb238d4e79587dcfcc8a51ba55732",
+  "parsed_attitude_rows": 3751,
+  "first_attitude_ms": 18320,
+  "last_attitude_ms": 806365,
+  "malformed_attitude_rows": [
+    {
+      "line": 1567,
+      "text": "\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd0.39,-2.50,+0.34 gyro[dps]=+0.14,-0.00,+0.03 |a|=1.004 acc[g]=-0.04349,+0.00491,+1.00318 raw_acc[g]=-0.00537,+0.01807,+1.07568"
+    },
+    {
+      "line": 2846,
+      "text": "\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd0.55,-2.54,+1.27 gyro[dps]=+0.04,-0.02,-0.04 |a|=1.003 acc[g]=-0.04664,+0.00849,+1.00214 raw_acc[g]=-0.00732,+0.02100,+1.07422"
+    },
+    {
+      "line": 3188,
+      "text": "\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd0.45,-2.62,+1.61 gyro[dps]=+0.04,-0.02,+0.01 |a|=1.004 acc[g]=-0.04472,+0.00897,+1.00278 raw_acc[g]=-0.00830,+0.01953,+1.07324"
+    },
+    {
+      "line": 4119,
+      "text": "I (806575) imu_bench: RPY[deg]=+"
+    }
+  ],
+  "fault_records": [],
+  "warnings": [
+    {
+      "line": 157,
+      "text": "W (289) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header."
+    },
+    {
+      "line": 175,
+      "text": "W (2332) i2c.master: Please check pull-up resistances whether be connected properly. Otherwise unexpected behavior would happen. For more detailed information, please read docs"
+    },
+    {
+      "line": 186,
+      "text": "W (4880) imu_bench: Provisional 5 November HW-123 correction: +/-16 g transfer unvalidated; startup accScale bypassed; gyro bias retained."
+    }
+  ],
+  "application_startups": [
+    {
+      "line": 141,
+      "text": "I (217) app_init: Project name:     ESPDrone"
+    }
+  ],
+  "calibration_messages": [
+    {
+      "line": 207,
+      "text": "I (18320) imu_bench: Calibration complete; Mahony attitude active (native sensor axes)."
+    }
+  ],
+  "last_counters": {
+    "ms": 801796,
+    "ok": 79681,
+    "failed": 0,
+    "invalid": 0
+  },
+  "max_failed": 0,
+  "max_invalid": 0,
+  "window": {
+    "start_ms": 30000,
+    "end_ms": 60000,
+    "rows": 143,
+    "first_ms": 30079,
+    "last_ms": 59895,
+    "observed_span_ms": 29816,
+    "largest_logged_attitude_gap_ms": 210,
+    "rpy": [
+      {
+        "mean": 0.6304195804195805,
+        "population_sd": 0.17189553717453881,
+        "min": 0.4,
+        "max": 0.82
+      },
+      {
+        "mean": -2.283776223776224,
+        "population_sd": 0.084047973279036,
+        "min": -2.4,
+        "max": -2.18
+      },
+      {
+        "mean": 0.012517482517482519,
+        "population_sd": 0.023547854310177196,
+        "min": -0.03,
+        "max": 0.09
+      }
+    ],
+    "gyro": [
+      {
+        "mean": 0.01853146853146853,
+        "population_sd": 0.11620429347025152,
+        "min": -0.15,
+        "max": 1.08
+      },
+      {
+        "mean": -0.007832167832167832,
+        "population_sd": 0.07378991024078063,
+        "min": -0.69,
+        "max": 0.14
+      },
+      {
+        "mean": -0.0016083916083916086,
+        "population_sd": 0.05050306851648629,
+        "min": -0.38,
+        "max": 0.23
+      }
+    ],
+    "acc": [
+      {
+        "mean": -0.040056223776223775,
+        "population_sd": 0.0029125332746250863,
+        "min": -0.05567,
+        "max": -0.02676
+      },
+      {
+        "mean": 0.01045076923076923,
+        "population_sd": 0.004335398785010122,
+        "min": -0.01916,
+        "max": 0.01579
+      },
+      {
+        "mean": 1.0029653146853146,
+        "population_sd": 0.0016963918122572458,
+        "min": 0.99061,
+        "max": 1.00917
+      }
+    ],
+    "raw_acc": [
+      {
+        "mean": -0.002079230769230769,
+        "population_sd": 0.0030727220971974835,
+        "min": -0.01514,
+        "max": 0.01221
+      },
+      {
+        "mean": 0.02204055944055944,
+        "population_sd": 0.003854950277898305,
+        "min": 0.00439,
+        "max": 0.02734
+      },
+      {
+        "mean": 1.074843916083916,
+        "population_sd": 0.002729090894755824,
+        "min": 1.06396,
+        "max": 1.09619
+      }
+    ],
+    "acc_norm_g": {
+      "mean": 1.0038328599171429,
+      "population_sd": 0.0016993325129403527,
+      "min": 0.991483988675561,
+      "max": 1.0100978734261348
+    },
+    "raw_acc_norm_g": {
+      "mean": 1.075083166615217,
+      "population_sd": 0.002736505818418885,
+      "min": 1.0642648770395462,
+      "max": 1.0965198917028365
+    },
+    "rpy_first": [
+      0.43,
+      -2.38,
+      0.08
+    ],
+    "rpy_last": [
+      0.8,
+      -2.2,
+      -0.01
+    ],
+    "counter_interval": {
+      "first": {
+        "ms": 30338,
+        "ok": 2527,
+        "failed": 0,
+        "invalid": 0
+      },
+      "last": {
+        "ms": 55386,
+        "ok": 5032,
+        "failed": 0,
+        "invalid": 0
+      },
+      "elapsed_s": 25.048,
+      "ok_delta": 2505,
+      "failed_delta": 0,
+      "invalid_delta": 0,
+      "successful_reads_per_s": 100.00798466943469
+    }
+  },
+  "scope": "Static sensor-only bench; logged attitude spacing is not per-interrupt acquisition timing. Counters count serviced reads, not every internal sample. No flight or full calibration acceptance."
+}

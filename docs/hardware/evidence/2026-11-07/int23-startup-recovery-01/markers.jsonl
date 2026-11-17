@@ -1,0 +1,4 @@
+{"label": "capture_start; intentional reset to capture startup", "utc": "2026-11-07T14:59:30.671782+00:00", "elapsed_s": 0.199, "latest_device_ms": null}
+{"label": "stop_unreadable_startup; no_motion_commands", "utc": "2026-11-07T14:59:55.929428+00:00", "elapsed_s": 25.456, "latest_device_ms": null}
+{"label": "STOP", "utc": "2026-11-07T14:59:55.937327+00:00", "elapsed_s": 25.464, "latest_device_ms": null}
+{"label": "capture_end", "utc": "2026-11-07T14:59:55.937488+00:00", "elapsed_s": 25.464, "latest_device_ms": null}

@@ -1,0 +1,25 @@
+{
+  "trial": 3,
+  "meets_observed_start_criteria": true,
+  "checks": {
+    "one_readable_application_start": true,
+    "poweron_reset_reported": true,
+    "wiring_int23": true,
+    "ranges_correct": true,
+    "slow_mode": true,
+    "calibration_complete": true,
+    "calibration_by_30s": true,
+    "attitude_span_at_least_30s": true,
+    "zero_reported_failed_invalid": true,
+    "no_readable_critical_faults": true
+  },
+  "parsed_attitude_rows": 198,
+  "attitude_span_s": 41.365,
+  "last_periodic_counters": {
+    "ms": 55385,
+    "ok": 5032,
+    "failed": 0,
+    "invalid": 0
+  },
+  "excluded_damaged_or_partial_rows": 1
+}

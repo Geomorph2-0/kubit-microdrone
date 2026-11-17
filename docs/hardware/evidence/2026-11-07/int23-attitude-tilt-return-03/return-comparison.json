@@ -1,0 +1,10 @@
+{
+  "basis": "Preselected 30-second hands-free baseline and final return in one capture; no independent level/angle reference. Initial fusion still settling.",
+  "acc_norm_delta_g": 0.00011758283066121145,
+  "mean_acc_vector_angle_deg": 0.46088603647875465,
+  "final_minus_initial_mean_rpy_deg": [
+    -0.11342657342657347,
+    -0.42881118881118896,
+    1.30006993006993
+  ]
+}

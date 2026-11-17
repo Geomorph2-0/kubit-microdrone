@@ -1,0 +1,21 @@
+{
+  "planned_windows": [
+    {
+      "label": "component_up_initial_hands_free",
+      "start_ms": 90000,
+      "end_ms": 120000
+    },
+    {
+      "label": "component_down_hands_free",
+      "start_ms": 224200,
+      "end_ms": 244200
+    },
+    {
+      "label": "component_down_repeat",
+      "start_ms": 310400,
+      "end_ms": 340400,
+      "basis": "User requested face-down repeat; five seconds after marker, then 30 seconds. Prior hands-free instructions reiterated; no fresh explicit hands-free confirmation."
+    }
+  ],
+  "basis": "User confirmed hands-free before capture; initial warm-up, then predefined 30-second baseline. Other poses pending."
+}

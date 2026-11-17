@@ -1,0 +1,11 @@
+{
+  "planned_windows": [
+    {
+      "label": "header_up_hand_supported",
+      "start_ms": 13000,
+      "end_ms": 43000
+    }
+  ],
+  "basis": "User ready reply to header-edge-up instruction before capture. Initial 10000\u201340000 proposal adjusted before sampling window to allow at least five seconds after marker at 7543 ms. Actual axes to be reported from data.",
+  "support_provenance": "User clarified this edge recording alone was hand-supported; prior flat up/down captures were hands-free."
+}

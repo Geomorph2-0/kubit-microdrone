@@ -1,0 +1,10 @@
+{
+  "serial_bytes": 22061,
+  "newlines": 0,
+  "readable_startup": false,
+  "rom_diagnostic": "passed",
+  "nominal_clock_supported_mhz": 40,
+  "firmware_changed": false,
+  "normal_recorder_closed": true,
+  "sensor_status": "unknown"
+}

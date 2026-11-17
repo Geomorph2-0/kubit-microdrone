@@ -1,0 +1,5 @@
+{"label": "capture_start; intentional reset to capture startup", "utc": "2026-11-07T12:47:32.928196+00:00", "elapsed_s": 0.198, "latest_device_ms": null}
+{"label": "component_down_hands_free_confirmed", "utc": "2026-11-07T12:48:01.436247+00:00", "elapsed_s": 28.706, "latest_device_ms": 28383}
+{"label": "component_down_repeat_window_complete_33400_63400", "utc": "2026-11-07T12:48:55.837231+00:00", "elapsed_s": 83.107, "latest_device_ms": 82693}
+{"label": "STOP", "utc": "2026-11-07T12:48:55.839084+00:00", "elapsed_s": 83.109, "latest_device_ms": 82693}
+{"label": "capture_end", "utc": "2026-11-07T12:48:55.840456+00:00", "elapsed_s": 83.11, "latest_device_ms": 82693}

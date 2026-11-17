@@ -1,0 +1,16 @@
+{
+  "planned_windows": [
+    {
+      "label": "flat_up_baseline_hands_free",
+      "start_ms": 30000,
+      "end_ms": 60000
+    },
+    {
+      "label": "flat_up_return_hands_free",
+      "start_ms": 136500,
+      "end_ms": 166500
+    }
+  ],
+  "basis": "User confirmed component up hands-free before capture. Thirty seconds after initial reset, then thirty-second baseline. Return window pending; no reset between baseline and return.",
+  "return_basis": "User confirmed same position hands-free at marker 131393 ms; >5 seconds settling then 30 seconds, same uninterrupted capture."
+}

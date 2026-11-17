@@ -1,0 +1,88 @@
+{
+  "files": {
+    "PROTOCOL.md": {
+      "bytes": 1612,
+      "sha256": "47a0322e58cd7e6ee5940721b0e054c1afe37a750d8ccd1c16221acba0820994"
+    },
+    "STATUS.md": {
+      "bytes": 1096,
+      "sha256": "15f87380c8bddf55e40fc046b2b96d68ceed43c69782f0952660fa2bf80a28cd"
+    },
+    "summary.json": {
+      "bytes": 2362,
+      "sha256": "0b7c574868e3c56227e0518e6979a82f20d521a17aea24699a9b24d37cc44a97"
+    },
+    "trial-01/NOTES.md": {
+      "bytes": 988,
+      "sha256": "c394013f137143f284495fd55034e895f9c2c9a59c5ba51ab7979d748bb524e9"
+    },
+    "trial-01/analysis.json": {
+      "bytes": 4594,
+      "sha256": "e8e8c4e52e8af1caaa2bec5a25ba1a58bc2a4ac6f4a6b69e4feecb7d93ad80b8"
+    },
+    "trial-01/manifest.json": {
+      "bytes": 678,
+      "sha256": "9324deb0e357844b6d5405df1e1af734a35766e69a0ed4c2216705b9c7e60982"
+    },
+    "trial-01/markers.jsonl": {
+      "bytes": 425,
+      "sha256": "4a936ff7c5dcf69af494235bf9c98ce03aec1a7847baba6f291c0abd8ddbfcca"
+    },
+    "trial-01/result.json": {
+      "bytes": 625,
+      "sha256": "cd7fea762448903a63abc3da43fe712f5f250adba93a054269cdc22111216694"
+    },
+    "trial-01/serial.log": {
+      "bytes": 37164,
+      "sha256": "5e12b282288883c72a4975fc89aaab71403cea04007f75651c2456e3a8d6700d"
+    },
+    "trial-02/NOTES.md": {
+      "bytes": 827,
+      "sha256": "ee6accd5077254ad6805acd0903a72c1143e83e58d4ad20d830c5ef99ccc719b"
+    },
+    "trial-02/analysis.json": {
+      "bytes": 4482,
+      "sha256": "c6352cb431b77f5d1717f38f2529159fee7518881085ff520d4ddc28a80f58af"
+    },
+    "trial-02/manifest.json": {
+      "bytes": 678,
+      "sha256": "9ac5d70de4df55e877726b42baae221317ea5508bfa9113116da8f0c3fbc339e"
+    },
+    "trial-02/markers.jsonl": {
+      "bytes": 425,
+      "sha256": "e1484a4d94981b47132d50f14743bbd501d3cd03f4771e2d36fbdde1227a6a71"
+    },
+    "trial-02/result.json": {
+      "bytes": 625,
+      "sha256": "e7064c419553dbc35c228a267cc40c71b5a25818c634f725098fb5f82c140a20"
+    },
+    "trial-02/serial.log": {
+      "bytes": 37258,
+      "sha256": "4bd0e5bd33caabb577c4e9f7b29333b4583caa95250092171e319c0f7bd8e374"
+    },
+    "trial-03/NOTES.md": {
+      "bytes": 671,
+      "sha256": "16c945d2fc8e09c51a5db20427b8c9fa581dcdbb94806ba0b2926acc7a03b1cb"
+    },
+    "trial-03/analysis.json": {
+      "bytes": 4661,
+      "sha256": "346473588761a3cc8e57ea258ddf89fe4cd62767491f8f2940a0703809a8f5fa"
+    },
+    "trial-03/manifest.json": {
+      "bytes": 678,
+      "sha256": "e478283f8a9fece376a92a16bf31aaabc6de03c95734cb6d0796dd9d969cf1d2"
+    },
+    "trial-03/markers.jsonl": {
+      "bytes": 425,
+      "sha256": "52ba9f187b30ab64ae060d3feb2ac0b3b28acb85a9c138dd8b6cc88dd36de815"
+    },
+    "trial-03/result.json": {
+      "bytes": 625,
+      "sha256": "214a7630cda6a5134dca335cd1a04658662c07e4e444aaf2895dc9078a3ee36d"
+    },
+    "trial-03/serial.log": {
+      "bytes": 37228,
+      "sha256": "59d57b487049486584c4b0668590adbc240a159e666788d8933c862d8a8b3d7e"
+    }
+  }
+}

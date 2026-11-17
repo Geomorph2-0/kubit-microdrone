@@ -1,0 +1,65 @@
+{
+  "source": "docs/hardware/evidence/2026-11-07/hw123-soldered-return-01/serial.log",
+  "sha256": "6fda43ffcb89a22a6d9007389b1e2aa6daca9d516f40e795f67df62c22540e9c",
+  "parsed_unclipped_samples": 347,
+  "excluded_samples": [],
+  "fault_records": [],
+  "application_start_lines": [
+    311
+  ],
+  "samples_outside_windows": 198,
+  "windows": [
+    {
+      "label": "flat_up_baseline_hands_free",
+      "start_ms": 30000,
+      "end_ms": 60000,
+      "samples": 149,
+      "observed_span_ms": 29660,
+      "largest_gap_ms": 210,
+      "raw": {
+        "mean_norm_g": 1.074106529921364,
+        "population_sd_g": 0.0022034038077661843,
+        "absolute_mean_error_g": 0.0741065299213639,
+        "mean_axes_g": [
+          0.009903825503355704,
+          0.020196510067114093,
+          1.0738689261744967
+        ],
+        "population_sd_axes_g": [
+          0.001557211669721243,
+          0.0014027838698349518,
+          0.0022010260392422106
+        ]
+      },
+      "corrected": {
+        "mean_norm_g": 1.0023851454436943,
+        "population_sd_g": 0.0021566519225299017,
+        "absolute_mean_error_g": 0.002385145443694281,
+        "mean_axes_g": [
+          -0.02814919463087248,
+          0.00873771812080537,
+          1.0019495302013424
+        ],
+        "population_sd_axes_g": [
+          0.0015512469618392383,
+          0.0014088103033693677,
+          0.0021572883599277662
+        ]
+      },
+      "gyro_raw": {
+        "mean_axes_dps": [
+          -5.2854161073825505,
+          -0.6320604026845638,
+          -0.36473825503355706
+        ],
+        "population_sd_axes_dps": [
+          0.028503644102630232,
+          0.029125331622485016,
+          0.030763526729243252
+        ]
+      },
+      "improvement_g": 0.07172138447766963
+    }
+  ],
+  "acceptance": "Manual review required: fresh provenance, six stable faces, resets/faults, per-face improvement and return consistency."
+}

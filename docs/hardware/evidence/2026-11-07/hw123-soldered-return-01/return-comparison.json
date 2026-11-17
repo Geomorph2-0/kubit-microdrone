@@ -1,0 +1,12 @@
+{
+  "corrected_mean_norm_delta_g": -0.00018048374831458602,
+  "corrected_mean_vector_delta_g": [
+    -0.0001469387024608526,
+    0.001275681879194631,
+    -0.0001965302013424708
+  ],
+  "corrected_mean_vector_delta_norm_g": 0.0012990686506979285,
+  "angle_between_corrected_mean_vectors_deg": 0.07354157919573141,
+  "largest_gap_entire_capture_ms": 220,
+  "interpretation": "Close flat-pose return agreement in this run; not absolute calibration accuracy, drift isolation or stationary edge/flight acceptance."
+}

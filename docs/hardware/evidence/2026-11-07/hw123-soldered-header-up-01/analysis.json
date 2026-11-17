@@ -1,0 +1,66 @@
+{
+  "source": "docs/hardware/evidence/2026-11-07/hw123-soldered-header-up-01/serial.log",
+  "sha256": "256b3d5ff78d604d5f8245aa02b05dc077837864750b276d8afb89186d5c2d2b",
+  "parsed_unclipped_samples": 311,
+  "excluded_samples": [],
+  "fault_records": [],
+  "application_start_lines": [
+    301
+  ],
+  "samples_outside_windows": 162,
+  "windows": [
+    {
+      "label": "header_up_hand_supported",
+      "start_ms": 13000,
+      "end_ms": 43000,
+      "samples": 149,
+      "observed_span_ms": 29660,
+      "largest_gap_ms": 210,
+      "raw": {
+        "mean_norm_g": 0.9702176959127008,
+        "population_sd_g": 0.0019460114770839458,
+        "absolute_mean_error_g": 0.029782304087299205,
+        "mean_axes_g": [
+          -0.9688903355704698,
+          0.031763154362416106,
+          0.038680872483221475
+        ],
+        "population_sd_axes_g": [
+          0.0019369000404220818,
+          0.0018255347978934544,
+          0.00809259110436189
+        ]
+      },
+      "corrected": {
+        "mean_norm_g": 1.0032168496029077,
+        "population_sd_g": 0.0019369148819754279,
+        "absolute_mean_error_g": 0.00321684960290769,
+        "mean_axes_g": [
+          -1.0028980536912753,
+          0.020358859060402683,
+          -0.01260255033557047
+        ],
+        "population_sd_axes_g": [
+          0.0019291169443651241,
+          0.0018339049656645378,
+          0.007930999425359343
+        ]
+      },
+      "gyro_raw": {
+        "mean_axes_dps": [
+          -5.301248322147651,
+          -0.49448993288590604,
+          -0.3447718120805369
+        ],
+        "population_sd_axes_dps": [
+          0.22134169600371786,
+          0.8792814609000612,
+          0.14041826879773375
+        ]
+      },
+      "improvement_g": 0.026565454484391515
+    }
+  ],
+  "acceptance": "Hand-supported orientation/connection observation only; not stationary accuracy/noise or six-face calibration validation.",
+  "support_provenance": "User clarified this edge recording alone was hand-supported; prior flat up/down captures were hands-free."
+}

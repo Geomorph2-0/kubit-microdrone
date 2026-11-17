@@ -1,0 +1,3 @@
+{"label": "capture_start; no explicit reset requested; port-open transients unmeasured", "utc": "2026-11-07T15:22:12.566218+00:00", "elapsed_s": 0.096, "latest_device_ms": null}
+{"label": "capture time limit reached", "utc": "2026-11-07T15:23:12.565242+00:00", "elapsed_s": 60.095, "latest_device_ms": 59895}
+{"label": "capture_end", "utc": "2026-11-07T15:23:13.154777+00:00", "elapsed_s": 60.684, "latest_device_ms": 59895}

@@ -1,0 +1,12 @@
+{
+  "status": "unreadable serial output; startup and sensor state unknown",
+  "serial_bytes": 145524,
+  "newline_bytes": 0,
+  "readable_startup_confirmed": false,
+  "gyro_calibration_confirmed": false,
+  "attitude_rows": 0,
+  "sensor_fault_counters": null,
+  "firmware_changed": false,
+  "intentional_resets": 1,
+  "capture_closed_normally": true
+}

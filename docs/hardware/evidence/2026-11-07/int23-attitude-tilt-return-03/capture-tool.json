@@ -1,0 +1,6 @@
+{
+  "source": "tools/capture_hw123_trial.py",
+  "sha256": "1950e1f2d814ccc1959d47da19274dcd57817b75c1242f198ee1be2300a920bb",
+  "change": "Added --no-reset to deassert DTR/RTS before open and skip explicit reset; default path retained. CLI help checked; option exercised on live capture.",
+  "audit_note": "This source change occurred after the frozen 76-item repository audit."
+}

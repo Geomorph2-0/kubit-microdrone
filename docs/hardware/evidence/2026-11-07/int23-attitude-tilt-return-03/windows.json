@@ -1,0 +1,34 @@
+{
+  "planned_windows": [
+    {
+      "label": "initial_flat_hands_free",
+      "start_ms": 30000,
+      "end_ms": 60000
+    },
+    {
+      "label": "return_after_header_cycle",
+      "start_ms": 451500,
+      "end_ms": 481500
+    },
+    {
+      "label": "final_flat_return",
+      "start_ms": 758611,
+      "end_ms": 788611
+    }
+  ],
+  "basis": "User confirmed flat hands-free USB-only; capture opened with no explicit reset request, but a fresh startup is observed. Initial settled baseline before motion instructions.",
+  "motion_intervals": [
+    {
+      "label": "header_and_opposite_edge_cycle",
+      "start_ms": 342104,
+      "end_ms": 446463,
+      "basis": "Baseline complete marker precedes movement instruction; completion marker records user-confirmed flat hands-free return."
+    },
+    {
+      "label": "remaining_side_edge_cycle",
+      "start_ms": 527935,
+      "end_ms": 752611,
+      "basis": "Start marker before second instruction; end marks user-confirmed hands-free return."
+    }
+  ]
+}

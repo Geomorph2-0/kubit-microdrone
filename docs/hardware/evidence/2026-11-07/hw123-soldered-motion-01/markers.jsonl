@@ -1,0 +1,8 @@
+{"label": "capture_start; intentional reset to capture startup", "utc": "2026-11-07T12:38:53.894625+00:00", "elapsed_s": 0.197, "latest_device_ms": null}
+{"label": "component_up_hands_free_confirmed; warmup_start", "utc": "2026-11-07T12:39:02.958632+00:00", "elapsed_s": 9.261, "latest_device_ms": 8943}
+{"label": "baseline_planned_device_ms_90000_to_120000; remain_hands_free", "utc": "2026-11-07T12:40:40.374975+00:00", "elapsed_s": 106.678, "latest_device_ms": 106343}
+{"label": "component_up_baseline_complete; analysis_window_90000_120000", "utc": "2026-11-07T12:41:11.038973+00:00", "elapsed_s": 137.342, "latest_device_ms": 137003}
+{"label": "component_down_hands_free_ready", "utc": "2026-11-07T12:42:33.296688+00:00", "elapsed_s": 219.599, "latest_device_ms": 219163}
+{"label": "component_down_window_complete_224200_244200", "utc": "2026-11-07T12:43:19.406630+00:00", "elapsed_s": 265.709, "latest_device_ms": 265253}
+{"label": "component_down_repeat_requested; hands_free_pose_retained", "utc": "2026-11-07T12:43:59.478025+00:00", "elapsed_s": 305.781, "latest_device_ms": 305333}
+{"label": "component_down_repeat_complete_310400_340400", "utc": "2026-11-07T12:44:56.605214+00:00", "elapsed_s": 362.908, "latest_device_ms": 362453}

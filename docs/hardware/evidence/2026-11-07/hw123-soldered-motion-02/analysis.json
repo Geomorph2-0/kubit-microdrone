@@ -1,0 +1,70 @@
+{
+  "source": "docs/hardware/evidence/2026-11-07/hw123-soldered-motion-02/serial.log",
+  "sha256": "c6b7a48028b0d33c912795b5520f2e61f149c6f65f120b986ce592e5c1466f4e",
+  "parsed_unclipped_samples": 411,
+  "excluded_samples": [
+    {
+      "line": 595,
+      "reason": "malformed sample"
+    }
+  ],
+  "fault_records": [],
+  "application_start_lines": [
+    161
+  ],
+  "samples_outside_windows": 262,
+  "windows": [
+    {
+      "label": "component_down_repeat_after_reset",
+      "start_ms": 33400,
+      "end_ms": 63400,
+      "samples": 149,
+      "observed_span_ms": 29660,
+      "largest_gap_ms": 210,
+      "raw": {
+        "mean_norm_g": 0.972679329309446,
+        "population_sd_g": 0.002002361835014364,
+        "absolute_mean_error_g": 0.027320670690553994,
+        "mean_axes_g": [
+          0.051058791946308725,
+          0.021817382550335572,
+          -0.9710910067114094
+        ],
+        "population_sd_axes_g": [
+          0.001448982940113688,
+          0.0015086455083161926,
+          0.001992441672608481
+        ]
+      },
+      "corrected": {
+        "mean_norm_g": 1.0023836067876344,
+        "population_sd_g": 0.001956165727383444,
+        "absolute_mean_error_g": 0.0023836067876343847,
+        "mean_axes_g": [
+          0.012835838926174497,
+          0.010365771812080538,
+          -1.0022456375838926
+        ],
+        "population_sd_axes_g": [
+          0.0014426295438888185,
+          0.001516438861416277,
+          0.0019531850849412954
+        ]
+      },
+      "gyro_raw": {
+        "mean_axes_dps": [
+          -5.317899328859061,
+          -0.6312080536912752,
+          -0.3551812080536913
+        ],
+        "population_sd_axes_dps": [
+          0.028066016367082707,
+          0.0315652674570437,
+          0.03418368339750916
+        ]
+      },
+      "improvement_g": 0.02493706390291961
+    }
+  ],
+  "acceptance": "Manual review required: fresh provenance, six stable faces, resets/faults, per-face improvement and return consistency."
+}

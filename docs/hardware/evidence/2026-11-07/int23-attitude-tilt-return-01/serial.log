@@ -1,0 +1,97 @@
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6380
+ho 0 tail 12 room 4
+load:0x40078000,len:15916
+load:0x40080400,len:3860
+entry 0x40080638
+I (29) boot: ESP-IDF v5.5 2nd stage bootloader
+I (29) boot: compile time Nov  5 2026 14:18:43
+I (29) boot: Multicore bootloader
+I (30) boot: chip revision: v3.1
+I (33) boot.esp32: SPI Speed      : 40MHz
+I (37) boot.esp32: SPI Mode       : DIO
+I (40) boot.esp32: SPI Flash Size : 2MB
+I (44) boot: Enabling RNG early entropy source...
+I (49) boot: Partition Table:
+I (51) boot: ## Label            Usage          Type ST Offset   Length
+I (57) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (64) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+I (71) boot:  2 factory          factory app      00 00 00010000 00100000
+I (77) boot: End of partition table
+I (80) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=0d4b4h ( 54452) map
+I (106) esp_image: segment 1: paddr=0001d4dc vaddr=3ff80000 size=00020h (    32) load
+I (107) esp_image: segment 2: paddr=0001d504 vaddr=3ffb0000 size=02b14h ( 11028) load
+I (114) esp_image: segment 3: paddr=00020020 vaddr=400d0020 size=215b8h (136632) map
+I (165) esp_image: segment 4: paddr=000415e0 vaddr=3ffb2b14 size=0008ch (   140) load
+I (165) esp_image: segment 5: paddr=00041674 vaddr=40080000 size=0ddd8h ( 56792) load
+I (197) boot: Loaded app from partition at offset 0x10000
+I (198) boot: Disabling RNG early entropy source...
+I (208) cpu_start: Multicore app
+I (216) cpu_start: Pro cpu start user code
+I (217) cpu_start: cpu freq: 240000000 Hz
+I (217) app_init: Application information:
+I (217) app_init: Project name:     ESPDrone
+I (221) app_init: App version:      9d5a4f8-dirty
+I (225) app_init: Compile time:     Nov  7 2026 14:12:46
+I (230) app_init: ELF file SHA256:  ad2320483...
+I (234) app_init: ESP-IDF:          v5.5
+I (238) efuse_init: Min chip rev:     v0.0
+I (242) efuse_init: Max chip rev:     v3.99 
+I (246) efuse_init: Chip rev:         v3.1
+I (250) heap_init: Initializing. RAM available for dynamic allocation:
+I (256) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM
+I (261) heap_init: At 3FFBF760 len 000208A0 (130 KiB): DRAM
+I (266) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM
+I (272) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM
+I (277) heap_init: At 4008DDD8 len 00012228 (72 KiB): IRAM
+I (284) spi_flash: detected chip: generic
+I (286) spi_flash: flash io: dio
+W (289) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.
+I (302) main_task: Started on CPU0
+I (305) main_task: Calling app_main()
+I (314) PLATFORM: set active config 
+I (315) SYS: CRTP transport: none
+
+I (315) main_task: Returned from app_main()
+I (815) SYS: ----------------------------
+
+I (815) SYS: ESPlane 2.0  is up and running!
+
+I (816) SYS: workerTest = 1
+I (817) COMM: transportTest = 1 
+I (817) COMM: crtpTest = 1 
+I (819) COMM: crtpserviceTest = 1 
+I (823) COMM: platformserviceTest = 1 
+I (826) COMM: consoleTest = 1 
+I (829) COMM: paramTest = 1 
+W (2332) i2c.master: Please check pull-up resistances whether be connected properly. Otherwise unexpected behavior would happen. For more detailed information, please read docs
+I (2337) I2CDRV: I2C 0 master bus initialized (SDA=21, SCL=22, 100000 Hz)
+E (2443) i2c.master: I2C hardware timeout detected
+E (2443) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed
+E (2444) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed
+E (2451) SENSORS: MPU6050 I2C connection [FAIL].
+
+E (2455) SENSORS: Critical IMU unavailable; stabilization remains disabled.
+
+E (2462) SENSORS: Error while initializing sensor task
+
+E (2467) imu_bench: MPU6050 initialization/self-test failed; attitude task not started.
+I (5815) SYSLOAD: Task dump
+I (5815) SYSLOAD: Load	Stack left	Name	PRI
+I (5816) SYSLOAD: 0.00 	2324 	Tmr Svc 	1
+I (5816) SYSLOAD: 99.55 	1560 	IDLE1 	0
+I (5818) SYSLOAD: 98.23 	1564 	IDLE0 	0
+I (5821) SYSLOAD: 0.01 	2524 	CRTP-RX 	2
+I (5825) SYSLOAD: 0.43 	504 	ipc1 	24
+I (5828) SYSLOAD: 0.00 	2464 	LOG 	2
+I (5832) SYSLOAD: 0.00 	1440 	PARAM 	2
+I (5835) SYSLOAD: 0.00 	1420 	CMDHL 	3
+I (5839) SYSLOAD: 0.00 	2508 	CRTP-TX 	2
+I (5842) SYSLOAD: 1.10 	3776 	SYSTEM 	1
+I (5846) SYSLOAD: 0.35 	496 	ipc0 	24
+I (5849) SYSLOAD: Free heap: 242128 bytes

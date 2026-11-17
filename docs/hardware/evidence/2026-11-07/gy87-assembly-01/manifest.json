@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-07",
+  "timezone": "Africa/Lagos",
+  "outcome": "No ACK at 0x68 or 0x69; no motion samples",
+  "flash_performed": false,
+  "source": "Direct USB serial capture, one deliberate startup reset",
+  "files": {
+    "serial.log": {
+      "bytes": 3559,
+      "sha256": "84d0c47a2b67ce654da8a6c0d40f836352245ac1f881b8df828b750c067ba137"
+    },
+    "markers.jsonl": {
+      "bytes": 375,
+      "sha256": "ae5bfafea9f85842e95f722486d582ffd04abbd0a1bdd29b2d4a607de146731c"
+    },
+    "NOTES.md": {
+      "bytes": 1423,
+      "sha256": "8fd5d5a1ac4638692f415a14145dfa14ffd5f15a680a6d9a3469f06210b95618"
+    }
+  }
+}

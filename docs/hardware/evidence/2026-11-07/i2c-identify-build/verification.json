@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-07",
+  "sdk": "ESP-IDF v5.5",
+  "target": "esp32",
+  "build": "passed",
+  "first_flash_attempt": "Failed before opening serial port: ESP-IDF monitor held exclusive lock. No image written by this attempt.",
+  "scope": "Address ACK probes, plus identity register read at 0x68/0x69; no sensor configuration writes, no calibration/motor/radio initialization.",
+  "files": {
+    "bench-tests/esp32-i2c-identify/main/main.c": {
+      "bytes": 2855,
+      "sha256": "6895d415084fdfa7aa77d980404f5dbda71bbaacf673d14237d17ba053bf604b"
+    },
+    "bench-tests/esp32-i2c-identify/main/CMakeLists.txt": {
+      "bytes": 79,
+      "sha256": "3d239175a1fa0ab56fdb32f18d89e4a795004c4bdfd08b0c9610e98582b5b9e2"
+    },
+    "bench-tests/esp32-i2c-identify/CMakeLists.txt": {
+      "bytes": 156,
+      "sha256": "d1538b67de0e12424b43a2a5443430314c7135bd9cf3b13a17b2abbad6dbef39"
+    },
+    "bench-tests/esp32-i2c-identify/sdkconfig.defaults": {
+      "bytes": 235,
+      "sha256": "a375c64f978a97400498e594249c463a424ab2da6b6b5211ea5c629d32197641"
+    },
+    "bench-tests/esp32-i2c-identify/build/kubit_i2c_identify.bin": {
+      "bytes": 179840,
+      "sha256": "8fd6c78e122f0db88091f7ebf971ac0968427cdc86c7aff2926f564db88db71b"
+    }
+  }
+}

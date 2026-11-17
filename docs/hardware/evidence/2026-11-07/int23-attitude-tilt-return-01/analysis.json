@@ -1,0 +1,64 @@
+{
+  "source": "docs/hardware/evidence/2026-11-07/int23-attitude-tilt-return-01/serial.log",
+  "sha256": "0ee2c547364003c975ecf47966a02e1c648b4758e2fd60b06cc6ad063a585725",
+  "parsed_attitude_rows": 0,
+  "first_attitude_ms": null,
+  "last_attitude_ms": null,
+  "malformed_attitude_rows": [],
+  "fault_records": [
+    {
+      "line": 74,
+      "text": "E (2443) i2c.master: I2C hardware timeout detected"
+    },
+    {
+      "line": 75,
+      "text": "E (2443) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed"
+    },
+    {
+      "line": 76,
+      "text": "E (2444) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed"
+    },
+    {
+      "line": 77,
+      "text": "E (2451) SENSORS: MPU6050 I2C connection [FAIL]."
+    },
+    {
+      "line": 79,
+      "text": "E (2455) SENSORS: Critical IMU unavailable; stabilization remains disabled."
+    },
+    {
+      "line": 81,
+      "text": "E (2462) SENSORS: Error while initializing sensor task"
+    },
+    {
+      "line": 84,
+      "text": "E (2467) imu_bench: MPU6050 initialization/self-test failed; attitude task not started."
+    }
+  ],
+  "warnings": [
+    {
+      "line": 54,
+      "text": "W (289) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header."
+    },
+    {
+      "line": 72,
+      "text": "W (2332) i2c.master: Please check pull-up resistances whether be connected properly. Otherwise unexpected behavior would happen. For more detailed information, please read docs"
+    }
+  ],
+  "application_startups": [
+    {
+      "line": 38,
+      "text": "I (217) app_init: Project name:     ESPDrone"
+    }
+  ],
+  "calibration_messages": [],
+  "last_counters": null,
+  "max_failed": null,
+  "max_invalid": null,
+  "window": {
+    "start_ms": 30000,
+    "end_ms": 60000,
+    "rows": 0
+  },
+  "scope": "Static sensor-only bench; logged attitude spacing is not per-interrupt acquisition timing. Counters count serviced reads, not every internal sample. No flight or full calibration acceptance."
+}

@@ -1,0 +1,64 @@
+{
+  "files": {
+    "NOTES.md": {
+      "bytes": 1812,
+      "sha256": "74ec1d02df3292f10868a2da8d10ee6759540bab2bb2a35e23352626961f3a13"
+    },
+    "baseline-snapshot.json": {
+      "bytes": 5032,
+      "sha256": "a45bbe75220982330989a9adfdb07c8bad83aeb8bb63ae8e36d57cbdcc0d6cfa"
+    },
+    "capture-tool.json": {
+      "bytes": 381,
+      "sha256": "824b6f5b49aa0f52732fe7e29361e6778ecbb562f736da004c52b1e6eaf7880e"
+    },
+    "final_flat_return.json": {
+      "bytes": 6239,
+      "sha256": "a503098dec7900ee734a94275187d123de971e23fa74f253133b2ef363894e56"
+    },
+    "header-cycle-snapshot.json": {
+      "bytes": 5042,
+      "sha256": "beb8e95dee0f372c47c1dd13fedbbf9e3a53e81ff5f85764b5018b4671e44b81"
+    },
+    "header_and_opposite_edge_cycle.json": {
+      "bytes": 6244,
+      "sha256": "d6175693be7f3f8c532fd6c300aec7597bba1dda5d6f5e6b387ed49616d2d557"
+    },
+    "initial_flat_hands_free.json": {
+      "bytes": 6234,
+      "sha256": "7638b5551671cd28e6bbfdbb5d91fb1fff758c05a7fff0a8780c1b8b38ebe0e7"
+    },
+    "markers.jsonl": {
+      "bytes": 1218,
+      "sha256": "60b994b64e4ddffa59fc933074e0b68091f2348d532a20a70c2d129913b35a54"
+    },
+    "remaining_side_edge_cycle.json": {
+      "bytes": 6242,
+      "sha256": "48709139954ab0cb547b12be17d6d988e9c9bbd8536ae3a3d5f7af81f5e7de90"
+    },
+    "return-after-header-snapshot.json": {
+      "bytes": 5047,
+      "sha256": "7ad2f8d61920f99bc5c6f6866f0eeedc4a8a568094294ebd0692921a18d93364"
+    },
+    "return-comparison.json": {
+      "bytes": 377,
+      "sha256": "26d552b37d564677e2169d4b9ac84b15cf28b850af17ca9acf51807a6b277f49"
+    },
+    "return_after_header_cycle.json": {
+      "bytes": 6249,
+      "sha256": "62a409bab7a9304071dd5aae790ac90539df4708c3a5576b892b455247d475fc"
+    },
+    "serial.log": {
+      "bytes": 618612,
+      "sha256": "eb0f256a158073c0f6df31dad74f22c9937cb238d4e79587dcfcc8a51ba55732"
+    },
+    "side-cycle-snapshot.json": {
+      "bytes": 6160,
+      "sha256": "6793505d9b1d7c00e2a6751d23dd6b700fdfa9121a3538c734ef921638b81981"
+    },
+    "windows.json": {
+      "bytes": 1010,
+      "sha256": "eba4764acc8475703ca99ae29ed42d8feed1fd61d07e90b910f16cae3614df4e"
+    }
+  }
+}

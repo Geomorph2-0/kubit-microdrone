@@ -1,0 +1,150 @@
+{
+  "source": "docs/hardware/evidence/2026-11-07/int23-startup-recovery-passive-01/serial.log",
+  "sha256": "4f02a7408109db408b5241aa3edf0be00049753e129ba6d5a333167a54e4317e",
+  "parsed_attitude_rows": 56,
+  "first_attitude_ms": 18320,
+  "last_attitude_ms": 29868,
+  "malformed_attitude_rows": [],
+  "fault_records": [],
+  "warnings": [
+    {
+      "line": 317,
+      "text": "W (289) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header."
+    },
+    {
+      "line": 335,
+      "text": "W (2332) i2c.master: Please check pull-up resistances whether be connected properly. Otherwise unexpected behavior would happen. For more detailed information, please read docs"
+    },
+    {
+      "line": 346,
+      "text": "W (4880) imu_bench: Provisional 5 November HW-123 correction: +/-16 g transfer unvalidated; startup accScale bypassed; gyro bias retained."
+    }
+  ],
+  "application_startups": [
+    {
+      "line": 301,
+      "text": "I (217) app_init: Project name:     ESPDrone"
+    }
+  ],
+  "calibration_messages": [],
+  "last_counters": {
+    "ms": 25329,
+    "ok": 2026,
+    "failed": 0,
+    "invalid": 0
+  },
+  "max_failed": 0,
+  "max_invalid": 0,
+  "window": {
+    "start_ms": 24000,
+    "end_ms": 29000,
+    "rows": 23,
+    "first_ms": 24199,
+    "last_ms": 28819,
+    "observed_span_ms": 4620,
+    "largest_logged_attitude_gap_ms": 210,
+    "rpy": [
+      {
+        "mean": 0.4591304347826087,
+        "population_sd": 0.0917422212543414,
+        "min": 0.4,
+        "max": 0.65
+      },
+      {
+        "mean": -2.27,
+        "population_sd": 0.04845437118523488,
+        "min": -2.35,
+        "max": -2.16
+      },
+      {
+        "mean": 0.0408695652173913,
+        "population_sd": 0.01411537659195472,
+        "min": 0.03,
+        "max": 0.08
+      }
+    ],
+    "gyro": [
+      {
+        "mean": 0.07565217391304348,
+        "population_sd": 0.2028026688563888,
+        "min": -0.02,
+        "max": 0.97
+      },
+      {
+        "mean": -0.03956521739130435,
+        "population_sd": 0.11789745953193045,
+        "min": -0.55,
+        "max": 0.04
+      },
+      {
+        "mean": 0.0013043478260869566,
+        "population_sd": 0.054238150204612874,
+        "min": -0.1,
+        "max": 0.11
+      }
+    ],
+    "acc": [
+      {
+        "mean": -0.04081130434782609,
+        "population_sd": 0.0016165134363750572,
+        "min": -0.04413,
+        "max": -0.03739
+      },
+      {
+        "mean": 0.008645652173913044,
+        "population_sd": 0.0014603270214071215,
+        "min": 0.00681,
+        "max": 0.01211
+      },
+      {
+        "mean": 1.0030917391304348,
+        "population_sd": 0.002712828865536152,
+        "min": 1.00008,
+        "max": 1.01187
+      }
+    ],
+    "raw_acc": [
+      {
+        "mean": -0.0029717391304347825,
+        "population_sd": 0.0016409982438427215,
+        "min": -0.0083,
+        "max": -0.00049
+      },
+      {
+        "mean": 0.01989217391304348,
+        "population_sd": 0.0017533147650682774,
+        "min": 0.01758,
+        "max": 0.02344
+      },
+      {
+        "mean": 1.0772547826086956,
+        "population_sd": 0.008625659833394568,
+        "min": 1.07178,
+        "max": 1.11621
+      }
+    ],
+    "acc_norm_g": {
+      "mean": 1.0039612359376873,
+      "population_sd": 0.0026997817371088545,
+      "min": 1.000957160521868,
+      "max": 1.0126773629345134
+    },
+    "raw_acc_norm_g": {
+      "mean": 1.0774451982148487,
+      "population_sd": 0.008626141024982548,
+      "min": 1.0719884896770113,
+      "max": 1.1163871098324272
+    },
+    "rpy_first": [
+      0.4,
+      -2.16,
+      0.03
+    ],
+    "rpy_last": [
+      0.65,
+      -2.25,
+      0.07
+    ]
+  },
+  "scope": "Static sensor-only bench; logged attitude spacing is not per-interrupt acquisition timing. Counters count serviced reads, not every internal sample. No flight or full calibration acceptance."
+}

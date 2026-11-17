@@ -1,0 +1,24 @@
+{
+  "files": {
+    "serial.log": {
+      "bytes": 22061,
+      "sha256": "9ee8773f4d0cae9fcf271d709482bfe274f638aa2f4cf0438b87c9b334e6a7e8"
+    },
+    "markers.jsonl": {
+      "bytes": 524,
+      "sha256": "2d912a75012eb44c9778b282cecf6e1cff25e09395a6d7116913904de3c315ec"
+    },
+    "clock-check.log": {
+      "bytes": 681,
+      "sha256": "d44f85fb0245e605dadbe7ede9853f234c2e2a8d07e78605a6c8e18814162e7a"
+    },
+    "NOTES.md": {
+      "bytes": 1148,
+      "sha256": "e1fe03943a20dfde403171684465d12ad3810090c78fcd07b2cdb4ab4aecf40c"
+    },
+    "result.json": {
+      "bytes": 234,
+      "sha256": "a6f2a2b853f4fe620c9bc7402bb6e56e52d5954cef71f35150d149249496494f"
+    }
+  }
+}

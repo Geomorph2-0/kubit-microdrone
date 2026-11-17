@@ -1,0 +1,24 @@
+{
+  "build": "passed",
+  "int_gpio": 23,
+  "slow_mode": false,
+  "transport": "none",
+  "candidate": true,
+  "binary": {
+    "path": "/tmp/kubit-int23-fast-build/ESPDrone.bin",
+    "bytes": 259264,
+    "sha256": "de6cc41e7616075c4948fb4684c308ae53ab470905154cd515cea6e331205b8c"
+  },
+  "linked_symbols_present": [
+    "imuBenchInit",
+    "sensorsTask"
+  ],
+  "linked_symbols_absent": [
+    "motorsInit",
+    "controllerInit",
+    "stabilizerInit",
+    "ledc_timer_config",
+    "ledc_channel_config",
+    "accScale"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "files": {
+    "serial.log": {
+      "bytes": 66016,
+      "sha256": "256b3d5ff78d604d5f8245aa02b05dc077837864750b276d8afb89186d5c2d2b"
+    },
+    "markers.jsonl": {
+      "bytes": 697,
+      "sha256": "4748ca35522b487ccb84b5e036ed36c66b8180a1d6f16390a900f456aa26757f"
+    },
+    "windows.json": {
+      "bytes": 503,
+      "sha256": "120b1f7e1c6d260a9d0f13c4380eb45b258b6786334c484da7dd0dfc303c66ea"
+    },
+    "analysis.json": {
+      "bytes": 2044,
+      "sha256": "56eaa135c17fd44cb31c7b895194927b202c19e992fe6b47d32e2104828558ec"
+    },
+    "NOTES.md": {
+      "bytes": 2456,
+      "sha256": "688f23da7a6801e6768cf9d3c72983e773071cf334711faaeb5373fd1696b144"
+    }
+  },
+  "metadata_amendment": "User clarified header-edge recording was hand-supported; raw serial/markers unchanged, labels and interpretation corrected."
+}

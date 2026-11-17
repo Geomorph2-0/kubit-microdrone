@@ -1,0 +1,11 @@
+{
+  "planned_windows": [
+    {
+      "label": "initial_flat_hands_free",
+      "start_ms": 30000,
+      "end_ms": 60000
+    }
+  ],
+  "basis": "User confirmed flat component-up, hands-free, USB only before capture. One startup reset, gyro calibration then preselected baseline. Motion/return markers pending.",
+  "status": "Not acquired: startup I2C timeout prevented attitude streaming."
+}

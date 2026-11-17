@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-07",
+  "timezone": "Africa/Lagos",
+  "outcome": "Three scans, each ack=0/no_ack=112/transport_errors=0",
+  "installed_firmware": "kubit_i2c_identify",
+  "binary_bytes": 179840,
+  "binary_sha256": "8fd6c78e122f0db88091f7ebf971ac0968427cdc86c7aff2926f564db88db71b",
+  "files": {
+    "serial.log": {
+      "bytes": 5877,
+      "sha256": "b0a4abce0a0d917cb42f39b878232b599986839291615c0c95032e5c939ab734"
+    },
+    "flash.log": {
+      "bytes": 1279,
+      "sha256": "b272bf5af289fb30f3b51f286112a0060ae7fce9f99879b5589b7df483c2adf6"
+    },
+    "markers.jsonl": {
+      "bytes": 377,
+      "sha256": "7b505e05a7a69c5094b55a85d9ea9636aaa1ad2643f897a7ceb21fe0eed95829"
+    },
+    "NOTES.md": {
+      "bytes": 1832,
+      "sha256": "1314e0a8749ec396202a30098bff3db171c1bf9ee974a0f270deede1c8810c4b"
+    }
+  }
+}

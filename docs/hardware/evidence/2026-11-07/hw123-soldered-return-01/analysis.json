@@ -1,0 +1,116 @@
+{
+  "source": "docs/hardware/evidence/2026-11-07/hw123-soldered-return-01/serial.log",
+  "sha256": "960508678396ac5b811417037b1a17bd7186f716ae31ea6121ba3c3b91c01705",
+  "parsed_unclipped_samples": 1001,
+  "excluded_samples": [],
+  "fault_records": [],
+  "application_start_lines": [
+    311
+  ],
+  "samples_outside_windows": 702,
+  "windows": [
+    {
+      "label": "flat_up_baseline_hands_free",
+      "start_ms": 30000,
+      "end_ms": 60000,
+      "samples": 149,
+      "observed_span_ms": 29660,
+      "largest_gap_ms": 210,
+      "raw": {
+        "mean_norm_g": 1.074106529921364,
+        "population_sd_g": 0.0022034038077661843,
+        "absolute_mean_error_g": 0.0741065299213639,
+        "mean_axes_g": [
+          0.009903825503355704,
+          0.020196510067114093,
+          1.0738689261744967
+        ],
+        "population_sd_axes_g": [
+          0.001557211669721243,
+          0.0014027838698349518,
+          0.0022010260392422106
+        ]
+      },
+      "corrected": {
+        "mean_norm_g": 1.0023851454436943,
+        "population_sd_g": 0.0021566519225299017,
+        "absolute_mean_error_g": 0.002385145443694281,
+        "mean_axes_g": [
+          -0.02814919463087248,
+          0.00873771812080537,
+          1.0019495302013424
+        ],
+        "population_sd_axes_g": [
+          0.0015512469618392383,
+          0.0014088103033693677,
+          0.0021572883599277662
+        ]
+      },
+      "gyro_raw": {
+        "mean_axes_dps": [
+          -5.2854161073825505,
+          -0.6320604026845638,
+          -0.36473825503355706
+        ],
+        "population_sd_axes_dps": [
+          0.028503644102630232,
+          0.029125331622485016,
+          0.030763526729243252
+        ]
+      },
+      "improvement_g": 0.07172138447766963
+    },
+    {
+      "label": "flat_up_return_hands_free",
+      "start_ms": 136500,
+      "end_ms": 166500,
+      "samples": 150,
+      "observed_span_ms": 29860,
+      "largest_gap_ms": 210,
+      "raw": {
+        "mean_norm_g": 1.073929831116775,
+        "population_sd_g": 0.0018860684403842673,
+        "absolute_mean_error_g": 0.07392983111677509,
+        "mean_axes_g": [
+          0.009756466666666666,
+          0.0214666,
+          1.073669
+        ],
+        "population_sd_axes_g": [
+          0.0014978055666726425,
+          0.0013818045351399499,
+          0.0018871918291472004
+        ]
+      },
+      "corrected": {
+        "mean_norm_g": 1.0022046616953797,
+        "population_sd_g": 0.0018439645828854947,
+        "absolute_mean_error_g": 0.002204661695379695,
+        "mean_axes_g": [
+          -0.028296133333333334,
+          0.0100134,
+          1.001753
+        ],
+        "population_sd_axes_g": [
+          0.0014915691007198499,
+          0.0013879538080690341,
+          0.0018494823600131952
+        ]
+      },
+      "gyro_raw": {
+        "mean_axes_dps": [
+          -5.3347533333333335,
+          -0.6119,
+          -0.37315333333333334
+        ],
+        "population_sd_axes_dps": [
+          0.02689508918412844,
+          0.03205718848142073,
+          0.030674362077945307
+        ]
+      },
+      "improvement_g": 0.0717251694213954
+    }
+  ],
+  "acceptance": "Continuous hands-free flat return shows close agreement; no reported sensor faults. Full six-face stationary calibration remains inconclusive because edge poses were hand-supported; no motor-vibration or flight acceptance."
+}

@@ -1,0 +1,5 @@
+{
+  "start_ms": 50000,
+  "end_ms": 350000,
+  "basis": "Preselected stationary window if startup/calibration succeeds; stop early and preserve evidence if faults occur. Same unattended resting setup as slow mode."
+}

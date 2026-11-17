@@ -1,0 +1,40 @@
+{
+  "build": "passed",
+  "target": "esp32",
+  "int_gpio": 23,
+  "sda": 21,
+  "scl": 22,
+  "slow_mode": true,
+  "transport": "none",
+  "motor_startup_test": false,
+  "files": {
+    "esp-drone/build-hw123-candidate/ESPDrone.bin": {
+      "bytes": 259184,
+      "sha256": "9597c964e20587415c79348fa6848844dc02390ac5861e47c0b1bd9b6839f579"
+    },
+    "esp-drone/components/core/crazyflie/modules/src/imu_bench.c": {
+      "bytes": 4989,
+      "sha256": "5dd2a60c2b2d5d74124301ad8e23a98bb9cdee6db32b22ea45e5333ab04e345c"
+    },
+    "esp-drone/sdkconfig.defaults.hw123-candidate": {
+      "bytes": 274,
+      "sha256": "73c3f60d2208e983d35ba2794e5e9a1a8625bb57d75251e3b9eba70d60efdfc6"
+    }
+  },
+  "linked_symbol_check": {
+    "present": [
+      "imuBenchInit",
+      "sensorsTask"
+    ],
+    "absent": [
+      "motorsInit",
+      "controllerInit",
+      "stabilizerInit",
+      "ledc_timer_config",
+      "ledc_channel_config",
+      "accScale"
+    ],
+    "command": "xtensa-esp32-elf-nm build-hw123-candidate/ESPDrone.elf, filtered exact named symbols"
+  },
+  "fresh_defaults_check": "Passed: fresh sdkconfig from documented defaults order selects INT23 and slow bench mode."
+}

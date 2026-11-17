@@ -1,0 +1,18 @@
+{
+  "basis": "Restart marker 46823 ms; >5 seconds settling then 30 seconds. Live data changed from -X to +X before restart window. Hand-supported functional check only.",
+  "superseded_windows": [
+    {
+      "label": "header_down_hand_supported",
+      "start_ms": 10000,
+      "end_ms": 40000
+    }
+  ],
+  "superseded_reason": "User asked start again; initial window includes -X then repositioning, not opposite stationary pose.",
+  "planned_windows": [
+    {
+      "label": "header_down_hand_supported_restart",
+      "start_ms": 52000,
+      "end_ms": 82000
+    }
+  ]
+}

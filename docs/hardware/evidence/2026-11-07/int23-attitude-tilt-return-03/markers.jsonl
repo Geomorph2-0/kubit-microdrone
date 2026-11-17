@@ -1,0 +1,8 @@
+{"label": "capture_start; no explicit reset requested; port-open transients unmeasured", "utc": "2026-11-07T15:02:35.728341+00:00", "elapsed_s": 0.096, "latest_device_ms": null}
+{"label": "baseline_complete_30000_60000; first_controlled_motion_next", "utc": "2026-11-07T15:08:17.959034+00:00", "elapsed_s": 342.326, "latest_device_ms": 342104}
+{"label": "header_opposite_edge_cycle_complete; returned_flat_hands_free", "utc": "2026-11-07T15:10:02.419180+00:00", "elapsed_s": 446.787, "latest_device_ms": 446463}
+{"label": "first_return_window_complete_451500_481500; side_edge_cycle_next", "utc": "2026-11-07T15:11:23.794668+00:00", "elapsed_s": 528.162, "latest_device_ms": 527935}
+{"label": "side_edge_cycle_complete; returned_flat_hands_free", "utc": "2026-11-07T15:15:08.477574+00:00", "elapsed_s": 752.845, "latest_device_ms": 752611}
+{"label": "final_return_window_complete_758611_788611", "utc": "2026-11-07T15:16:02.331834+00:00", "elapsed_s": 806.699, "latest_device_ms": 806365}
+{"label": "STOP", "utc": "2026-11-07T15:16:02.331997+00:00", "elapsed_s": 806.699, "latest_device_ms": 806365}
+{"label": "capture_end", "utc": "2026-11-07T15:16:02.332057+00:00", "elapsed_s": 806.699, "latest_device_ms": 806365}

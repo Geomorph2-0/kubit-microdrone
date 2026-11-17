@@ -1,0 +1,5 @@
+{
+  "start_ms": 50000,
+  "end_ms": 350000,
+  "basis": "Preselected five-minute stationary observation after startup gyro calibration. User left PC; no new explicit pose confirmation after soldering. +Z resting orientation assessed from telemetry. Not a motion/return test."
+}

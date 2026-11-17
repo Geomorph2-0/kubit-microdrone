@@ -1,0 +1,10 @@
+{
+  "planned_windows": [
+    {
+      "label": "first_remaining_side_hand_supported",
+      "start_ms": 10000,
+      "end_ms": 40000
+    }
+  ],
+  "basis": "User ready before capture; first remaining side edge upward, hand-supported. Ten seconds from startup then thirty seconds. Actual axis determined from data."
+}

@@ -1,0 +1,16 @@
+{
+  "files": {
+    "build.log": {
+      "bytes": 159870,
+      "sha256": "eeef2660108cbdeee8c3469bf86a038f1ceacf141590db3d332c836adef751fa"
+    },
+    "sdkconfig": {
+      "bytes": 68561,
+      "sha256": "87d7746c03fae8199da4ec3d210a853c802d8fe7e29e84ea557ae82760a37f85"
+    },
+    "verification.json": {
+      "bytes": 521,
+      "sha256": "d63d678b65a9adc32b4f40c6a6b4c70cbdca04a700c26bab01e71898190372a4"
+    }
+  }
+}

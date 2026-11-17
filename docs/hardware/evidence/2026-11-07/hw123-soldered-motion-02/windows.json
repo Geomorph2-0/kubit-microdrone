@@ -1,0 +1,10 @@
+{
+  "planned_windows": [
+    {
+      "label": "component_down_repeat_after_reset",
+      "start_ms": 33400,
+      "end_ms": 63400
+    }
+  ],
+  "basis": "User explicitly confirmed component side down hands-free; marker at 28383 ms, at least five seconds settling, then 30 seconds. Separate startup/reset from motion-01."
+}
