@@ -1,0 +1,91 @@
+{
+  "basis": "User accepts SG90s as 180-degree positional actuators; minimal extra movement beyond 500-2500 us.",
+  "scope": "Current perpendicular pitch/roll concept, full breakout board at 45 degrees in tray.",
+  "two_direct_drive_required_spans_deg": {
+    "pitch": 90,
+    "roll": 270
+  },
+  "three_servo_kinematic_option": {
+    "definition": "R = Ry(a) Rx(45) Rx(qB) Rx(qC) Rz(45); qB=qC=(b-45)/2",
+    "required_spans_deg": {
+      "pitch": 90,
+      "roll_B": 135,
+      "roll_C": 135
+    },
+    "rows": [
+      {
+        "face": "+X",
+        "pitch_from_center_deg": -45,
+        "roll_B_from_center_deg": 22.5,
+        "roll_C_from_center_deg": 22.5,
+        "net_roll_deg": 90,
+        "specific_force_normalized": [
+          0.9999999999999999,
+          1.1102230246251565e-16,
+          5.551115123125783e-17
+        ]
+      },
+      {
+        "face": "-X",
+        "pitch_from_center_deg": 45,
+        "roll_B_from_center_deg": -67.5,
+        "roll_C_from_center_deg": -67.5,
+        "net_roll_deg": -90,
+        "specific_force_normalized": [
+          -1.0,
+          -2.220446049250313e-16,
+          0.0
+        ]
+      },
+      {
+        "face": "+Y",
+        "pitch_from_center_deg": 45,
+        "roll_B_from_center_deg": 22.5,
+        "roll_C_from_center_deg": 22.5,
+        "net_roll_deg": 90,
+        "specific_force_normalized": [
+          -1.1102230246251565e-16,
+          0.9999999999999999,
+          5.551115123125783e-17
+        ]
+      },
+      {
+        "face": "-Y",
+        "pitch_from_center_deg": -45,
+        "roll_B_from_center_deg": -67.5,
+        "roll_C_from_center_deg": -67.5,
+        "net_roll_deg": -90,
+        "specific_force_normalized": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      {
+        "face": "+Z",
+        "pitch_from_center_deg": 0,
+        "roll_B_from_center_deg": -22.5,
+        "roll_C_from_center_deg": -22.5,
+        "net_roll_deg": 0,
+        "specific_force_normalized": [
+          -7.850462293418875e-17,
+          -7.850462293418876e-17,
+          1.0
+        ]
+      },
+      {
+        "face": "-Z",
+        "pitch_from_center_deg": 0,
+        "roll_B_from_center_deg": 67.5,
+        "roll_C_from_center_deg": 67.5,
+        "net_roll_deg": 180,
+        "specific_force_normalized": [
+          1.570092458683775e-16,
+          1.5700924586837752e-16,
+          -1.0
+        ]
+      }
+    ],
+    "status": "Kinematics verified; mechanical layout and collision paths not yet designed."
+  }
+}

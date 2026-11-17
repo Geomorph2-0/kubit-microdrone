@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 1190.55 841.89">
+<rect width="100%" height="100%" fill="white"/>
+<text x="32" y="36" font-family="Arial, sans-serif" font-size="10" font-weight="700" fill="#087f80" text-anchor="start">MICRODRONE / IMU CALIBRATION FIXTURE</text>
+<text x="32" y="67" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#173042" text-anchor="start">Alternatives checked, limits made explicit</text>
+<text x="32" y="88" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#5b6d79" text-anchor="start">Kinematic reachability is separate from clearance, servo accuracy and the ability to fabricate a stiff mechanism.</text>
+<polyline points="32.000,103.000 1158.000,103.000" fill="none" stroke="#b7c5cc" stroke-width="0.8"/>
+<text x="1158" y="36" font-family="Arial, sans-serif" font-size="9" font-weight="400" fill="#173042" text-anchor="end">REVIEW B / 06 NOV 2026 / 02</text>
+<polyline points="32.000,809.000 1158.000,809.000" fill="none" stroke="#b7c5cc" stroke-width="0.8"/>
+<text x="32" y="827" font-family="Arial, sans-serif" font-size="9" font-weight="400" fill="#173042" text-anchor="start">CONCEPT REVIEW ONLY | Dimensions in mm | Not for cutting | Real hardware and loaded performance unverified</text>
+<text x="1158" y="827" font-family="Arial, sans-serif" font-size="9" font-weight="400" fill="#173042" text-anchor="end">Approval pending / Phases 1-3</text>
+<text x="32" y="133" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#087f80" text-anchor="start">D / EXACT TWO-SG90 COUNTEREXAMPLE</text>
+<text x="32" y="157" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#173042" text-anchor="start">A axis: world Y. B axis at zero: m = (1,1,0) / sqrt(2).</text>
+<text x="32" y="174" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#173042" text-anchor="start">Axes are 45 degrees apart; B follows A. R = Ry(a) Rot(m,b) S.</text>
+<text x="32" y="191" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#173042" text-anchor="start">S columns are sensor X, Y and Z at the joint-center position:</text>
+<text x="50" y="222" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#173042" text-anchor="start">[ 0.5       0.5        +0.707107 ]</text>
+<text x="50" y="242" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#173042" text-anchor="start">[ 0.5       0.5        -0.707107 ]</text>
+<text x="50" y="262" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#173042" text-anchor="start">[-0.707107  +0.707107   0       ]</text>
+<polygon points="32.000,296.000 192.000,296.000 192.000,325.000 32.000,325.000" fill="#173042" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="40" y="313" font-family="Arial, sans-serif" font-size="10" font-weight="700" fill="#ffffff" text-anchor="start">Face up</text>
+<polygon points="192.000,296.000 352.000,296.000 352.000,325.000 192.000,325.000" fill="#173042" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="200" y="313" font-family="Arial, sans-serif" font-size="10" font-weight="700" fill="#ffffff" text-anchor="start">A angle</text>
+<polygon points="352.000,296.000 512.000,296.000 512.000,325.000 352.000,325.000" fill="#173042" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="360" y="313" font-family="Arial, sans-serif" font-size="10" font-weight="700" fill="#ffffff" text-anchor="start">B angle</text>
+<polygon points="32.000,325.000 192.000,325.000 192.000,354.000 32.000,354.000" fill="#f0f5f7" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="40" y="342" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">+X</text>
+<polygon points="192.000,325.000 352.000,325.000 352.000,354.000 192.000,354.000" fill="#f0f5f7" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="200" y="342" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">-90 deg</text>
+<polygon points="352.000,325.000 512.000,325.000 512.000,354.000 352.000,354.000" fill="#f0f5f7" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="360" y="342" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">-90 deg</text>
+<polygon points="32.000,354.000 192.000,354.000 192.000,383.000 32.000,383.000" fill="#ffffff" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="40" y="371" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">-X</text>
+<polygon points="192.000,354.000 352.000,354.000 352.000,383.000 192.000,383.000" fill="#ffffff" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="200" y="371" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">+90 deg</text>
+<polygon points="352.000,354.000 512.000,354.000 512.000,383.000 352.000,383.000" fill="#ffffff" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="360" y="371" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">-90 deg</text>
+<polygon points="32.000,383.000 192.000,383.000 192.000,412.000 32.000,412.000" fill="#f0f5f7" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="40" y="400" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">+Y</text>
+<polygon points="192.000,383.000 352.000,383.000 352.000,412.000 192.000,412.000" fill="#f0f5f7" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="200" y="400" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">-90 deg</text>
+<polygon points="352.000,383.000 512.000,383.000 512.000,412.000 352.000,412.000" fill="#f0f5f7" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="360" y="400" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">+90 deg</text>
+<polygon points="32.000,412.000 192.000,412.000 192.000,441.000 32.000,441.000" fill="#ffffff" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="40" y="429" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">-Y</text>
+<polygon points="192.000,412.000 352.000,412.000 352.000,441.000 192.000,441.000" fill="#ffffff" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="200" y="429" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">+90 deg</text>
+<polygon points="352.000,412.000 512.000,412.000 512.000,441.000 352.000,441.000" fill="#ffffff" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="360" y="429" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">+90 deg</text>
+<polygon points="32.000,441.000 192.000,441.000 192.000,470.000 32.000,470.000" fill="#f0f5f7" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="40" y="458" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">+Z</text>
+<polygon points="192.000,441.000 352.000,441.000 352.000,470.000 192.000,470.000" fill="#f0f5f7" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="200" y="458" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">0 deg</text>
+<polygon points="352.000,441.000 512.000,441.000 512.000,470.000 352.000,470.000" fill="#f0f5f7" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="360" y="458" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">-90 deg</text>
+<polygon points="32.000,470.000 192.000,470.000 192.000,499.000 32.000,499.000" fill="#ffffff" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="40" y="487" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">-Z</text>
+<polygon points="192.000,470.000 352.000,470.000 352.000,499.000 192.000,499.000" fill="#ffffff" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="200" y="487" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">0 deg</text>
+<polygon points="352.000,470.000 512.000,470.000 512.000,499.000 352.000,499.000" fill="#ffffff" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="360" y="487" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">+90 deg</text>
+<text x="32" y="529" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#087f80" text-anchor="start">MECHANICAL CONSEQUENCE</text>
+<text x="32" y="553" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#173042" text-anchor="start">At joint centers the board is vertical; its plane contains B and Z.</text>
+<text x="32" y="570" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#173042" text-anchor="start">Board X/Y lie at +/-45 degrees within that plane.</text>
+<text x="32" y="587" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#173042" text-anchor="start">A folded 45-degree saddle can set the oblique servo direction.</text>
+<text x="32" y="604" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#173042" text-anchor="start">Both joints require their full 180-degree range. No reserve remains</text>
+<text x="32" y="621" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#173042" text-anchor="start">for mounting error, pulse trimming or comfortable endpoint approach.</text>
+<text x="32" y="638" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#173042" text-anchor="start">The larger pitch sweep needs a separate clearance study.</text>
+<text x="32" y="655" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#173042" text-anchor="start">This table does not authorize building from Review B drawings.</text>
+<text x="610" y="133" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#087f80" text-anchor="start">B / SERIAL ROLL IS PLAUSIBLE, BUT LARGER</text>
+<text x="610" y="157" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#173042" text-anchor="start">B horn -&gt; folded cradle carrying C body -&gt; C horn -&gt; tray.</text>
+<text x="610" y="174" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#173042" text-anchor="start">Parallel axes suffice for orientation; offset adds translation.</text>
+<text x="610" y="191" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#173042" text-anchor="start">Coaxial stacking needs ~29-35 mm more axial packaging.</text>
+<text x="610" y="208" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#173042" text-anchor="start">Likely board reach: ~85-95 mm; pivot height must be revisited.</text>
+<text x="610" y="225" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#173042" text-anchor="start">B carries C mass and cantilever bending, not just roll torque.</text>
+<text x="610" y="242" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#173042" text-anchor="start">Separate cable loops at pitch, B and C; roll backlash adds.</text>
+<text x="610" y="259" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#173042" text-anchor="start">Do not reuse A clearance results for a three-servo assembly.</text>
+<text x="610" y="304" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#087f80" text-anchor="start">C / 2:1 ROLL TRANSMISSION</text>
+<text x="610" y="328" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#173042" text-anchor="start">270 degrees output / 2 = 135 degrees SG90 input.</text>
+<text x="610" y="345" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#173042" text-anchor="start">Ideal output torque is half the input; friction reduces it further.</text>
+<text x="610" y="362" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#173042" text-anchor="start">Motor angular error doubles before belt/gear error is added.</text>
+<text x="610" y="379" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#173042" text-anchor="start">Needs two wheels, an output axle, supports and tension control.</text>
+<text x="610" y="396" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#173042" text-anchor="start">Card gears wear; cord can slip; belt tension loads the shaft.</text>
+<text x="610" y="413" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#173042" text-anchor="start">A 1.5:1 ratio uses all 180 degrees and leaves no reserve.</text>
+<text x="610" y="430" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#173042" text-anchor="start">A printed supported drive is credible later, but not simpler now.</text>
+<text x="610" y="475" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#087f80" text-anchor="start">WHAT DOES NOT SOLVE THE ORIGINAL LIMIT</text>
+<text x="610" y="499" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#173042" text-anchor="start">Moving axis locations changes clearance, not orientation reach.</text>
+<text x="610" y="516" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#173042" text-anchor="start">Changing only board yaw cannot fix the centered 180/180 layout.</text>
+<text x="610" y="533" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#173042" text-anchor="start">An outer vertical yaw cancels: (Rz(yaw) Q).T z = Q.T z.</text>
+<text x="610" y="550" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#173042" text-anchor="start">45-degree in-plane board mounting minimizes the original pitch span.</text>
+<text x="610" y="567" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#173042" text-anchor="start">A bounded multi-start search found no reserve-rich two-SG90 result;</text>
+<text x="610" y="584" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#173042" text-anchor="start">that failed search is not a general impossibility proof.</text>
+<text x="32" y="706" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#087f80" text-anchor="start">MINIMUM PRACTICAL COUNT: TWO</text>
+<text x="32" y="730" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#173042" text-anchor="start">One fixed-axis joint traces a small circle of gravity vectors and cannot visit all six independent signed axes.</text>
+<text x="32" y="747" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#173042" text-anchor="start">A one-motor cam/indexer could impose a multi-axis sequence, but adds mechanisms outside the simplicity objective.</text>
+<text x="32" y="764" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#173042" text-anchor="start">Three SG90s are a fallback with reserve, not an unavoidable actuator minimum.</text>
+</svg>

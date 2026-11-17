@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 1190.55 841.89">
+<rect width="100%" height="100%" fill="white"/>
+<text x="32" y="36" font-family="Arial, sans-serif" font-size="10" font-weight="700" fill="#087f80" text-anchor="start">MICRODRONE / IMU CALIBRATION FIXTURE</text>
+<text x="32" y="67" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#173042" text-anchor="start">Two actuators are sufficient</text>
+<text x="32" y="88" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#5b6d79" text-anchor="start">Preferred: SG90 pitch + verified wide-travel positional roll. No purchase or detailed fabrication authorized.</text>
+<polyline points="32.000,103.000 1158.000,103.000" fill="none" stroke="#b7c5cc" stroke-width="0.8"/>
+<text x="1158" y="36" font-family="Arial, sans-serif" font-size="9" font-weight="400" fill="#173042" text-anchor="end">REVIEW B / 06 NOV 2026 / 01</text>
+<polyline points="32.000,809.000 1158.000,809.000" fill="none" stroke="#b7c5cc" stroke-width="0.8"/>
+<text x="32" y="827" font-family="Arial, sans-serif" font-size="9" font-weight="400" fill="#173042" text-anchor="start">CONCEPT REVIEW ONLY | Dimensions in mm | Not for cutting | Real hardware and loaded performance unverified</text>
+<text x="1158" y="827" font-family="Arial, sans-serif" font-size="9" font-weight="400" fill="#173042" text-anchor="end">Approval pending / Phases 1-3</text>
+<text x="32" y="133" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#087f80" text-anchor="start">RECOMMENDATION</text>
+<text x="32" y="157" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#173042" text-anchor="start">Retain the perpendicular axes, short folded arm and flat taped-board tray.</text>
+<text x="32" y="174" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#173042" text-anchor="start">The 45-degree board mounting needs 90 degrees of pitch and 270 degrees of roll.</text>
+<text x="32" y="191" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#173042" text-anchor="start">Accept the roll unit only after &gt;=280 degrees of smooth usable travel is measured.</text>
+<text x="32" y="208" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#173042" text-anchor="start">SER0053 is a candidate; its range, backlash and loaded accuracy are not yet validated.</text>
+<text x="666" y="133" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#087f80" text-anchor="start">NEW FINDING</text>
+<text x="666" y="157" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#173042" text-anchor="start">Two ordinary 180-degree SG90s can reach all six faces</text>
+<text x="666" y="174" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#173042" text-anchor="start">with axes 45 degrees apart and different tray indexing.</text>
+<text x="666" y="191" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#173042" text-anchor="start">Both joints use their full travel, leaving zero reserve.</text>
+<text x="666" y="208" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#173042" text-anchor="start">This is a valid alternative, not a proven mechanical build.</text>
+<polygon points="32.000,250.000 204.000,250.000 204.000,280.000 32.000,280.000" fill="#173042" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="40" y="267" font-family="Arial, sans-serif" font-size="10" font-weight="700" fill="#ffffff" text-anchor="start">Criterion</text>
+<polygon points="204.000,250.000 442.000,250.000 442.000,280.000 204.000,280.000" fill="#173042" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="212" y="267" font-family="Arial, sans-serif" font-size="10" font-weight="700" fill="#ffffff" text-anchor="start">A / wide roll</text>
+<polygon points="442.000,250.000 680.000,250.000 680.000,280.000 442.000,280.000" fill="#173042" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="450" y="267" font-family="Arial, sans-serif" font-size="10" font-weight="700" fill="#ffffff" text-anchor="start">B / three SG90s</text>
+<polygon points="680.000,250.000 918.000,250.000 918.000,280.000 680.000,280.000" fill="#173042" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="688" y="267" font-family="Arial, sans-serif" font-size="10" font-weight="700" fill="#ffffff" text-anchor="start">C / 2:1 transmission</text>
+<polygon points="918.000,250.000 1158.000,250.000 1158.000,280.000 918.000,280.000" fill="#173042" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="926" y="267" font-family="Arial, sans-serif" font-size="10" font-weight="700" fill="#ffffff" text-anchor="start">D / 45-degree axes</text>
+<polygon points="32.000,280.000 204.000,280.000 204.000,311.000 32.000,311.000" fill="#f0f5f7" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="40" y="297" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">Actuators / reach</text>
+<polygon points="204.000,280.000 442.000,280.000 442.000,311.000 204.000,311.000" fill="#f0f5f7" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="212" y="297" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">2 / exact</text>
+<polygon points="442.000,280.000 680.000,280.000 680.000,311.000 442.000,311.000" fill="#f0f5f7" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="450" y="297" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">3 / exact</text>
+<polygon points="680.000,280.000 918.000,280.000 918.000,311.000 680.000,311.000" fill="#f0f5f7" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="688" y="297" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">2 / ideal ratio</text>
+<polygon points="918.000,280.000 1158.000,280.000 1158.000,311.000 918.000,311.000" fill="#f0f5f7" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="926" y="297" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">2 / exact</text>
+<polygon points="32.000,311.000 204.000,311.000 204.000,342.000 32.000,342.000" fill="#ffffff" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="40" y="328" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">Joint spans</text>
+<polygon points="204.000,311.000 442.000,311.000 442.000,342.000 204.000,342.000" fill="#ffffff" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="212" y="328" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">90 / 270 deg</text>
+<polygon points="442.000,311.000 680.000,311.000 680.000,342.000 442.000,342.000" fill="#ffffff" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="450" y="328" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">90 / 135 / 135 deg</text>
+<polygon points="680.000,311.000 918.000,311.000 918.000,342.000 680.000,342.000" fill="#ffffff" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="688" y="328" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">90 / 135 motor deg</text>
+<polygon points="918.000,311.000 1158.000,311.000 1158.000,342.000 918.000,342.000" fill="#ffffff" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="926" y="328" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">180 / 180 deg</text>
+<polygon points="32.000,342.000 204.000,342.000 204.000,373.000 32.000,373.000" fill="#f0f5f7" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="40" y="359" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">Endpoint reserve</text>
+<polygon points="204.000,342.000 442.000,342.000 442.000,373.000 204.000,373.000" fill="#f0f5f7" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="212" y="359" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">Pitch 45; roll &gt;=5 deg</text>
+<polygon points="442.000,342.000 680.000,342.000 680.000,373.000 442.000,373.000" fill="#f0f5f7" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="450" y="359" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">Pitch 45; rolls 22.5 deg</text>
+<polygon points="680.000,342.000 918.000,342.000 918.000,373.000 680.000,373.000" fill="#f0f5f7" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="688" y="359" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">Pitch 45; roll 22.5 deg</text>
+<polygon points="918.000,342.000 1158.000,342.000 1158.000,373.000 918.000,373.000" fill="#f0f5f7" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="926" y="359" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">Zero at both joints</text>
+<polygon points="32.000,373.000 204.000,373.000 204.000,418.000 32.000,418.000" fill="#ffffff" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="40" y="390" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">Extra mechanism</text>
+<polygon points="204.000,373.000 442.000,373.000 442.000,418.000 204.000,418.000" fill="#ffffff" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="212" y="390" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">One roll cradle; tray tab</text>
+<polygon points="442.000,373.000 680.000,373.000 680.000,418.000 442.000,418.000" fill="#ffffff" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="450" y="390" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">Moving cradle + servo</text>
+<polygon points="680.000,373.000 918.000,373.000 918.000,418.000 680.000,418.000" fill="#ffffff" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="688" y="390" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">Wheels, axle, supports,</text>
+<text x="688" y="404" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">belt/tension adjustment</text>
+<polygon points="918.000,373.000 1158.000,373.000 1158.000,418.000 918.000,418.000" fill="#ffffff" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="926" y="390" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">Oblique cradle +</text>
+<text x="926" y="404" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">new tray indexing</text>
+<polygon points="32.000,418.000 204.000,418.000 204.000,463.000 32.000,463.000" fill="#f0f5f7" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="40" y="435" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">Lash / stability</text>
+<polygon points="204.000,418.000 442.000,418.000 442.000,463.000 204.000,463.000" fill="#f0f5f7" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="212" y="435" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">Two gear trains;</text>
+<text x="212" y="449" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">stiffness to test</text>
+<polygon points="442.000,418.000 680.000,418.000 680.000,463.000 442.000,463.000" fill="#f0f5f7" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="450" y="435" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">Roll errors add;</text>
+<text x="450" y="449" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">more bending</text>
+<polygon points="680.000,418.000 918.000,418.000 918.000,463.000 680.000,463.000" fill="#f0f5f7" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="688" y="435" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">Motor error multiplied;</text>
+<text x="688" y="449" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">transmission error added</text>
+<polygon points="918.000,418.000 1158.000,418.000 1158.000,463.000 918.000,463.000" fill="#f0f5f7" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="926" y="435" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">Two gear trains;</text>
+<text x="926" y="449" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">endpoint trim limited</text>
+<polygon points="32.000,463.000 204.000,463.000 204.000,494.000 32.000,494.000" fill="#ffffff" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="40" y="480" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">Moving mass budget</text>
+<polygon points="204.000,463.000 442.000,463.000 442.000,494.000 204.000,494.000" fill="#ffffff" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="212" y="480" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">~27 g</text>
+<polygon points="442.000,463.000 680.000,463.000 680.000,494.000 442.000,494.000" fill="#ffffff" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="450" y="480" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">~39-45 g</text>
+<polygon points="680.000,463.000 918.000,463.000 918.000,494.000 680.000,494.000" fill="#ffffff" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="688" y="480" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">~32-42 g</text>
+<polygon points="918.000,463.000 1158.000,463.000 1158.000,494.000 918.000,494.000" fill="#ffffff" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="926" y="480" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">~27-33 g</text>
+<polygon points="32.000,494.000 204.000,494.000 204.000,525.000 32.000,525.000" fill="#f0f5f7" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="40" y="511" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">Pitch gravity estimate</text>
+<polygon points="204.000,494.000 442.000,494.000 442.000,525.000 204.000,525.000" fill="#f0f5f7" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="212" y="511" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">~0.10 kgf.cm</text>
+<polygon points="442.000,494.000 680.000,494.000 680.000,525.000 442.000,525.000" fill="#f0f5f7" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="450" y="511" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">~0.17-0.20 kgf.cm</text>
+<polygon points="680.000,494.000 918.000,494.000 918.000,525.000 680.000,525.000" fill="#f0f5f7" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="688" y="511" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">~0.12-0.17 kgf.cm</text>
+<polygon points="918.000,494.000 1158.000,494.000 1158.000,525.000 918.000,525.000" fill="#f0f5f7" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="926" y="511" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">Layout dependent</text>
+<polygon points="32.000,525.000 204.000,525.000 204.000,556.000 32.000,556.000" fill="#ffffff" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="40" y="542" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">Cardboard / assembly</text>
+<polygon points="204.000,525.000 442.000,525.000 442.000,556.000 204.000,556.000" fill="#ffffff" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="212" y="542" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">Best / simple square folds</text>
+<polygon points="442.000,525.000 680.000,525.000 680.000,556.000 442.000,556.000" fill="#ffffff" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="450" y="542" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">Possible / more interfaces</text>
+<polygon points="680.000,525.000 918.000,525.000 918.000,556.000 680.000,556.000" fill="#ffffff" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="688" y="542" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">Least attractive / precise</text>
+<polygon points="918.000,525.000 1158.000,525.000 1158.000,556.000 918.000,556.000" fill="#ffffff" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="926" y="542" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">Possible / 45-deg alignment</text>
+<polygon points="32.000,556.000 204.000,556.000 204.000,601.000 32.000,601.000" fill="#f0f5f7" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="40" y="573" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">Incremental cost</text>
+<polygon points="204.000,556.000 442.000,556.000 442.000,601.000 204.000,601.000" fill="#f0f5f7" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="212" y="573" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">US$5 reference servo</text>
+<text x="212" y="587" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">+ shipping / taxes</text>
+<polygon points="442.000,556.000 680.000,556.000 680.000,601.000 442.000,601.000" fill="#f0f5f7" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="450" y="573" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">Zero if third SG90 owned</text>
+<polygon points="680.000,556.000 918.000,556.000 918.000,601.000 680.000,601.000" fill="#f0f5f7" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="688" y="573" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">Extra transmission parts;</text>
+<text x="688" y="587" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">price not established</text>
+<polygon points="918.000,556.000 1158.000,556.000 1158.000,601.000 918.000,601.000" fill="#f0f5f7" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="926" y="573" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">Zero if two SG90s owned</text>
+<polygon points="32.000,601.000 204.000,601.000 204.000,632.000 32.000,632.000" fill="#ffffff" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="40" y="618" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">Later 3D printing</text>
+<polygon points="204.000,601.000 442.000,601.000 442.000,632.000 204.000,632.000" fill="#ffffff" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="212" y="618" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">Simple rigid cradles</text>
+<polygon points="442.000,601.000 680.000,601.000 680.000,632.000 442.000,632.000" fill="#ffffff" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="450" y="618" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">Feasible; still 3 joints</text>
+<polygon points="680.000,601.000 918.000,601.000 918.000,632.000 680.000,632.000" fill="#ffffff" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="688" y="618" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">Improves wheel accuracy</text>
+<polygon points="918.000,601.000 1158.000,601.000 1158.000,632.000 918.000,632.000" fill="#ffffff" stroke="#cbd7de" stroke-width="0.5"/>
+<text x="926" y="618" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#173042" text-anchor="start">Improves axis alignment</text>
+<text x="32" y="728" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#087f80" text-anchor="start">WHY A WINS</text>
+<text x="32" y="752" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#173042" text-anchor="start">Two direct drives, comfortable travel reserve, ordinary square card mounts and no added shaft or transmission.</text>
+<text x="32" y="769" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#173042" text-anchor="start">D is cheaper but consumes both endpoints; B and C introduce more compliance, parts and assembly work.</text>
+<text x="32" y="794" font-family="Arial, sans-serif" font-size="8" font-weight="400" fill="#173042" text-anchor="start">Published specs: dfrobot.com/product-2118.html | towerpro.com.tw/product/sg90-analog/ | checked 06 Nov 2026</text>
+</svg>
