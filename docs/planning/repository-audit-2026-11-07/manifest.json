@@ -1,0 +1,44 @@
+{
+  "files": {
+    "FILE_INDEX.md": {
+      "bytes": 85464,
+      "sha256": "5321eb12c3d88f8b9627d654ebfb71946c2c6f230642ae9d27aa56adaff4df9e"
+    },
+    "crazyflie-clients-python-added.patch": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "crazyflie-clients-python.patch": {
+      "bytes": 634,
+      "sha256": "61979f919fb94dca5ea1eb6c9df28a70760432339ad7fd4f5cedf188e5df8ec9"
+    },
+    "esp-drone-added.patch": {
+      "bytes": 44634,
+      "sha256": "7240c56655a1d65459a781b62dc0f462134d0b106610f17a7419dfbd9632e7c0"
+    },
+    "esp-drone.patch": {
+      "bytes": 17604,
+      "sha256": "9bb32576caba07a99e494961e8e9c0e9c84f02be81639692c3a45e61d5a4b863"
+    },
+    "snapshot-before-retry.json": {
+      "bytes": 73912,
+      "sha256": "2ed963ae523794d300931ded87d247d3d6d7d63a69daab22bd949c96da644b50"
+    },
+    "snapshot.json": {
+      "bytes": 114476,
+      "sha256": "399956a4c73fd888a9d8513d50d8b31c3bff76341b410c2851019ba8a90229b1"
+    },
+    "verification.json": {
+      "bytes": 1968,
+      "sha256": "ee3fcf40144a193d1aa63207cc8275d7e0507129ee44265d2a4b8f99cc7df814"
+    },
+    "workspace-since-2026-11-02.patch": {
+      "bytes": 62868,
+      "sha256": "74e7cf9d4dedf97829dd68fe6a8dd42b1f5bd5e79de24e333484a5a03119f98a"
+    },
+    "../REPOSITORY_CHANGE_HISTORY_STE_2026-11-07.md": {
+      "bytes": 51451,
+      "sha256": "c781c5ba3caf675338a4776f365cde61e71ee2ee9faff65cdcb4c353994bab7f"
+    }
+  }
+}

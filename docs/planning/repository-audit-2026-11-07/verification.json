@@ -1,0 +1,45 @@
+{
+  "date": "2026-11-07",
+  "timezone": "Africa/Lagos",
+  "change_items": 76,
+  "indexed_project_files": 280,
+  "initial_snapshot_files": 275,
+  "authorized_retry_files_added": 5,
+  "source_repo_states": {
+    "esp-drone": {
+      "tracked_changes": 8,
+      "added_files": 10,
+      "head": "9d5a4f85199ea056f40472b2248e10dcb6988b5c"
+    },
+    "crazyflie-clients-python": {
+      "tracked_changes": 2,
+      "added_files": 0,
+      "head": "76d509343d37bd6e0292adb62295d8deb0fc7d1a"
+    }
+  },
+  "all_indexed_files_have_purposes": true,
+  "all_project_checksums_match": true,
+  "program_source_unchanged_by_audit": true,
+  "git_reverse_patch_checks": "Both repositories passed git apply --check --reverse against the saved tracked patches. Both git diff --check commands passed.",
+  "prose_line_check": {
+    "lines_checked": 559,
+    "maximum_words": 25,
+    "over_limit": [],
+    "scope": "Main report prose only; headings, file identifiers and tables excluded. A length check is not a complete STE language check."
+  },
+  "ste_reference": {
+    "official_writing_guidance_consulted": true,
+    "full_issue9_pdf_retrieval": "Web fetch denied/unavailable; direct official download timed out.",
+    "complete_dictionary_conformity_check": false,
+    "independent_conformity_certification": false
+  },
+  "history_limits": [
+    "No local commit sequence exists in either cloned repository.",
+    "The parent workspace has no usable original Git baseline.",
+    "Exact source of canceled intermediate servo experiments was not retained.",
+    "Generated intermediate files and unchanged library/environment contents are excluded."
+  ],
+  "hardware_during_audit": "One user-authorized startup retry, one initial reset, no flash; E28 bytes unreadable, no startup/sensor success conclusion. Recorder closed.",
+  "local_links_checked": 321,
+  "result": "passed for declared coverage, integrity, local links and sentence-length scope; complete STE conformity unverified"
+}

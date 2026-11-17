@@ -1,0 +1,505 @@
+--- archive/organization-2026-11-02/originals/PROJECT_HANDOFF.md
++++ docs/planning/PROJECT_HANDOFF.md
+@@ -1,14 +1,85 @@
+ # Kubit — project handoff
+ 
+-**Supporting-component review — 1 November 2026:** Separate carrier/protoboard and SOT-23 adapter PCBs are removed. The selected assembled modules remain. Keep four gate pull-downs, four gate resistors and four flyback diodes; use the proposed motor-noise/bulk capacitors and battery divider in [COMPONENT_REVIEW.md](COMPONENT_REVIEW.md). Extra GY-521 pull-ups, module bypass parts and external LEDs are conditional/optional. Board-free AO3400 mounting remains to be resolved and thermally checked. Earlier PDF exports and diagrams are historical snapshots.
++**Latest capture status:** E28 fresh startup retry followed the user's confirmed
++contact check and USB reconnection. Two-minute capture received non-text serial
++bytes with no readable startup/calibration/attitude records. Sensor state and
++fault counters are unknown. No reflash; one initial reset; recorder closed.
++Earlier E27 I2C timeout remains unresolved. Controlled tilt/return is incomplete.
++[Retry notes](../hardware/evidence/2026-11-07/int23-attitude-tilt-return-02/NOTES.md).
++The [repository change history](REPOSITORY_CHANGE_HISTORY_STE_2026-11-07.md)
++explains 76 retained change items and indexes 280 project files.
++
++
++**Latest 7 November update:** GY-87 removed; Joseph reinstalled the original HW-123,
++now soldered/glued to ESP32. E16: all three scans ACK 0x68 and WHO_AM_I=0x68,
++no transport errors. Original sensor-only correction firmware restored with
++verified flash hashes. Fresh [motion capture](../hardware/evidence/2026-11-07/hw123-soldered-motion-01/NOTES.md)
++has saved component-up and down results. A separate [face-down repeat](../hardware/evidence/2026-11-07/hw123-soldered-motion-02/NOTES.md)
++averaged 1.002384 g corrected (SD 0.001956 g), no reported sensor faults.
++Recorder stopped. E18 reported header-up/observed −X is now saved: corrected
++mean 1.003217 g, SD 0.001937 g; user confirmed hand support for this edge alone.
++Earlier flat up/down recordings confirmed hands-free. E19 header-down/+X
++restart saved: corrected mean 0.998745 g, SD 0.001685 g, one malformed sample
++excluded, no reported sensor faults. E20 first side/+Y saved: corrected mean 1.004012 g, no reported sensor faults.
++Recorder stopped; opposite side/−Y is next as a hand-supported check. Stationary
++edge validation deferred; continuous hands-free flat return check still pending. USB-only setup confirmed. GY-87 diagnosis
++below is historical; its cause remains unresolved. No vibration acceptance.
++
++
++**Earlier GY-87 investigation — 7 November 2026 (superseded assembly):** Joseph reports direct soldering and
++double-sided-tape mounting of the sensor to the ESP32 and requests a fresh
++[assembly recheck](../hardware/HW123_ASSEMBLY_RECHECK_2026-11-07.md) before the
++ESP-Drone session. He clarifies the module is GY-87 with MPU6050, with unchanged
++wiring except INT19 is unsoldered; magnetometer/BMP functions remain unused.
++USB detection was restored, but startup and three address scans found no
++responding sensor devices. Header 3V3/SDA/SCL are reported at 3.22 V each;
++all four unpowered end-to-end connections reportedly read zero, matching the
++probe baseline. SDA–SCL reads about 4.52 kΩ; SDA/SCL to 3V3 show overrange on
++the requested 20 kΩ range. Actual board/joint photographs and sensor identity
++remain pending. The finite
++I2C identification diagnostic is now installed. T08 returns to active physical
++verification; the completed T09 software experiment remains ready and unflashed.
++
++**Current status — 5 November 2026:** Use the [master tracker](PROJECT_TRACKER.md)
++and [evidence index](PROJECT_EVIDENCE.md) for current progress. ESP32-D0WD-V3 rev
++v3.1 / 4 MB flash is identified; raw HW-123 sensing and the isolated ESP-Drone
++attitude bench have run. Slow static capture: 31,585 reads, zero reported failures.
++Connection/jumper test: 1,236 logged rows over 247 seconds without the earlier
++zero-output fault. Replacement six-face capture: 788 readable rows and a
++provisional per-axis candidate; +Z is noisy and two corrupted lines were excluded.
++The standalone correction trial is now flashed. Fresh six-face means improved,
++but +Z/−X were hand steadied; T08 is inconclusive. Attempt 01 stopped after five
++I2C failures; after a reported connection check, attempt 02 had zero reported
++sensor failures and four malformed serial rows. **Next: [hands-free +Z → −X → +Z
++checks](../hardware/HW123_VALIDATION_2026-11-05.md)** and confirmation that the
++remaining faces were hands-free. Joseph deferred these checks to a later session,
++then authorized [provisional T09 software integration](../../esp-drone/docs/kubit-hw123-integration.md)
++using the existing readings. T08 remains inconclusive; software preparation can
++proceed while range/rate and stationary hardware validation remain open.
++Fast-rate reliability, ESP-Drone range/normalization integration, GY-521 acceptance,
++motors, power, phone compatibility and flight remain open.
++
++Registration/Approved Builder confirmation and a public Forge page are evidenced
++in the project chats. Participation eligibility was settled with the organiser;
++qualifying purchase evidence and the separate battery ruling are still open.
++Earlier dated sections below preserve the decisions at their original dates.
++
++**Hardware available — 2 November 2026:** Joseph now has the ESP32 and an
++**HW-123 MPU6050 module** for bench testing. GY-521 modules remain the planned
++purchases for the main prototypes. At that point flash capacity and sensor operation still required
++verification; both have since been demonstrated for the available bench hardware. Follow the [first bench-session guide](../hardware/ESP32_MPU6050_BRINGUP.md)
++and standalone sensor check before integrating the hardware into ESP-Drone.
++This updates the earlier board-availability statement; runtime results were not yet available at that point; see the 5 November status above.
++
++**Supporting-component review — 1 November 2026:** Separate carrier/protoboard and SOT-23 adapter PCBs are removed. The selected assembled modules remain. Keep four gate pull-downs, four gate resistors and four flyback diodes; use the proposed motor-noise/bulk capacitors and battery divider in [COMPONENT_REVIEW.md](../hardware/COMPONENT_REVIEW.md). Extra GY-521 pull-ups, module bypass parts and external LEDs are conditional/optional. Board-free AO3400 mounting remains to be resolved and thermally checked. Earlier PDF exports and diagrams are historical snapshots.
+ 
+ **Motor and sensor identification — 1 November 2026:** [Microscale motor pair](https://www.microscale.net/products/a-set-of-propellers-and-brushless-motor?variant=47680998670611): seller specifies 3.7 V DC, 0.8 A (load conditions unspecified), 55,000 rpm and 45 mm CW/CCW props. Price is ₦5,000 per pair before VAT/shipping; two pairs remain ₦10,000. Verify the expected two-wire brushed type because the description also says “brushless”; startup/stall current remains unknown. The sensor is the [GY-521 MPU-6050 module](https://www.aliexpress.com/item/1005007169577953.html), advertised 3–5 V VCC; onboard regulator, capacitors and I2C pull-ups are expected but must be checked on the delivered clone. Prior recorded sensor price remains ₦1,766.16; no revised price or completed purchase was stated.
+ 
+ This is a **summary of the conversation, not a full transcript**, for continuing work in a Codex project.
+ 
+-**Current build baseline - 31 October 2026:** One classic ESP32, one MPU-6050, four AO3400 SOT-23 motor-driver channels, and four matched 8520 brushed motors. Adapt ESP-Drone firmware and use its existing iOS and Android apps for local Wi-Fi control. The selected design is awaiting assembly and validation; board revision/flash capacity, mounting, app compatibility and remaining prices are open. `BUILD_PLAN_FORM.md` is the current plan and `BOM_WORKSHEET.md` holds cost allocations.
++**Current build baseline - 31 October 2026:** One classic ESP32, one MPU-6050, four AO3400 SOT-23 motor-driver channels, and four matched 8520 brushed motors. Adapt ESP-Drone firmware and use its existing iOS and Android apps for local Wi-Fi control. The selected design is awaiting assembly and validation; board revision/flash capacity, mounting, app compatibility and remaining prices are open. `BUILD_PLAN_FORM.md` is the current plan and `../hardware/BOM_WORKSHEET.md` holds cost allocations.
+ 
+-**Public-page update (23 October 2026; control approach revised 31 October):** The user's latest public positioning broadens Kubit's audience to drone enthusiasts, makers, hardware enthusiasts, robotics clubs, and curious builders in Nigeria. The proposed offering combines a microdrone hardware kit, a guided learning platform, and Wi-Fi phone control using the existing ESP-Drone iOS and Android apps. `PUBLIC_PAGE.md` holds the public copy, with the latest-update paragraph aligned to the current build baseline. The product name remains “Kubit (or Kubit MicroDrone)” pending a final choice. This updates the public messaging; it does not establish completed hardware tests or change the prototype's recorded status. The earlier learner-focused plan below remains background context.
++**Public-page update (23 October 2026; control approach revised 31 October):** The user's latest public positioning broadens Kubit's audience to drone enthusiasts, makers, hardware enthusiasts, robotics clubs, and curious builders in Nigeria. The proposed offering combines a microdrone hardware kit, a guided learning platform, and Wi-Fi phone control using the existing ESP-Drone iOS and Android apps. `../public/PUBLIC_PAGE.md` holds the public copy, with the latest-update paragraph aligned to the current build baseline. The product name remains “Kubit (or Kubit MicroDrone)” pending a final choice. This updates the public messaging; it does not establish completed hardware tests or change the prototype's recorded status. The earlier learner-focused plan below remains background context.
+ 
+ Kubit is a proposed educational microdrone kit for students learning embedded systems and robotics. The team targets a ₦50,000–₦65,000 selling price, pending a complete priced BOM. Glory Akanbi has agreed to test the first kit and has mentioned possible purchase; no sale is committed. A beginner learner tester is still to be recruited, with Redeemer's University Electronics Club as the proposed first group.
+ 
+@@ -30,9 +101,9 @@
+ 
+ **Revised execution plan:** Assemble and validate one supported/insulated AO3400 channel before all four. Separate carrier/protoboard and adapter PCBs are excluded; final mounting and heat removal remain unresolved. Joseph handles assembly and tests; learner steps will follow the validated arrangement. Quote soldering, insulation, support, inspection and testing. Check boot/reset off-state, loaded current/temperature, combined power, mass and both apps. The 8 November target is one bench channel; 22 November is four-channel integration; 6 December includes schematic, wiring/mounting records, firmware and test results. The known priced allocation remains **₦25,973.92 per kit**; removed PCB items were unpriced.
+ 
+-**Primary files:** `BUILD_PLAN_FORM.md` is the latest field-by-field Build Nigeria plan. `BOM_WORKSHEET.md` is the one-kit BOM and prototype cash worksheet. `FORGE_BOM_REQUEST.md` is the copy-ready request for remaining prices. `BLOCK_DIAGRAM.pdf` and `BLOCK_DIAGRAM.png` are the latest diagram. `COWRYWISE_APPLICATION.md` contains the short Cowrywise form answers. `BUILD_PLAN_DRAFT.md` and `BUILD_PLAN_SUBMISSION.md` are earlier working drafts.
++**Primary files:** `BUILD_PLAN_FORM.md` is the latest field-by-field Build Nigeria plan. `../hardware/BOM_WORKSHEET.md` is the one-kit BOM and prototype cash worksheet. `../procurement/FORGE_BOM_REQUEST.md` is the copy-ready request for remaining prices. `../../archive/exports/2026-10-31/BLOCK_DIAGRAM.pdf` and `../../archive/exports/2026-10-31/BLOCK_DIAGRAM.png` are historical diagram snapshots from 31 October, pending revision to match the current component decisions. `../applications/COWRYWISE_APPLICATION.md` contains the short Cowrywise form answers. `../../archive/drafts/BUILD_PLAN_DRAFT.md` and `../../archive/drafts/BUILD_PLAN_SUBMISSION.md` are earlier working drafts.
+ 
+-**Still open:** ESP32 board revision, flash capacity, supply and mass; ESP32 product link and delivered GY-521 clone circuit, tape supplier, delivery dates, shipping/tax and tape allocation; iOS/Android app installation and compatibility; board/motor adaptation and hardware validation of the recorded ESP-Drone/ESP-IDF versions; motor type and current under propeller/startup load; AO3400 delivered variant, SOT-23 mounting and motor-current/thermal validation; remaining supplier quotes and total budget; final charger inclusion per sold kit; BT2.0 adapter; beginner learner tester; organiser's battery ruling. The main plan and BOM should be updated when prices or design choices change.
++**Still open:** exact vendor DevKit revision, supply and mass (chip revision and 4 MB flash confirmed for the available board); ESP32 product link and delivered GY-521 clone circuit, tape supplier, delivery dates, shipping/tax and tape allocation; iOS/Android app installation and compatibility; board/motor adaptation and hardware validation of the recorded ESP-Drone/ESP-IDF versions; motor type and current under propeller/startup load; AO3400 delivered variant, SOT-23 mounting and motor-current/thermal validation; remaining supplier quotes and total budget; final charger inclusion per sold kit; BT2.0 adapter; beginner learner tester; organiser's battery ruling. The main plan and BOM should be updated when prices or design choices change.
+ 
+ ## ESP32 software configuration — 31 October 2026
+ 
+@@ -45,10 +116,10 @@
+ The owned Freenove ESP32-S3 remains inventory.
+ 
+ The reproducible defaults and hardware follow-up steps are in
+-[the ESP32 setup notes](esp-drone/docs/kubit-esp32.md). The configuration keeps
++[the ESP32 setup notes](../../esp-drone/docs/kubit-esp32.md). The configuration keeps
+ motor and sensor initialization disabled in the portable diagnostic profile,
+-uses native Wi-Fi with ESP-NOW disabled, and disables position-hold. No board is
+-currently available; compiling firmware does not establish sensor operation,
++uses native Wi-Fi with ESP-NOW disabled, and disables position-hold. At the time of this 31 October build, no board was
++available; compiling firmware does not establish sensor operation,
+ app compatibility, motor performance or flight tuning. The earlier S3
+ configuration and flash artifacts are retained under
+-`firmware-archives/esp32s3-diagnostic-2026-10-31/`.
++`../../firmware-archives/esp32s3-diagnostic-2026-10-31`.
+--- archive/organization-2026-11-02/originals/BUILD_PLAN_FORM.md
++++ docs/planning/BUILD_PLAN_FORM.md
+@@ -1,12 +1,22 @@
+ # Kubit — Build Nigeria 2026 form answers
+ 
+-**Supporting-component review — 1 November 2026:** Separate carrier/protoboard and SOT-23 adapter PCBs are removed. The selected assembled modules remain. Keep four gate pull-downs, four gate resistors and four flyback diodes; use the proposed motor-noise/bulk capacitors and battery divider in [COMPONENT_REVIEW.md](COMPONENT_REVIEW.md). Extra GY-521 pull-ups, module bypass parts and external LEDs are conditional/optional. Board-free AO3400 mounting remains to be resolved and thermally checked. Earlier PDF exports and diagrams are historical snapshots.
++**Status reconciliation — 5 November 2026:** This document retains the selected
++build scope and historical form wording. The [master tracker](PROJECT_TRACKER.md)
++is authoritative for execution status. Approved Builder confirmation is recorded;
++there is no need to reapply on the basis of the old October deadline below. The
++available ESP32 is chip rev v3.1 with 4 MB flash. HW-123 sensing, attitude testing,
++a clean slow-mode run, connection regression and a provisional six-face calibration
++are recorded. The correction trial is built; independent validation is next.
++No motor/flight acceptance or final kit-cost result is established. Planned
++purchase quantities are not proof of receipt of both boards or the GY-521 modules.
++
++**Supporting-component review — 1 November 2026:** Separate carrier/protoboard and SOT-23 adapter PCBs are removed. The selected assembled modules remain. Keep four gate pull-downs, four gate resistors and four flyback diodes; use the proposed motor-noise/bulk capacitors and battery divider in [COMPONENT_REVIEW.md](../hardware/COMPONENT_REVIEW.md). Extra GY-521 pull-ups, module bypass parts and external LEDs are conditional/optional. Board-free AO3400 mounting remains to be resolved and thermally checked. Earlier PDF exports and diagrams are historical snapshots.
+ 
+ **Motor and sensor identification — 1 November 2026:** [Microscale motor pair](https://www.microscale.net/products/a-set-of-propellers-and-brushless-motor?variant=47680998670611): seller specifies 3.7 V DC, 0.8 A (load conditions unspecified), 55,000 rpm and 45 mm CW/CCW props. Price is ₦5,000 per pair before VAT/shipping; two pairs remain ₦10,000. Verify the expected two-wire brushed type because the description also says “brushless”; startup/stall current remains unknown. The sensor is the [GY-521 MPU-6050 module](https://www.aliexpress.com/item/1005007169577953.html), advertised 3–5 V VCC; onboard regulator, capacitors and I2C pull-ups are expected but must be checked on the delivered clone. Prior recorded sensor price remains ₦1,766.16; no revised price or completed purchase was stated.
+ 
+-Current working plan and form answers, revised after the originally recorded 18 October submission deadline. Confirm any further submission route with the organiser. Complete the remaining quotes before entering a final budget; **₦51,626.31 is the known partial planned purchase total**. The [block diagram PDF](BLOCK_DIAGRAM.pdf) follows this design.
++Current working plan and form answers, revised after the originally recorded 18 October submission deadline. Confirm any further submission route with the organiser. Complete the remaining quotes before entering a final budget; **₦51,626.31 is the known partial planned purchase total**. The [archived block diagram PDF](../../archive/exports/2026-10-31/BLOCK_DIAGRAM.pdf) is a 31 October snapshot; it predates the latest component decisions and needs revision before submission.
+ 
+-**Current build baseline - 31 October 2026:** One classic ESP32, one MPU-6050, four AO3400 SOT-23 motor-driver channels, and four matched 8520 brushed motors. Adapt ESP-Drone firmware and use its existing iOS and Android apps for local Wi-Fi control. The selected design is awaiting assembly and validation; board revision/flash capacity, mounting, app compatibility and remaining prices are open. `BUILD_PLAN_FORM.md` is the current plan and `BOM_WORKSHEET.md` holds cost allocations.
++**Current build baseline - 31 October 2026:** One classic ESP32, one MPU-6050, four AO3400 SOT-23 motor-driver channels, and four matched 8520 brushed motors. Adapt ESP-Drone firmware and use its existing iOS and Android apps for local Wi-Fi control. The selected design is awaiting assembly and validation; board revision/flash capacity, mounting, app compatibility and remaining prices are open. `BUILD_PLAN_FORM.md` is the current plan and `../hardware/BOM_WORKSHEET.md` holds cost allocations.
+ 
+ ## 1. What you are building
+ 
+@@ -32,13 +42,13 @@
+ 
+ ## 3. How it works
+ 
+-**Block diagram — upload a photo or PDF:** Upload [BLOCK_DIAGRAM.pdf](BLOCK_DIAGRAM.pdf). It shows the proposed battery and protected power path, a proposed 5 V boost for the selected classic ESP32 development board (input requirements to confirm), ESP-Drone firmware, MPU-6050, motor drivers, four 8520 motors, and the ESP-Drone iOS/Android apps and guided lessons. The selected parts are the 550 mAh variant of a BETAFPV BT2.0 1S battery, a 6MOS 1S protection board, MT3608 boost module, and four AO3400 MOSFETs. The battery will be charged only to 4.20 V; the organiser's ruling on the assembled battery arrangement is pending.
++**Block diagram — form attachment pending revision:** The [historical block diagram](../../archive/exports/2026-10-31/BLOCK_DIAGRAM.pdf) must be updated before uploading. Its 31 October snapshot shows the proposed battery and protected power path, a proposed 5 V boost for the selected classic ESP32 development board (input requirements to confirm), ESP-Drone firmware, MPU-6050, motor drivers, four 8520 motors, and the ESP-Drone iOS/Android apps and guided lessons. The selected parts are the 550 mAh variant of a BETAFPV BT2.0 1S battery, a 6MOS 1S protection board, MT3608 boost module, and four AO3400 MOSFETs. The battery will be charged only to 4.20 V; the organiser's ruling on the assembled battery arrangement is pending.
+ 
+ **Bill of materials — type it here**
+ 
+ **Motor/propeller price update - 1 November 2026:** Joseph quotes **₦5,000 per pair**, containing one clockwise and one counterclockwise 8520 motor with their corresponding propellers. One drone needs **two pairs: ₦10,000 total**, including all four propellers. For the separate BOM rows, allocate ₦2,500 to each motor with its propeller; the propeller rows carry no additional cost. The supplied Microscale listing confirms 45 mm props and gives 3.7 V / 0.8 A motor specifications; load conditions, startup/stall current, motor type, shaft fit, final shipping/tax and purchase status remain unconfirmed.
+ 
+-One kit: 1 ESP32-D0WD-V3, 38-pin WROOM-32 DevKit (vendor SKU and flash capacity to confirm) (₦5,866 each from AliExpress, 2 planned for purchase); 1 MPU-6050 module per kit (₦1,766.16 each from AliExpress, 2 new modules planned; an existing module is owned); 4 **new matched** 8520 brushed motors (2 clockwise, 2 counterclockwise) and 4 bundled propellers (two pairs at ₦5,000 = ₦10,000; 45 mm per Microscale listing; loaded/startup current to confirm; to buy); **4 AO3400 SOT-23 MOSFETs (₦107.76 allocated from a ₦2,694/100-piece AliExpress pack), 4 × 150 Ω gate resistors, 4 × 10 kΩ gate pull-downs**, motor-transient protection and power capacitors; 1 **BETAFPV BT2.0 1S battery, 550 mAh variant, ₦7,500 per battery**, paired with a **6MOS 1S protection board** (₦734 allocated per board from a ₦3,670 five-pack, subject to organiser approval); 1 mating BT2.0 connector, wiring, power disconnect, and **MT3608 1S-to-5 V boost module**; 1 printed frame, mounts and fasteners (to make/buy); double-sided tape (1 m × 20 mm × 1 mm roll, ₦1,776.16, 1 roll planned; kit allocation by length used); optional LEDs/resistors (omitted from minimum build; LEDs owned); recommended battery divider and specified noise capacitors; ESP-Drone firmware adaptation, existing ESP-Drone iOS/Android apps, and guided lessons (to develop); and assembly, packaging, and delivery. Although the battery is rated for 4.35 V full charge, this version will charge only to **4.20 V** using the AOKoda CX405 in LiPo mode. The charger is listed at ₦7,756 plus shipping and needs a correctly wired BT2.0 adapter. A line-item worksheet with quantities, sourcing, and price blanks is in [BOM_WORKSHEET.md](BOM_WORKSHEET.md). We will price replacement costs even for owned components. Suppliers under consideration: Microscale, Hub360, and AliExpress. Target selling price is ₦50,000–₦65,000, subject to actual unit cost.
++One kit: 1 ESP32-D0WD-V3, 38-pin WROOM-32 DevKit (vendor SKU and flash capacity to confirm) (₦5,866 each from AliExpress, 2 planned for purchase); 1 MPU-6050 module per kit (₦1,766.16 each from AliExpress, 2 new modules planned; an existing module is owned); 4 **new matched** 8520 brushed motors (2 clockwise, 2 counterclockwise) and 4 bundled propellers (two pairs at ₦5,000 = ₦10,000; 45 mm per Microscale listing; loaded/startup current to confirm; to buy); **4 AO3400 SOT-23 MOSFETs (₦107.76 allocated from a ₦2,694/100-piece AliExpress pack), 4 × 150 Ω gate resistors, 4 × 10 kΩ gate pull-downs**, motor-transient protection and power capacitors; 1 **BETAFPV BT2.0 1S battery, 550 mAh variant, ₦7,500 per battery**, paired with a **6MOS 1S protection board** (₦734 allocated per board from a ₦3,670 five-pack, subject to organiser approval); 1 mating BT2.0 connector, wiring, power disconnect, and **MT3608 1S-to-5 V boost module**; 1 printed frame, mounts and fasteners (to make/buy); double-sided tape (1 m × 20 mm × 1 mm roll, ₦1,776.16, 1 roll planned; kit allocation by length used); optional LEDs/resistors (omitted from minimum build; LEDs owned); recommended battery divider and specified noise capacitors; ESP-Drone firmware adaptation, existing ESP-Drone iOS/Android apps, and guided lessons (to develop); and assembly, packaging, and delivery. Although the battery is rated for 4.35 V full charge, this version will charge only to **4.20 V** using the AOKoda CX405 in LiPo mode. The charger is listed at ₦7,756 plus shipping and needs a correctly wired BT2.0 adapter. A line-item worksheet with quantities, sourcing, and price blanks is in [BOM_WORKSHEET.md](../hardware/BOM_WORKSHEET.md). We will price replacement costs even for owned components. Suppliers under consideration: Microscale, Hub360, and AliExpress. Target selling price is ₦50,000–₦65,000, subject to actual unit cost.
+ 
+ **Total budget (₦):** [ENTER QUOTED PROTOTYPE BUDGET — no reliable total yet. Include required purchases, local delivery/import costs, and the first frame print. This is a build budget, not the ₦50,000–₦65,000 target selling price.] Known partial planned purchase subtotal is **₦51,626.31**: two motor/propeller pairs (₦10,000), two ESP32 boards (₦11,732), two MPU-6050 modules (₦3,532.32), one tape roll (₦1,776.16), one 100-piece AO3400 pack (₦2,694), one battery (₦7,500), the five-board BMS lot (₦3,670), one CX405 charger (₦7,756), and its previously listed shipping (₦2,965.83). New prices are treated as per-item prices. Other parts, additional shipping and tax remain unpriced; payment is not confirmed. One kit uses one ESP32 and one MPU-6050, plus its measured tape allocation.
+ 
+@@ -46,7 +56,7 @@
+ 
+ Bolujo Joseph and the team will fund the prototype and necessary parts. We have not set a fixed spending cap. Joseph has made over ₦25,000 in component purchases before the competition; we will verify which Microscale orders qualify for the separate competition purchasing requirement.
+ 
+-**Selected motor stage:** Four AO3400 / A09T N-channel MOSFETs in SOT-23, one per motor. The AliExpress pack costs **₦2,694 for 100**, or **₦26.94 each / ₦107.76 per drone**. Allocate four to the first kit and keep 96 as inventory. Retain four 150 Ω gate resistors, four 10 kΩ gate pull-downs and four specified motor-transient protection parts. Exclude separate carrier/protoboard and adapter PCBs. Price soldering, insulation, support and inspection; follow COMPONENT_REVIEW.md for the supporting components. The [BOM integration note](BOM_WORKSHEET.md) records rating conditions; seller headline values are not measured motor-stage performance.
++**Selected motor stage:** Four AO3400 / A09T N-channel MOSFETs in SOT-23, one per motor. The AliExpress pack costs **₦2,694 for 100**, or **₦26.94 each / ₦107.76 per drone**. Allocate four to the first kit and keep 96 as inventory. Retain four 150 Ω gate resistors, four 10 kΩ gate pull-downs and four specified motor-transient protection parts. Exclude separate carrier/protoboard and adapter PCBs. Price soldering, insulation, support and inspection; follow [COMPONENT_REVIEW.md](../hardware/COMPONENT_REVIEW.md) for the supporting components. The [BOM integration note](../hardware/BOM_WORKSHEET.md) records rating conditions; seller headline values are not measured motor-stage performance.
+ 
+ ## Firmware and app integration decision - 31 October 2026
+ 
+@@ -115,10 +125,10 @@
+ The owned Freenove ESP32-S3 remains inventory.
+ 
+ The reproducible defaults and hardware follow-up steps are in
+-[the ESP32 setup notes](esp-drone/docs/kubit-esp32.md). The configuration keeps
++[the ESP32 setup notes](../../esp-drone/docs/kubit-esp32.md). The configuration keeps
+ motor and sensor initialization disabled in the portable diagnostic profile,
+-uses native Wi-Fi with ESP-NOW disabled, and disables position-hold. No board is
+-currently available; compiling firmware does not establish sensor operation,
++uses native Wi-Fi with ESP-NOW disabled, and disables position-hold. At the time of this 31 October build, no board was
++available; compiling firmware does not establish sensor operation,
+ app compatibility, motor performance or flight tuning. The earlier S3
+ configuration and flash artifacts are retained under
+-`firmware-archives/esp32s3-diagnostic-2026-10-31/`.
++`../../firmware-archives/esp32s3-diagnostic-2026-10-31`.
+--- archive/organization-2026-11-02/originals/COMPONENT_REVIEW.md
++++ docs/hardware/COMPONENT_REVIEW.md
+@@ -63,6 +63,6 @@
+ - [TDK MPU-6000/6050 specification](https://product.tdk.com/system/files/dam/doc/product/sensor/mortion-inertial/imu/data_sheet/mpu-6000-datasheet1.pdf): chip supply, logic and support circuitry; not proof of any unknown module's wiring.
+ - [Espressif ESP32 ADC documentation](https://docs.espressif.com/projects/esp-idf/en/v5.5/esp32/api-reference/peripherals/adc_oneshot.html): ADC operation and ADC2 sharing with Wi-Fi.
+ - [BETAFPV battery specifications](https://betafpv.com/products/bt2-0-550mah-1s-battery-4pcs): selected battery family; final combined load remains unmeasured.
+-- Local reference: `esp-drone/hardware/ESPlane_FC_V1/Schematic_ESPlane_FC_V1.pdf`, visually inspected. It has motor diodes, gate pull-downs, motor capacitors and a battery divider, but uses different switches and power hardware. Do not copy its values as validation of the AO3400/8520 assembly.
++- Local reference: `../../esp-drone/hardware/ESPlane_FC_V1/Schematic_ESPlane_FC_V1.pdf`, visually inspected. It has motor diodes, gate pull-downs, motor capacitors and a battery divider, but uses different switches and power hardware. Do not copy its values as validation of the AO3400/8520 assembly.
+ 
+ Older PDF exports and block diagrams are historical snapshots. The updated Markdown BOM, build plan and this review govern the current parts decisions.
+--- archive/organization-2026-11-02/originals/BOM_WORKSHEET.md
++++ docs/hardware/BOM_WORKSHEET.md
+@@ -9,7 +9,7 @@
+ | ID | Part / specification to confirm | Qty per kit | Owned? | Supplier / SKU | Unit price (₦) | Extended price (₦) | Unit mass (g) |
+ | --- | --- | ---: | --- | --- | ---: | ---: | ---: |
+ | C1 | Classic ESP32 development board, ESP32-WROOM-32 family; exact board, input supply and GPIOs to confirm | 1 | Planned purchase: 2 | AliExpress; Joseph's price, exact listing pending | **5,866** | **5,866** | **weigh board** |
+-| C2 | GY-521 MPU-6050 module; advertised 3–5 V VCC, verify 3.3 V logic | 1 | Existing module owned; 2 new planned | [AliExpress GY-521](https://www.aliexpress.com/item/1005007169577953.html); Joseph's recorded price | **1,766.16** | **1,766.16** | [ ] |
++| C2 | GY-521 MPU-6050 module; advertised 3–5 V VCC, verify 3.3 V logic | 1 | HW-123 owned for bench tests; 2 GY-521 modules planned | [AliExpress GY-521](https://www.aliexpress.com/item/1005007169577953.html); Joseph's recorded price | **1,766.16** | **1,766.16** | [ ] |
+ | M1 | New 8520 brushed motor, **clockwise**; seller: 3.7 V, 0.8 A (load unspecified); verify brushed type and peak current | 2 | **Buy new** | [Microscale pair](https://www.microscale.net/products/a-set-of-propellers-and-brushless-motor?variant=47680998670611); before VAT/shipping | **2,500 allocated, including propeller** | **5,000** | [ ] |
+ | M2 | New 8520 brushed motor, **counterclockwise**; seller: 3.7 V, 0.8 A (load unspecified); verify brushed type and peak current | 2 | **Buy new** | [Microscale pair](https://www.microscale.net/products/a-set-of-propellers-and-brushless-motor?variant=47680998670611); before VAT/shipping | **2,500 allocated, including propeller** | **5,000** | [ ] |
+ | P1 | New 45 mm clockwise propeller, bundled with new motors; 45 mm per seller; shaft fit to confirm | 2 | **Buy new** | Same motor bundle | **Included in M1/M2** | **0 additional** | [ ] |
+@@ -80,6 +80,6 @@
+ 5. Provide SOT-23 mounting for the selected AO3400 devices and verify pinout, 3.3 V gate-drive switching, motor startup current and thermal behaviour. No carrier or adapter PCB purchase is included.
+ 6. Confirm AliExpress arrival dates and local availability for milestone-critical parts. If parts miss the 8 November or 22 November targets, record completed work and revise the affected test date. Any replacement quote is separate from the planned quantities; do not silently add another order.
+ 
+-**Assembly and test costing:** Follow the [current build plan](BUILD_PLAN_FORM.md): one supported/insulated AO3400 bench channel, then four channels, then loaded integration and app checks. Include soldering, inspection, mounting and test time in L1 and non-duplicated consumables in A1. Carrier, protoboard and adapter PCB lines are removed; final board-free mounting remains unresolved.
++**Assembly and test costing:** Follow the [current build plan](../planning/BUILD_PLAN_FORM.md): one supported/insulated AO3400 bench channel, then four channels, then loaded integration and app checks. Include soldering, inspection, mounting and test time in L1 and non-duplicated consumables in A1. Carrier, protoboard and adapter PCB lines are removed; final board-free mounting remains unresolved.
+ 
+ Price candidates through Microscale, Hub360, and AliExpress. Record *one chosen supplier* and a backup for each critical part. The Build Plan should show real part names and rough prices even where final engineering choices remain open. A 15 A label on a protection board does not establish the motors' current, pack capability, or competition compliance.
+--- archive/organization-2026-11-02/originals/BOM_WORKSHEET_MOBILE.md
++++ docs/hardware/BOM_WORKSHEET_MOBILE.md
+@@ -18,7 +18,7 @@
+ ### C2 — GY-521 MPU-6050 module; advertised 3–5 V VCC, verify 3.3 V logic
+ 
+ - Qty per kit: 1
+-- Owned?: Existing module owned; 2 new planned
++- Owned?: HW-123 owned for bench tests; 2 GY-521 modules planned
+ - Supplier / SKU: [AliExpress GY-521](https://www.aliexpress.com/item/1005007169577953.html); Joseph's recorded price
+ - Unit price (₦): **1,766.16**
+ - Extended price (₦): **1,766.16**
+@@ -345,6 +345,6 @@
+ 5. Provide SOT-23 mounting for the selected AO3400 devices and verify pinout, 3.3 V gate-drive switching, motor startup current and thermal behaviour. No carrier or adapter PCB purchase is included.
+ 6. Confirm AliExpress arrival dates and local availability for milestone-critical parts. If parts miss the 8 November or 22 November targets, record completed work and revise the affected test date. Any replacement quote is separate from the planned quantities; do not silently add another order.
+ 
+-**Assembly and test costing:** Follow the [current build plan](BUILD_PLAN_FORM.md): one supported/insulated AO3400 bench channel, then four channels, then loaded integration and app checks. Include soldering, inspection, mounting and test time in L1 and non-duplicated consumables in A1. Carrier, protoboard and adapter PCB lines are removed; final board-free mounting remains unresolved.
++**Assembly and test costing:** Follow the [current build plan](../planning/BUILD_PLAN_FORM.md): one supported/insulated AO3400 bench channel, then four channels, then loaded integration and app checks. Include soldering, inspection, mounting and test time in L1 and non-duplicated consumables in A1. Carrier, protoboard and adapter PCB lines are removed; final board-free mounting remains unresolved.
+ 
+ Price candidates through Microscale, Hub360, and AliExpress. Record *one chosen supplier* and a backup for each critical part. The Build Plan should show real part names and rough prices even where final engineering choices remain open. A 15 A label on a protection board does not establish the motors' current, pack capability, or competition compliance.
+--- archive/organization-2026-11-02/originals/FORGE_BOM_REQUEST.md
++++ docs/procurement/FORGE_BOM_REQUEST.md
+@@ -1,6 +1,6 @@
+ # Kubit — request for a priced BOM
+ 
+-**Supporting-component review — 1 November 2026:** Separate carrier/protoboard and SOT-23 adapter PCBs are removed. The selected assembled modules remain. Keep four gate pull-downs, four gate resistors and four flyback diodes; use the proposed motor-noise/bulk capacitors and battery divider in [COMPONENT_REVIEW.md](COMPONENT_REVIEW.md). Extra GY-521 pull-ups, module bypass parts and external LEDs are conditional/optional. Board-free AO3400 mounting remains to be resolved and thermally checked. Earlier PDF exports and diagrams are historical snapshots.
++**Supporting-component review — 1 November 2026:** Separate carrier/protoboard and SOT-23 adapter PCBs are removed. The selected assembled modules remain. Keep four gate pull-downs, four gate resistors and four flyback diodes; use the proposed motor-noise/bulk capacitors and battery divider in [COMPONENT_REVIEW.md](../hardware/COMPONENT_REVIEW.md). Extra GY-521 pull-ups, module bypass parts and external LEDs are conditional/optional. Board-free AO3400 mounting remains to be resolved and thermally checked. Earlier PDF exports and diagrams are historical snapshots.
+ 
+ **Motor and sensor identification — 1 November 2026:** [Microscale motor pair](https://www.microscale.net/products/a-set-of-propellers-and-brushless-motor?variant=47680998670611): seller specifies 3.7 V DC, 0.8 A (load conditions unspecified), 55,000 rpm and 45 mm CW/CCW props. Price is ₦5,000 per pair before VAT/shipping; two pairs remain ₦10,000. Verify the expected two-wire brushed type because the description also says “brushless”; startup/stall current remains unknown. The sensor is the [GY-521 MPU-6050 module](https://www.aliexpress.com/item/1005007169577953.html), advertised 3–5 V VCC; onboard regulator, capacitors and I2C pull-ups are expected but must be checked on the delivered clone. Prior recorded sensor price remains ₦1,766.16; no revised price or completed purchase was stated.
+ 
+@@ -22,7 +22,7 @@
+ >
+ > **Power and control:** The MT3608 is provisionally planned to supply regulated 5 V to the selected ESP32 development board, subject to verifying its input specification (not a bare module); motors use a separate 1S power path. The first controller uses the existing ESP-Drone iOS and Android apps over local ESP32 Wi-Fi, so no separate radio transmitter or receiver is in the base BOM.
+ >
+-> **Assembly and test costs:** Include surface-mount soldering, joint inspection, motor connectors/mounting, per-channel checks and four-channel loaded testing. The motor assembly will use the eventual validated mounting method; no separate PCB or adapter-board purchase is included. Show bench tooling separately from recurring kit cost. Supply delivery dates against the 8 November bench and 22 November integration targets; flag delays without adding unrequested replacement orders. Follow the assembly sequence in BUILD_PLAN_FORM.md.
++> **Assembly and test costs:** Include surface-mount soldering, joint inspection, motor connectors/mounting, per-channel checks and four-channel loaded testing. The motor assembly will use the eventual validated mounting method; no separate PCB or adapter-board purchase is included. Show bench tooling separately from recurring kit cost. Supply delivery dates against the 8 November bench and 22 November integration targets; flag delays without adding unrequested replacement orders. Follow the assembly sequence in [BUILD_PLAN_FORM.md](../planning/BUILD_PLAN_FORM.md).
+ >
+ > Calculate **replacement unit cost** and **prototype cash outlay** separately. Compare replacement cost with proposed ₦50,000 and ₦65,000 selling prices. Flag any missing price or exact SKU.
+ 
+--- archive/organization-2026-11-02/originals/BUILD_PLAN_DRAFT.md
++++ archive/drafts/BUILD_PLAN_DRAFT.md
+@@ -1,10 +1,12 @@
+ # Build Nigeria 2026 — Build Plan draft
++
++> Historical working draft, archived on 2 November 2026. Use the [current build plan](../../docs/planning/BUILD_PLAN_FORM.md), [canonical BOM](../../docs/hardware/BOM_WORKSHEET.md) and [component review](../../docs/hardware/COMPONENT_REVIEW.md) for current decisions. References to current uploads or configurations below describe the earlier draft.
+ 
+ **Originally recorded submission deadline: Sunday 18 October 2026 (past).** Confirm the current submission route before using this draft. The team lead says the organiser has cleared the team's participation despite his recent-graduate status; retain that correspondence privately. The official institution name is **Redeemer's University**. This draft contains open fields in square brackets. Replace them with facts before submitting. Do not present estimates, conversations, or tests as completed evidence.
+ 
+-**Current build baseline - 31 October 2026:** One classic ESP32, one MPU-6050, four AO3400 SOT-23 motor-driver channels, and four matched 8520 brushed motors. Adapt ESP-Drone firmware and use its existing iOS and Android apps for local Wi-Fi control. The selected design is awaiting assembly and validation; exact board, mounting, app compatibility and remaining prices are open. `BUILD_PLAN_FORM.md` is the current plan and `BOM_WORKSHEET.md` holds cost allocations.
++**Current build baseline - 31 October 2026:** One classic ESP32, one MPU-6050, four AO3400 SOT-23 motor-driver channels, and four matched 8520 brushed motors. Adapt ESP-Drone firmware and use its existing iOS and Android apps for local Wi-Fi control. The selected design is awaiting assembly and validation; exact board, mounting, app compatibility and remaining prices are open. `../../docs/planning/BUILD_PLAN_FORM.md` is the current plan and `../../docs/hardware/BOM_WORKSHEET.md` holds cost allocations.
+ 
+-This is an earlier working draft; use `BUILD_PLAN_FORM.md` and `BOM_WORKSHEET.md` for current component decisions.
++This is an earlier working draft; use `../../docs/planning/BUILD_PLAN_FORM.md` and `../../docs/hardware/BOM_WORKSHEET.md` for current component decisions.
+ 
+ ## 1. What we are building
+ 
+@@ -28,7 +30,7 @@
+ 
+ ## 3. How it works, parts, and budget
+ 
+-**Earlier text sketch:** The [redrawn block diagram PDF](BLOCK_DIAGRAM.pdf) is the current form upload.
++**Earlier text sketch:** The [redrawn block diagram PDF](../exports/2026-10-31/BLOCK_DIAGRAM.pdf) is the current form upload.
+ 
+ ```text
+ Compliant battery pack → protected power distribution → regulated supply → classic ESP32 / ESP-Drone
+@@ -52,9 +54,9 @@
+ 
+ **Motor-driver update - 31 October 2026:** Select four AO3400 N-channel MOSFETs per drone (AliExpress listing: AO3400 / A09T, SOT-23). One 100-piece pack costs **₦2,694**, equivalent to **₦26.94 each** and **₦107.76 for four per kit**. Charge the full pack to the planned purchase budget and only four devices to one kit; 96 devices remain after the first kit, enough for 24 further four-motor sets before losses. Exact supplier link, delivered variant and shipping/tax remain to be confirmed. Keep the 150 Ω gate resistors, 10 kΩ pull-downs and external motor-transient protection; provide SOT-23 pads on the carrier PCB or price suitable adapters.
+ 
+-The known partial planned purchase subtotal is **₦41,626.31**, including the full ₦2,694 AO3400 pack and previously listed charger shipping; see `BOM_WORKSHEET.md` for quantities and outstanding costs.
++The known partial planned purchase subtotal is **₦41,626.31**, including the full ₦2,694 AO3400 pack and previously listed charger shipping; see `../../docs/hardware/BOM_WORKSHEET.md` for quantities and outstanding costs.
+ 
+-**Execution reference:** Follow the assembly and validation sequence in [the current build plan](BUILD_PLAN_FORM.md). Joseph prepares and tests the surface-mount carrier; learners assemble the kit around it and perform the guided measurements. Quote carrier assembly, inspection and bench adapters separately. Delivery dates may require milestone revision; no powered-test results are yet recorded.
++**Execution reference:** Follow the assembly and validation sequence in [the current build plan](../../docs/planning/BUILD_PLAN_FORM.md). Joseph prepares and tests the surface-mount carrier; learners assemble the kit around it and perform the guided measurements. Quote carrier assembly, inspection and bench adapters separately. Delivery dates may require milestone revision; no powered-test results are yet recorded.
+ 
+ ## 4. Timeline and team
+ 
+--- archive/organization-2026-11-02/originals/BUILD_PLAN_SUBMISSION.md
++++ archive/drafts/BUILD_PLAN_SUBMISSION.md
+@@ -1,10 +1,12 @@
+ # Build Nigeria 2026 — concise Build Plan
+ 
+-**Use the newer [field-by-field form draft](BUILD_PLAN_FORM.md) for submission; it includes the currently selected BETAFPV 1S 550 mAh battery candidate, MT3608 boost module, and selected AO3400 motor drivers.** This document is an earlier narrative draft.
++> Historical working draft, archived on 2 November 2026. Use the [current build plan](../../docs/planning/BUILD_PLAN_FORM.md), [canonical BOM](../../docs/hardware/BOM_WORKSHEET.md) and [component review](../../docs/hardware/COMPONENT_REVIEW.md) for current decisions. References to current uploads or configurations below describe the earlier draft.
++
++**Use the newer [field-by-field form draft](../../docs/planning/BUILD_PLAN_FORM.md) for submission; it includes the currently selected BETAFPV 1S 550 mAh battery candidate, MT3608 boost module, and selected AO3400 motor drivers.** This document is an earlier narrative draft.
+ 
+ **Replace every bracketed field with a fact before submitting.** The originally recorded 18 October deadline has passed; confirm the current submission route. This version is written for the application form. The longer [working draft](BUILD_PLAN_DRAFT.md) holds the design and evidence checklist.
+ 
+-**Current build baseline - 31 October 2026:** One classic ESP32, one MPU-6050, four AO3400 SOT-23 motor-driver channels, and four matched 8520 brushed motors. Adapt ESP-Drone firmware and use its existing iOS and Android apps for local Wi-Fi control. The selected design is awaiting assembly and validation; exact board, mounting, app compatibility and remaining prices are open. `BUILD_PLAN_FORM.md` is the current plan and `BOM_WORKSHEET.md` holds cost allocations.
++**Current build baseline - 31 October 2026:** One classic ESP32, one MPU-6050, four AO3400 SOT-23 motor-driver channels, and four matched 8520 brushed motors. Adapt ESP-Drone firmware and use its existing iOS and Android apps for local Wi-Fi control. The selected design is awaiting assembly and validation; exact board, mounting, app compatibility and remaining prices are open. `../../docs/planning/BUILD_PLAN_FORM.md` is the current plan and `../../docs/hardware/BOM_WORKSHEET.md` holds cost allocations.
+ 
+ ## What we are building
+ 
+@@ -20,9 +22,9 @@
+ 
+ ## How it works and what it costs
+ 
+-A classic ESP32 development board running adapted ESP-Drone firmware reads an MPU-6050, controls four 3–5 V 8520 brushed motors through four AO3400 SOT-23 low-side driver channels, and exchanges commands and telemetry with the existing ESP-Drone iOS and Android apps over local Wi-Fi. The motors include two clockwise and two counterclockwise units with matched 45 mm propellers. A 5 V boost supply is provisional until the exact ESP32 development board input is verified; board GPIOs, current and weight also need checks. The motors and propellers mount on a 3D-printed frame. LEDs and lessons make system states and experiments visible. The [redrawn block diagram](BLOCK_DIAGRAM.pdf) shows the battery, charging, power, sensor, control, motor, and learner-interface paths.
++A classic ESP32 development board running adapted ESP-Drone firmware reads an MPU-6050, controls four 3–5 V 8520 brushed motors through four AO3400 SOT-23 low-side driver channels, and exchanges commands and telemetry with the existing ESP-Drone iOS and Android apps over local Wi-Fi. The motors include two clockwise and two counterclockwise units with matched 45 mm propellers. A 5 V boost supply is provisional until the exact ESP32 development board input is verified; board GPIOs, current and weight also need checks. The motors and propellers mount on a 3D-printed frame. LEDs and lessons make system states and experiments visible. The [redrawn block diagram](../exports/2026-10-31/BLOCK_DIAGRAM.pdf) shows the battery, charging, power, sensor, control, motor, and learner-interface paths.
+ 
+-**Parts and budget:** Already owned: ESP32-S3, MPU-6050, an earlier 8520 motor/propeller set for bench tests, LEDs, a TP4056 Type-C charger module, buck and boost converters, a 1S LiPo cell, and 22 AWG power wire. The owned S3 is retained as inventory; two replacement classic ESP32 boards are planned from AliExpress at ₦5,866 each; exact SKU and receipt remain unconfirmed. For the final kit we will buy a new matched set of two clockwise and two counterclockwise 8520 motors and propellers. Still to source or specify: AO3400 MOSFETs (₦2,694/100-piece pack; four per kit) plus remaining driver support parts [₦], 3D-printed frame [₦], fasteners/connectors [₦], the selected BETAFPV BT2.0 550 mAh battery (₦7,500), allocated 6MOS protection board (₦734) and CX405 charger (₦7,756 plus listed shipping; battery arrangement approval pending), new motors/propellers [₦], shipping and packaging [₦]. We will price all parts, including those already owned, through Microscale, Hub360, and AliExpress, and confirm delivery dates for any imported critical parts. The team will fund the build. **Total prototype budget: ₦[itemised estimate needed].** Fill and attach the [itemised BOM worksheet](BOM_WORKSHEET.md) with part names, quantities, suppliers, and prices. We will calculate landed unit cost, margin at ₦50,000 and ₦65,000, and what sourcing, assembly, and testing would change at 50 units.
++**Parts and budget:** Already owned: ESP32-S3, MPU-6050, an earlier 8520 motor/propeller set for bench tests, LEDs, a TP4056 Type-C charger module, buck and boost converters, a 1S LiPo cell, and 22 AWG power wire. The owned S3 is retained as inventory; two replacement classic ESP32 boards are planned from AliExpress at ₦5,866 each; exact SKU and receipt remain unconfirmed. For the final kit we will buy a new matched set of two clockwise and two counterclockwise 8520 motors and propellers. Still to source or specify: AO3400 MOSFETs (₦2,694/100-piece pack; four per kit) plus remaining driver support parts [₦], 3D-printed frame [₦], fasteners/connectors [₦], the selected BETAFPV BT2.0 550 mAh battery (₦7,500), allocated 6MOS protection board (₦734) and CX405 charger (₦7,756 plus listed shipping; battery arrangement approval pending), new motors/propellers [₦], shipping and packaging [₦]. We will price all parts, including those already owned, through Microscale, Hub360, and AliExpress, and confirm delivery dates for any imported critical parts. The team will fund the build. **Total prototype budget: ₦[itemised estimate needed].** Fill and attach the [itemised BOM worksheet](../../docs/hardware/BOM_WORKSHEET.md) with part names, quantities, suppliers, and prices. We will calculate landed unit cost, margin at ₦50,000 and ₦65,000, and what sourcing, assembly, and testing would change at 50 units.
+ 
+ The battery and moving propellers are declared safety risks. The selected BETAFPV BT2.0 1S 550 mAh battery plus separate 6MOS protection board is **not yet confirmed as competition-compliant**. Use the CX405 in 4.20 V LiPo mode with a BT2.0 adapter; the old cell and TP4056 remain inventory. The published rules call for LiFePO4 with a BMS or a commercial lithium pack with an integrated BMS. **Plan reviewer question:** Would a team-assembled 1S LiPo cell with a separately purchased 1S BMS be approved? We will follow the organiser's written decision and use a compliant pack if this option is rejected. We will verify voltage, mass, continuous/peak discharge current, and charger compatibility; add a motor stop method; and test without propellers on the bench before tethered and free flight in a clear area. A TP4056 charger module is not itself proof of BMS compliance.
+ 
+@@ -30,9 +32,9 @@
+ 
+ **Motor-driver update - 31 October 2026:** Select four AO3400 N-channel MOSFETs per drone (AliExpress listing: AO3400 / A09T, SOT-23). One 100-piece pack costs **₦2,694**, equivalent to **₦26.94 each** and **₦107.76 for four per kit**. Charge the full pack to the planned purchase budget and only four devices to one kit; 96 devices remain after the first kit, enough for 24 further four-motor sets before losses. Exact supplier link, delivered variant and shipping/tax remain to be confirmed. Keep the 150 Ω gate resistors, 10 kΩ pull-downs and external motor-transient protection; provide SOT-23 pads on the carrier PCB or price suitable adapters.
+ 
+-The known partial planned purchase subtotal is **₦41,626.31**, including the full ₦2,694 AO3400 pack and previously listed charger shipping; see `BOM_WORKSHEET.md` for quantities and outstanding costs.
++The known partial planned purchase subtotal is **₦41,626.31**, including the full ₦2,694 AO3400 pack and previously listed charger shipping; see `../../docs/hardware/BOM_WORKSHEET.md` for quantities and outstanding costs.
+ 
+-**Execution reference:** Follow the assembly and validation sequence in [the current build plan](BUILD_PLAN_FORM.md). Joseph prepares and tests the surface-mount carrier; learners assemble the kit around it and perform the guided measurements. Quote carrier assembly, inspection and bench adapters separately. Delivery dates may require milestone revision; no powered-test results are yet recorded.
++**Execution reference:** Follow the assembly and validation sequence in [the current build plan](../../docs/planning/BUILD_PLAN_FORM.md). Joseph prepares and tests the surface-mount carrier; learners assemble the kit around it and perform the guided measurements. Quote carrier assembly, inspection and bench adapters separately. Delivery dates may require milestone revision; no powered-test results are yet recorded.
+ 
+ ## Timeline and team
+ 
+--- archive/organization-2026-11-02/originals/render_project.py
++++ tools/render_project.py
+@@ -4,8 +4,11 @@
+ """
+ from pathlib import Path
+ import html
++import argparse
++import os
+ import re
+ import subprocess
++from urllib.parse import urlsplit
+ 
+ from reportlab.pdfgen import canvas
+ from reportlab.lib import colors
+@@ -19,6 +22,35 @@
+ )
+ 
+ ROOT = Path(__file__).resolve().parents[1]
++DOCUMENTS = {
++    'BUILD_PLAN_FORM': 'docs/planning/BUILD_PLAN_FORM.md',
++    'PROJECT_HANDOFF': 'docs/planning/PROJECT_HANDOFF.md',
++    'BOM_WORKSHEET': 'docs/hardware/BOM_WORKSHEET.md',
++    'BOM_WORKSHEET_MOBILE': 'docs/hardware/BOM_WORKSHEET_MOBILE.md',
++    'COMPONENT_REVIEW': 'docs/hardware/COMPONENT_REVIEW.md',
++    'FORGE_BOM_REQUEST': 'docs/procurement/FORGE_BOM_REQUEST.md',
++    'COWRYWISE_APPLICATION': 'docs/applications/COWRYWISE_APPLICATION.md',
++    'PUBLIC_PAGE': 'docs/public/PUBLIC_PAGE.md',
++    'BUILD_PLAN_DRAFT': 'archive/drafts/BUILD_PLAN_DRAFT.md',
++    'BUILD_PLAN_SUBMISSION': 'archive/drafts/BUILD_PLAN_SUBMISSION.md',
++}
++HISTORICAL = {'BUILD_PLAN_DRAFT', 'BUILD_PLAN_SUBMISSION', 'BLOCK_DIAGRAM'}
++DEFAULT_DOCUMENTS = [name for name in DOCUMENTS if name not in HISTORICAL]
++
++
++def rebase_links(text, source_dir, output_dir):
++    """Keep workspace links usable when the PDF is outside its source folder."""
++    def replace(match):
++        label, target = match.groups()
++        if urlsplit(target).scheme or target.startswith(('#', '//')):
++            return match.group(0)
++        path, separator, fragment = target.partition('#')
++        destination = (source_dir / path).resolve()
++        relative = os.path.relpath(destination, output_dir)
++        return f'[{label}]({relative}{separator}{fragment})'
++    return re.sub(r'\[([^\]]+)\]\(([^)]+)\)', replace, text)
++
++
+ FONT = Path('/usr/share/fonts/truetype/dejavu')
+ if not FONT.exists():
+     FONT = Path('/home/rbj/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/libreoffice-headless/libreoffice/share/fonts/truetype')
+@@ -47,13 +79,13 @@
+     w,h=doc.pagesize
+     c.setStrokeColor(colors.HexColor('#d4dfe8')); c.line(38,32,w-38,32)
+     c.setFont('DV',7); c.setFillColor(BLUE)
+-    c.drawString(38,21,'Kubit | Plan revision: 31 October 2026')
++    c.drawString(38,21,doc.kubit_footer)
+     c.drawRightString(w-38,21,str(doc.page))
+     c.restoreState()
+ 
+ def sync_mobile_bom():
+     """Derive the readable mobile worksheet from the canonical table."""
+-    lines=(ROOT/'BOM_WORKSHEET.md').read_text().splitlines()
++    lines=(ROOT/DOCUMENTS['BOM_WORKSHEET']).read_text().splitlines()
+     out=[]; i=0
+     while i<len(lines):
+         if lines[i].startswith('|'):
+@@ -74,9 +106,9 @@
+                 out.append('')
+         else:
+             out.append(lines[i]); i+=1
+-    (ROOT/'BOM_WORKSHEET_MOBILE.md').write_text('\n'.join(out)+'\n')
+-
+-def render_markdown(path):
++    (ROOT/DOCUMENTS['BOM_WORKSHEET_MOBILE']).write_text('\n'.join(out)+'\n')
++
++def render_markdown(path, output_dir):
+     is_bom=path.stem=='BOM_WORKSHEET'
+     body=ParagraphStyle(name='ExportBody',parent=styles['BodyK'],
+                         fontSize=8.7 if is_bom else 9,
+@@ -84,8 +116,11 @@
+                         spaceAfter=6 if is_bom else 7,
+                         allowWidows=0,allowOrphans=0)
+     size=landscape(A4) if is_bom else A4
+-    doc=SimpleDocTemplate(str(path.with_suffix('.pdf')),pagesize=size,leftMargin=38,rightMargin=38,topMargin=36,bottomMargin=45,title=path.stem.replace('_',' '),author='Kubit')
+-    lines=path.read_text().splitlines(); flow=[]; i=0
++    doc=SimpleDocTemplate(str(output_dir/(path.stem+'.pdf')),pagesize=size,leftMargin=38,rightMargin=38,topMargin=36,bottomMargin=45,title=path.stem.replace('_',' '),author='Kubit')
++    doc.kubit_footer = 'Kubit | Source: ' + path.name
++    if path.stem in HISTORICAL:
++        doc.kubit_footer = 'Kubit | Historical draft: ' + path.name
++    lines=rebase_links(path.read_text(), path.parent, output_dir).splitlines(); flow=[]; i=0
+     while i<len(lines):
+         line=lines[i].strip()
+         if not line: i+=1; continue
+@@ -100,7 +135,10 @@
+                 if not all(re.fullmatch(r'[:\-\s]+',c) for c in cells): rows.append(cells)
+                 i+=1
+             width=size[0]-76
+-            widths=[24,230,42,60,133,69,85,width-643] if len(rows[0])==8 else [width*.29,width*.15,width*.24,width*.32]
++            columns=len(rows[0])
++            widths=([24,230,42,60,133,69,85,width-643] if columns==8
++                    else [width*.29,width*.15,width*.24,width*.32] if columns==4
++                    else [width/columns]*columns)
+             data=[[Paragraph(inline(c),styles['SmallK']) for c in row] for row in rows]
+             table=Table(data,colWidths=widths,repeatRows=1,hAlign='LEFT')
+             table.setStyle(TableStyle([
+@@ -141,9 +179,9 @@
+         i+=1
+     doc.build(flow,onFirstPage=footer,onLaterPages=footer)
+ 
+-def diagram():
++def diagram(output_dir):
+     w,h=1000,650
+-    c=canvas.Canvas(str(ROOT/'BLOCK_DIAGRAM.pdf'),pagesize=(w,h))
++    c=canvas.Canvas(str(output_dir/'BLOCK_DIAGRAM.pdf'),pagesize=(w,h))
+     c.setTitle('Kubit system block diagram - classic ESP32 and ESP-Drone apps')
+     c.setFillColor(INK); c.setFont('DVB',24)
+     c.drawString(30,610,'Kubit microdrone - system block diagram')
+@@ -208,17 +246,48 @@
+     ]
+     for j,n in enumerate(notes): c.drawString(30,103-j*18,n)
+     c.showPage(); c.save()
+-    subprocess.run(['pdftoppm','-scale-to','2000','-singlefile','-png',str(ROOT/'BLOCK_DIAGRAM.pdf'),str(ROOT/'BLOCK_DIAGRAM')],check=True)
+-
+-if __name__=='__main__':
+-    import sys
+-    names=sys.argv[1:] or ['BUILD_PLAN_FORM','BUILD_PLAN_DRAFT','BUILD_PLAN_SUBMISSION','BOM_WORKSHEET','BOM_WORKSHEET_MOBILE','PROJECT_HANDOFF','FORGE_BOM_REQUEST','COWRYWISE_APPLICATION','BLOCK_DIAGRAM']
++    subprocess.run(['pdftoppm','-scale-to','2000','-singlefile','-png',str(output_dir/'BLOCK_DIAGRAM.pdf'),str(output_dir/'BLOCK_DIAGRAM')],check=True)
++
++
++def main():
++    parser = argparse.ArgumentParser(description=__doc__)
++    parser.add_argument('names', nargs='*', metavar='DOCUMENT',
++                        help='Document basenames; defaults to current documents only.')
++    parser.add_argument('--output-dir', type=Path, default=ROOT/'exports',
++                        help='PDF destination (default: workspace exports/).')
++    args = parser.parse_args()
++    names = args.names or DEFAULT_DOCUMENTS
++    unknown = set(names) - set(DOCUMENTS) - {'BLOCK_DIAGRAM'}
++    if unknown:
++        parser.error('Unknown documents: ' + ', '.join(sorted(unknown)))
++    output_dir = args.output_dir.expanduser().resolve()
++    protected_dirs = [(ROOT/name).resolve() for name in ('archive', 'firmware-archives')]
++    if any(output_dir == path or path in output_dir.parents for path in protected_dirs):
++        parser.error('Output directory must be outside the historical archives.')
++    # Check individual destinations too, including symlinks into an archive.
++    outputs = [output_dir/(name+'.pdf') for name in names]
++    if 'BLOCK_DIAGRAM' in names:
++        outputs.append(output_dir/'BLOCK_DIAGRAM.png')
++    for output in outputs:
++        resolved = output.resolve()
++        if any(resolved == path or path in resolved.parents for path in protected_dirs):
++            parser.error('An output resolves into a historical archive: ' + str(output))
++    for name in names:
++        if name != 'BLOCK_DIAGRAM' and not (ROOT/DOCUMENTS[name]).is_file():
++            parser.error('Missing source: ' + DOCUMENTS[name])
++    output_dir.mkdir(parents=True, exist_ok=True)
+     if 'BOM_WORKSHEET_MOBILE' in names:
+         sync_mobile_bom()
+     for name in names:
++        if name in HISTORICAL:
++            print('Historical content: ' + name + '; this is not the current design.')
+         if name=='BLOCK_DIAGRAM':
+-            diagram()
++            diagram(output_dir)
+             print('Rendered BLOCK_DIAGRAM.pdf and BLOCK_DIAGRAM.png')
+             continue
+-        render_markdown(ROOT/(name+'.md'))
++        render_markdown(ROOT/DOCUMENTS[name], output_dir)
+         print('Rendered',name+'.pdf')
++
++
++if __name__=='__main__':
++    main()

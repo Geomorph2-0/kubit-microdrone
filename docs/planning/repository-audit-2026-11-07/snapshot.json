@@ -1,0 +1,2300 @@
+{
+  "date": "2026-11-07",
+  "timezone": "Africa/Lagos",
+  "repositories": {
+    "esp-drone": {
+      "head": "9d5a4f85199ea056f40472b2248e10dcb6988b5c",
+      "remote": "https://github.com/espressif/esp-drone.git",
+      "status": " M .gitignore\n M README.md\n M components/core/crazyflie/CMakeLists.txt\n M components/core/crazyflie/hal/interface/sensors_mpu6050_hm5883L_ms5611.h\n M components/core/crazyflie/hal/src/sensors_mpu6050_hm5883L_ms5611.c\n M components/core/crazyflie/modules/src/system.c\n M components/drivers/i2c_bus/i2c_drv.c\n M main/Kconfig.projbuild\n?? components/core/crazyflie/hal/interface/hw123_bench_candidate.h\n?? components/core/crazyflie/modules/interface/imu_bench.h\n?? components/core/crazyflie/modules/src/imu_bench.c\n?? docs/kubit-esp32.md\n?? docs/kubit-hw123-integration.md\n?? docs/kubit-imu-bench.md\n?? sdkconfig.defaults.esp32\n?? sdkconfig.defaults.hw123-candidate\n?? sdkconfig.defaults.imu-bench\n?? tests/\n",
+      "tracked_changes": [
+        ".gitignore",
+        "README.md",
+        "components/core/crazyflie/CMakeLists.txt",
+        "components/core/crazyflie/hal/interface/sensors_mpu6050_hm5883L_ms5611.h",
+        "components/core/crazyflie/hal/src/sensors_mpu6050_hm5883L_ms5611.c",
+        "components/core/crazyflie/modules/src/system.c",
+        "components/drivers/i2c_bus/i2c_drv.c",
+        "main/Kconfig.projbuild"
+      ],
+      "untracked_files": [
+        "components/core/crazyflie/hal/interface/hw123_bench_candidate.h",
+        "components/core/crazyflie/modules/interface/imu_bench.h",
+        "components/core/crazyflie/modules/src/imu_bench.c",
+        "docs/kubit-esp32.md",
+        "docs/kubit-hw123-integration.md",
+        "docs/kubit-imu-bench.md",
+        "sdkconfig.defaults.esp32",
+        "sdkconfig.defaults.hw123-candidate",
+        "sdkconfig.defaults.imu-bench",
+        "tests/test_hw123_pipeline.py"
+      ],
+      "numstat": "6\t0\t.gitignore\n4\t0\tREADME.md\n1\t0\tcomponents/core/crazyflie/CMakeLists.txt\n10\t1\tcomponents/core/crazyflie/hal/interface/sensors_mpu6050_hm5883L_ms5611.h\n111\t8\tcomponents/core/crazyflie/hal/src/sensors_mpu6050_hm5883L_ms5611.c\n8\t1\tcomponents/core/crazyflie/modules/src/system.c\n4\t0\tcomponents/drivers/i2c_bus/i2c_drv.c\n28\t0\tmain/Kconfig.projbuild\n",
+      "reflog": "9d5a4f8 HEAD@{2026-10-31 15:59:38 +0100}: clone: from https://github.com/espressif/esp-drone.git\n"
+    },
+    "crazyflie-clients-python": {
+      "head": "76d509343d37bd6e0292adb62295d8deb0fc7d1a",
+      "remote": "https://github.com/qljz1993/crazyflie-clients-python.git",
+      "status": " M RELEASE-VERSION\n M setup.py\n",
+      "tracked_changes": [
+        "RELEASE-VERSION",
+        "setup.py"
+      ],
+      "untracked_files": [],
+      "numstat": "1\t1\tRELEASE-VERSION\n1\t1\tsetup.py\n",
+      "reflog": "76d5093 HEAD@{2026-10-31 14:37:10 +0100}: clone: from https://github.com/qljz1993/crazyflie-clients-python.git\n"
+    }
+  },
+  "excluded": [
+    "Git internals",
+    "Python virtual environment",
+    "compiler intermediate files",
+    "package download trees",
+    "Python bytecode",
+    "restricted app metadata"
+  ],
+  "scope_note": "This is a snapshot of retained project files before the audit documents were added. No initial Git baseline exists for files outside the two source repositories.",
+  "files": [
+    {
+      "path": "README.md",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 5725,
+      "sha256": "b850668cd1f8a78f40fa190f8f66e0ae6eddec5cb4ac511b58981ccfbca90806",
+      "change_reference": "C56",
+      "purpose": "Describe the workspace, current test state, and document navigation."
+    },
+    {
+      "path": "archive/drafts/BUILD_PLAN_DRAFT.md",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 14249,
+      "sha256": "d9d171c59b835aac2050c7227d8e1eed0625567f59078a3dddcbaee3876874e3",
+      "change_reference": "C60",
+      "purpose": "Retain an earlier build-plan draft with historical status."
+    },
+    {
+      "path": "archive/drafts/BUILD_PLAN_SUBMISSION.md",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 10711,
+      "sha256": "061672683748f4dbea1d1d1d0b3f6cadfcd551a0b51c4213f725c2d6fa3d379e",
+      "change_reference": "C60",
+      "purpose": "Retain an earlier build-plan draft with historical status."
+    },
+    {
+      "path": "archive/environment/README.md",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 364,
+      "sha256": "fb41070b3f39b57400f1c2a249218739848fac5088eb47ac6249639b0a57b5af",
+      "change_reference": "C55, C75",
+      "purpose": "Explain the preserved old environment record."
+    },
+    {
+      "path": "archive/environment/pyvenv.cfg",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 178,
+      "sha256": "82526a51cb95c1accb7440d8de878ed2f5ba09b34261c8e878846a8fc3b68231",
+      "change_reference": "C55, C75",
+      "purpose": "Retain the earlier environment configuration without treating it as the active environment."
+    },
+    {
+      "path": "archive/exports/2026-10-31/BLOCK_DIAGRAM.pdf",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 46719,
+      "sha256": "8c4e52de426f5be458754d0c094d0a99eabd481eb2bbee7ef922201ae2598160",
+      "change_reference": "C59",
+      "purpose": "Preserve the dated October document or block-diagram export."
+    },
+    {
+      "path": "archive/exports/2026-10-31/BLOCK_DIAGRAM.png",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 282302,
+      "sha256": "745d178398da5c6cd6423f6842994798aa2174af41708a21ddb5f2deb5620440",
+      "change_reference": "C59",
+      "purpose": "Preserve the dated October document or block-diagram export."
+    },
+    {
+      "path": "archive/exports/2026-10-31/BOM_WORKSHEET.pdf",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 60774,
+      "sha256": "ff2533453fc8e7398e6cdde3311fe0db837a740259dac4866e3661db371f1b20",
+      "change_reference": "C59",
+      "purpose": "Preserve the dated October document or block-diagram export."
+    },
+    {
+      "path": "archive/exports/2026-10-31/BOM_WORKSHEET_MOBILE.pdf",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 61592,
+      "sha256": "c6d3ba6aff5e39cc7223b59eb325c0cd9678be04e559b2b2416f83babe844daa",
+      "change_reference": "C59",
+      "purpose": "Preserve the dated October document or block-diagram export."
+    },
+    {
+      "path": "archive/exports/2026-10-31/BUILD_PLAN_DRAFT.pdf",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 55555,
+      "sha256": "8d651f9b168387632fd7442077c71aa8d15226432369c5d41d5e46a724ebe416",
+      "change_reference": "C59",
+      "purpose": "Preserve the dated October document or block-diagram export."
+    },
+    {
+      "path": "archive/exports/2026-10-31/BUILD_PLAN_FORM.pdf",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 58946,
+      "sha256": "f7dff55b76b22b393f486cf4fa9f1939fe66836e7c613d5298ace4fa951f99e4",
+      "change_reference": "C59",
+      "purpose": "Preserve the dated October document or block-diagram export."
+    },
+    {
+      "path": "archive/exports/2026-10-31/BUILD_PLAN_SUBMISSION.pdf",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 53415,
+      "sha256": "008773d9937f63d1274e64426135453469c2921c9178fe4c47c001b4daa3338a",
+      "change_reference": "C59",
+      "purpose": "Preserve the dated October document or block-diagram export."
+    },
+    {
+      "path": "archive/exports/2026-10-31/COWRYWISE_APPLICATION.pdf",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 44677,
+      "sha256": "09f21a20a5163c4944f6e9aa1d967ccf7285a544b8130d5016d2b8c2b2ab600c",
+      "change_reference": "C59",
+      "purpose": "Preserve the dated October document or block-diagram export."
+    },
+    {
+      "path": "archive/exports/2026-10-31/FORGE_BOM_REQUEST.pdf",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 50121,
+      "sha256": "c1f0cdeccff839bad4e15f3236769533d93ef8621b58a8ff093a45b4aae6b6d4",
+      "change_reference": "C59",
+      "purpose": "Preserve the dated October document or block-diagram export."
+    },
+    {
+      "path": "archive/exports/2026-10-31/PROJECT_HANDOFF.pdf",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 50072,
+      "sha256": "f313daec3645c64e660a90dbe6fe083b9ca4ea79b162243e4b07dcdbcbe99364",
+      "change_reference": "C59",
+      "purpose": "Preserve the dated October document or block-diagram export."
+    },
+    {
+      "path": "archive/exports/2026-10-31/README.md",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 749,
+      "sha256": "1cc6b635efaa07435d0cc65656d88ca093c72874054f7f086064c72cef17d54c",
+      "change_reference": "C59",
+      "purpose": "Identify the dated PDF and image exports as historical records."
+    },
+    {
+      "path": "archive/organization-2026-11-02/README.md",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 1420,
+      "sha256": "9e7af7a128a789aa51559aed0e028ff1e70900e5e70cd23a36357bca44b576bf",
+      "change_reference": "C55",
+      "purpose": "Explain the organization, preserved originals, and reversal procedure."
+    },
+    {
+      "path": "archive/organization-2026-11-02/manifest.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 7309,
+      "sha256": "ec0e730e17228092d47d398bee69cd92c99ce08ebc3b2e92c42b0f9e77edfd86",
+      "change_reference": "C55",
+      "purpose": "Retain all original move paths, file checksums, and source-repository states."
+    },
+    {
+      "path": "archive/organization-2026-11-02/originals/BOM_WORKSHEET.md",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 17283,
+      "sha256": "4fdd206a6b2bc0d9e50fbdd5554006cc6e4acba0c36c9b88481e1fb4392dc84f",
+      "change_reference": "C55",
+      "purpose": "Preserve the original document or renderer before organization edits."
+    },
+    {
+      "path": "archive/organization-2026-11-02/originals/BOM_WORKSHEET_MOBILE.md",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 20091,
+      "sha256": "13ed74b95afbae168ba2d99879d7fe9e64ecc646d1e64f63bd913e56a8bc2fc3",
+      "change_reference": "C55",
+      "purpose": "Preserve the original document or renderer before organization edits."
+    },
+    {
+      "path": "archive/organization-2026-11-02/originals/BUILD_PLAN_DRAFT.md",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 13756,
+      "sha256": "69c1d8cecf06bb24759d887eddbf831ffccc76e6d21eb48a5077a9438a71e318",
+      "change_reference": "C55",
+      "purpose": "Preserve the original document or renderer before organization edits."
+    },
+    {
+      "path": "archive/organization-2026-11-02/originals/BUILD_PLAN_FORM.md",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 19658,
+      "sha256": "94c5b942efc978efadcf95161447ed47af0537ce8382c00241a6e7f5796ebaca",
+      "change_reference": "C55",
+      "purpose": "Preserve the original document or renderer before organization edits."
+    },
+    {
+      "path": "archive/organization-2026-11-02/originals/BUILD_PLAN_SUBMISSION.md",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 10218,
+      "sha256": "f6522c47606b621994f457c4da342c0530dccc65bdccf9984888d31beed54d47",
+      "change_reference": "C55",
+      "purpose": "Preserve the original document or renderer before organization edits."
+    },
+    {
+      "path": "archive/organization-2026-11-02/originals/COMPONENT_REVIEW.md",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 13838,
+      "sha256": "330d63825665a49abcdcbcf05cdd6a10fac4c0fc472b1b922cb3bc52cd249d99",
+      "change_reference": "C55",
+      "purpose": "Preserve the original document or renderer before organization edits."
+    },
+    {
+      "path": "archive/organization-2026-11-02/originals/COWRYWISE_APPLICATION.md",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 1579,
+      "sha256": "19ce434babab304b89429f1247214e95150f862700475f0255fb0322bd0912b2",
+      "change_reference": "C55",
+      "purpose": "Preserve the original document or renderer before organization edits."
+    },
+    {
+      "path": "archive/organization-2026-11-02/originals/FORGE_BOM_REQUEST.md",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 9560,
+      "sha256": "46710e5d09dee3254dc0d0e9f705bece3ba2d6537104e42cea7631f52c294048",
+      "change_reference": "C55",
+      "purpose": "Preserve the original document or renderer before organization edits."
+    },
+    {
+      "path": "archive/organization-2026-11-02/originals/PROJECT_HANDOFF.md",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 10673,
+      "sha256": "46d4828fde60f3e121eb7df7e6ade775faf8be67d690b10b3d3c031a319ea88d",
+      "change_reference": "C55",
+      "purpose": "Preserve the original document or renderer before organization edits."
+    },
+    {
+      "path": "archive/organization-2026-11-02/originals/PUBLIC_PAGE.md",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 2098,
+      "sha256": "2ee74fe01ae0d75a557c27d950204dc614b713b6735905337ffd3a6b446fa82b",
+      "change_reference": "C55",
+      "purpose": "Preserve the original document or renderer before organization edits."
+    },
+    {
+      "path": "archive/organization-2026-11-02/originals/render_project.py",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 12420,
+      "sha256": "98e0d6b33a941f8fd09796a87ebe6a66345063ee85c81ec844286837ed8d3738",
+      "change_reference": "C55",
+      "purpose": "Preserve the original document or renderer before organization edits."
+    },
+    {
+      "path": "archive/organization-2026-11-02/verification.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 7805,
+      "sha256": "50dbe67f943da4a7aea12e3c6a5ab02e725285a968bbb0f59541000b35fb5196",
+      "change_reference": "C55, C58",
+      "purpose": "Retain move, link, renderer, archive-protection, and unchanged-tree check results."
+    },
+    {
+      "path": "bench-tests/esp32-i2c-identify/.gitignore",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 31,
+      "sha256": "0380216fb0d643a4bf68dea6af8c365b038f54d6e786edc52e11b2fd87ee693b",
+      "change_reference": "C29, C33",
+      "purpose": "Exclude generated build files and local configurations for this standalone project."
+    },
+    {
+      "path": "bench-tests/esp32-i2c-identify/CMakeLists.txt",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 156,
+      "sha256": "d1538b67de0e12424b43a2a5443430314c7135bd9cf3b13a17b2abbad6dbef39",
+      "change_reference": "C29, C33",
+      "purpose": "Declare the standalone project or its source component for ESP-IDF."
+    },
+    {
+      "path": "bench-tests/esp32-i2c-identify/README.md",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 1187,
+      "sha256": "47bcfb1bfa3fbdd0ea516d6090640e771bb37dd946c91c1e35cdcd12ba913f87",
+      "change_reference": "C33",
+      "purpose": "Explain the address scanner and its limited diagnostic scope."
+    },
+    {
+      "path": "bench-tests/esp32-i2c-identify/main/CMakeLists.txt",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 79,
+      "sha256": "3d239175a1fa0ab56fdb32f18d89e4a795004c4bdfd08b0c9610e98582b5b9e2",
+      "change_reference": "C29, C33",
+      "purpose": "Declare the standalone project or its source component for ESP-IDF."
+    },
+    {
+      "path": "bench-tests/esp32-i2c-identify/main/main.c",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 2855,
+      "sha256": "6895d415084fdfa7aa77d980404f5dbda71bbaacf673d14237d17ba053bf604b",
+      "change_reference": "C33",
+      "purpose": "Perform three address scans and conditional identity reads without sensor-configuration writes."
+    },
+    {
+      "path": "bench-tests/esp32-i2c-identify/sdkconfig",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 38937,
+      "sha256": "663c5eaefbfc88afb56333f177dab40dd5910226a4bbc392e2d03fe322248da3",
+      "change_reference": "C07, C16, C21, C26, C75",
+      "purpose": "Retain local build settings or their earlier backup; saved values can differ from defaults."
+    },
+    {
+      "path": "bench-tests/esp32-i2c-identify/sdkconfig.defaults",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 235,
+      "sha256": "a375c64f978a97400498e594249c463a424ab2da6b6b5211ea5c629d32197641",
+      "change_reference": "C07, C16, C21, C26, C75",
+      "purpose": "Retain local build settings or their earlier backup; saved values can differ from defaults."
+    },
+    {
+      "path": "bench-tests/esp32-mpu6050/.gitignore",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 34,
+      "sha256": "a370698fd8ae586e80cfde658e272922e92d388c7b20aea357a8ca01804d0611",
+      "change_reference": "C29, C33",
+      "purpose": "Exclude generated build files and local configurations for this standalone project."
+    },
+    {
+      "path": "bench-tests/esp32-mpu6050/CMakeLists.txt",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 157,
+      "sha256": "99f92f22121e711ee9e7f54f2e69c990fb806923002360b6628bd79fbef7f561",
+      "change_reference": "C29, C33",
+      "purpose": "Declare the standalone project or its source component for ESP-IDF."
+    },
+    {
+      "path": "bench-tests/esp32-mpu6050/README.md",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 3311,
+      "sha256": "d8aba73b36f41d5862548bc93a66e87c6989df035eb9b8603848cfb6f69aef19",
+      "change_reference": "C29–C32",
+      "purpose": "Explain the standalone build, wiring, output, and test limits."
+    },
+    {
+      "path": "bench-tests/esp32-mpu6050/main/CMakeLists.txt",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 79,
+      "sha256": "3d239175a1fa0ab56fdb32f18d89e4a795004c4bdfd08b0c9610e98582b5b9e2",
+      "change_reference": "C29, C33",
+      "purpose": "Declare the standalone project or its source component for ESP-IDF."
+    },
+    {
+      "path": "bench-tests/esp32-mpu6050/main/hw123_candidate.h",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 1658,
+      "sha256": "d7396dc907c7189c3095e4bd1c49f11b6b7b72ed6d8aa54cf11df269d8d0e49c",
+      "change_reference": "C32",
+      "purpose": "Decode signed data, reject the zero payload, and apply the original-unit correction."
+    },
+    {
+      "path": "bench-tests/esp32-mpu6050/main/main.c",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 5922,
+      "sha256": "e837f7b0533cf9aa418c0dee93b46ca1b54f6f996c018d553fe7b723e5350c45",
+      "change_reference": "C29–C32",
+      "purpose": "Probe and configure the MPU6050, log raw/corrected data, and stop after consecutive read failures."
+    },
+    {
+      "path": "bench-tests/esp32-mpu6050/sdkconfig",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 38926,
+      "sha256": "cce82c375bb72ddbef6ebf341a7f410c45ee25be5da1cd27edb56d37abe2ff71",
+      "change_reference": "C07, C16, C21, C26, C75",
+      "purpose": "Retain local build settings or their earlier backup; saved values can differ from defaults."
+    },
+    {
+      "path": "bench-tests/esp32-mpu6050/sdkconfig.defaults",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 235,
+      "sha256": "a375c64f978a97400498e594249c463a424ab2da6b6b5211ea5c629d32197641",
+      "change_reference": "C07, C16, C21, C26, C75",
+      "purpose": "Retain local build settings or their earlier backup; saved values can differ from defaults."
+    },
+    {
+      "path": "bench-tests/esp32-mpu6050/tests/test_candidate.c",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 2381,
+      "sha256": "62959c0f742fa3cb71fe2a3ef5239d46856f532b3d67db1d3cdc201b70e20e24",
+      "change_reference": "C38",
+      "purpose": "Check standalone decoding, invalid data, and correction arithmetic."
+    },
+    {
+      "path": "bench-tests/sg90-mega-travel/README.md",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 7424,
+      "sha256": "6b4887ec657189308bf00aa36334f44453d03df6289296a995fb44efc66f1561",
+      "change_reference": "C41–C45",
+      "purpose": "Explain wiring, manual commands, measurement setup, and the canceled extension experiment."
+    },
+    {
+      "path": "bench-tests/sg90-mega-travel/VALIDATION.md",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 1474,
+      "sha256": "36c00c296baa14f8a805b5edac9c8ec35ccba18fcf5bae63d2509304587dde0d",
+      "change_reference": "C44, C45",
+      "purpose": "Record the restored sketch build, host tests, travel report, and physical limits."
+    },
+    {
+      "path": "bench-tests/sg90-mega-travel/make_protractor.py",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 1931,
+      "sha256": "cfb124472d79367428fa468c3d115c3ff9b42587672c390220ae74073185e7b1",
+      "change_reference": "C45",
+      "purpose": "Make the independent visual angle scale."
+    },
+    {
+      "path": "bench-tests/sg90-mega-travel/protractor.png",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 186232,
+      "sha256": "b3709d896a72e0d921de64250b1e02185088543aafaabb571b6ab44c7556a314",
+      "change_reference": "C45",
+      "purpose": "Retain the image preview of the angle scale."
+    },
+    {
+      "path": "bench-tests/sg90-mega-travel/protractor.svg",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 122888,
+      "sha256": "f2d4577c0951dd734c47bb99ddf2656f509804a8f008b798b35a297601d563d1",
+      "change_reference": "C45",
+      "purpose": "Retain the printable vector angle scale."
+    },
+    {
+      "path": "bench-tests/sg90-mega-travel/sg90-mega-travel.ino",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 8522,
+      "sha256": "c240cec0deb05308fdf69ca0503a579a6939483e455186253d054aa895ac5bb9",
+      "change_reference": "C41–C44",
+      "purpose": "Provide bounded manual SG90 pulse control, ramps, input checks, stop, and idle timeout."
+    },
+    {
+      "path": "bench-tests/sg90-mega-travel/tests/console_test.cpp",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 3585,
+      "sha256": "c46d84f0ed0ebb7814dde5d919f8c2196d2099d08769307d1cd19b2c25acdcd6",
+      "change_reference": "C45",
+      "purpose": "Check startup, ramps, commands, bounds, stop, timeout, and rejection of removed commands."
+    },
+    {
+      "path": "bench-tests/sg90-mega-travel/tests/mocks/Servo.h",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 1209,
+      "sha256": "b7feafd3a65a2d51addd63af7c4ce32c488b4e96bb9bd42b3912648c71733a34",
+      "change_reference": "C45",
+      "purpose": "Provide the host substitute for the Servo interface."
+    },
+    {
+      "path": "crazyflie-clients-python/RELEASE-VERSION",
+      "status": "changed vs clone",
+      "bytes": 29,
+      "sha256": "5517fd4954e4564aebc34527a9923bcd3d5bbade670b31dc2313419d753fea46",
+      "change_reference": "C06",
+      "purpose": "Retain the version string used by the local client installation."
+    },
+    {
+      "path": "crazyflie-clients-python/setup.py",
+      "status": "changed vs clone",
+      "bytes": 4192,
+      "sha256": "e02622f5c1e0febd79deadf3cbbf8cd234bd1ffd224ad7815af0e5218bffcc3b",
+      "change_reference": "C05",
+      "purpose": "Require setuptools below version 82 for the existing pkg_resources dependency."
+    },
+    {
+      "path": "docs/applications/COWRYWISE_APPLICATION.md",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 1579,
+      "sha256": "19ce434babab304b89429f1247214e95150f862700475f0255fb0322bd0912b2",
+      "change_reference": "C60",
+      "purpose": "Retain draft application answers and their submission limits."
+    },
+    {
+      "path": "docs/hardware/BOM_WORKSHEET.md",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 17313,
+      "sha256": "12ea6df0423c81c9755680ce17f026694463d9d0fc92fbbf2a20dcdcc3465f7b",
+      "change_reference": "C61–C64",
+      "purpose": "Record selected parts, quantities, known prices, and unresolved costs."
+    },
+    {
+      "path": "docs/hardware/BOM_WORKSHEET_MOBILE.md",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 20121,
+      "sha256": "8fc28e5ad2eae1c64be45b77601c9819d52d7e92eb7c85082a99570beea5abec",
+      "change_reference": "C58, C64",
+      "purpose": "Present the main BOM as a more readable mobile document."
+    },
+    {
+      "path": "docs/hardware/COMPONENT_REVIEW.md",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 13844,
+      "sha256": "ebdb9dfd10c4deaf23059c2eef6c1882dc319f2d08b12fc5cf8663faed81ccac",
+      "change_reference": "C61–C64",
+      "purpose": "Record component choices, power architecture, supporting parts, and required checks."
+    },
+    {
+      "path": "docs/hardware/ESP32_MPU6050_BRINGUP.md",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 15365,
+      "sha256": "607d04d35de0550fc56738fa99a4c30276241b23e162502f2e0618a5ef3ab5e9",
+      "change_reference": "C03, C29–C34",
+      "purpose": "Record board identification, clock checks, wiring, standalone startup, and axis response."
+    },
+    {
+      "path": "docs/hardware/HW123_ASSEMBLY_RECHECK_2026-11-07.md",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 8989,
+      "sha256": "fc010a6dc91991ac047424ee8ab3d98e7ae5a515896f0d189b13edb1c0399208",
+      "change_reference": "C68–C72",
+      "purpose": "Retain the soldered-module plan, GY-87 measurements, HW-123 return, and later status."
+    },
+    {
+      "path": "docs/hardware/HW123_BENCH_CALIBRATION.md",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 2720,
+      "sha256": "d1dc463ac883435d27bd19af63594cd0825fe482401e4eaaa11af31515ec67b6",
+      "change_reference": "C66",
+      "purpose": "Record the preliminary 2 November estimate from inferred faces."
+    },
+    {
+      "path": "docs/hardware/HW123_CALIBRATION_2026-11-05.md",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 3401,
+      "sha256": "0b1d36f57706ec80b050daea5494ebcb0aa826da9698a1bb1f1619720df04704",
+      "change_reference": "C22, C66",
+      "purpose": "Record the later raw six-face fit and provisional correction values."
+    },
+    {
+      "path": "docs/hardware/HW123_CORRECTION_TRIAL.md",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 7195,
+      "sha256": "01655c611906acd0c8370510023f924207dee1aa3e4037e56715d68d8cfe4765",
+      "change_reference": "C32, C38",
+      "purpose": "Describe the standalone correction, software checks, and independent test procedure."
+    },
+    {
+      "path": "docs/hardware/HW123_INT23_ATTITUDE_2026-11-07.md",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 6541,
+      "sha256": "83da1ff798a6e48751879d571b66c3958df2ee4fac7de3717734728466fb285a",
+      "change_reference": "C26, C71, C72, C76",
+      "purpose": "Record the INT23 change, static results, restored image, and later startup failures."
+    },
+    {
+      "path": "docs/hardware/HW123_VALIDATION_2026-11-05.md",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 8128,
+      "sha256": "b9e3789b902e147c217061ee1195f8b6b76348f663975e2b6325bfa0ca41d757",
+      "change_reference": "C67, C69",
+      "purpose": "Record the two correction trials and the hand-support limitation."
+    },
+    {
+      "path": "docs/hardware/HW123_VALIDATION_2026-11-07.md",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 5085,
+      "sha256": "8f16c4d51966bfbae53debed51a0be2d04af815f178eac2d49ce2cc219aad7d9",
+      "change_reference": "C67–C70",
+      "purpose": "Summarize the six directions, support conditions, repeated windows, and flat return."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-05/2026-11-04-roll-poses.txt",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 40339,
+      "sha256": "df823a6e6e5fb32bd80b09d8c1fbb2d20ab62d16b6b8c9d4bf2a6605f437e752",
+      "change_reference": "E04",
+      "purpose": "Retain the imported capture without changes."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-05/2026-11-04-slow-static.txt",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 130218,
+      "sha256": "1b615bc435db36c2ada30b924f08b90115712b3fb93828bae642a797763b82ef",
+      "change_reference": "E03",
+      "purpose": "Retain the imported capture without changes."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-05/2026-11-04-tilt-return.txt",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 43252,
+      "sha256": "2ded263ef35229669820b1a1fd65d0e211779f85c1e20a8af5d4d17b3d5ae09b",
+      "change_reference": "E04",
+      "purpose": "Retain the imported capture without changes."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-05/2026-11-04-zero-fault.txt",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 106341,
+      "sha256": "40897866b8f4b058d41df9e732f609751c586330617e050ee2a0503710bd6ba9",
+      "change_reference": "E05",
+      "purpose": "Retain the imported capture without changes."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-05/2026-11-05-connection.txt",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 129808,
+      "sha256": "a5502f73ed4ca573f086fe14f109c080b08d2b1fc944cfd108e5af36f572d306",
+      "change_reference": "E06",
+      "purpose": "Retain the imported capture without changes."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-05/2026-11-05-six-poses.txt",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 84256,
+      "sha256": "0e888f2414a73459ac8e983021d2904aca73a663d39bd3486a1aa86eae1375d2",
+      "change_reference": "E07",
+      "purpose": "Retain the imported capture without changes."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-05/correction-trial-01/NOTES.md",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 1726,
+      "sha256": "913543facb3d497a275aa0bd7a97a4bf93fff52e7755810e31f962ccbaf61952",
+      "change_reference": "E12",
+      "purpose": "Explain the setup, result, support condition, and limits for first correction trial; five consecutive read failures."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-05/correction-trial-01/markers.jsonl",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 551,
+      "sha256": "0feaf56ca88e74522970851f51d4e9dbaea070e401ac231bd37e163da0295878",
+      "change_reference": "E12",
+      "purpose": "Preserve reset, operator, and closure markers for first correction trial; five consecutive read failures."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-05/correction-trial-01/serial.log",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 69078,
+      "sha256": "28833d8ba8cccbaab63389b9fc2c7433e74f111e54cf5a1f918257328a01b9fd",
+      "change_reference": "E12",
+      "purpose": "Preserve the exact received bytes for first correction trial; five consecutive read failures."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-05/correction-trial-02/analysis.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 11653,
+      "sha256": "4f8d547351ebebac4089184480820423140c9a5811803321649ada4f39b8c126",
+      "change_reference": "E12",
+      "purpose": "Retain calculated results, exclusions, or progress metadata for second correction trial; later hand-support clarification."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-05/correction-trial-02/markers.jsonl",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 2693,
+      "sha256": "d895a6276bcacc9388d29eaaca7880a9196db7e85153f12f0ae9923af13a1227",
+      "change_reference": "E12",
+      "purpose": "Preserve reset, operator, and closure markers for second correction trial; later hand-support clarification."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-05/correction-trial-02/serial.log",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 596593,
+      "sha256": "28bfaeae49142085ec187bacdf01283dfbd9cc8b458a359c24429f6ea9caa1e6",
+      "change_reference": "E12",
+      "purpose": "Preserve the exact received bytes for second correction trial; later hand-support clarification."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-05/correction-trial-02/windows.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 612,
+      "sha256": "3e10e249642b39673b79805dffb24d73b0c003fa44b606631c7d161e433869ed",
+      "change_reference": "E12",
+      "purpose": "Retain the analysis windows and selection basis for second correction trial; later hand-support clarification."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-05/correction-trial-manifest.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 1905,
+      "sha256": "c5ba7fc04603ce656e7eb9850cf91f13d9a49ebb4e5704ed0555ea1a00371563",
+      "change_reference": "E12",
+      "purpose": "Retain software checks, capture origins, or file-integrity information for the stated evidence set."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-05/manifest.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 1426,
+      "sha256": "d68f5f5004ac1d6f9769c20f6c8ba2485c3f4cfb5600b432a9a29fa0d9294d86",
+      "change_reference": "E03–E07",
+      "purpose": "Retain software checks, capture origins, or file-integrity information for the stated evidence set."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-05/software-verification.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 1178,
+      "sha256": "41bb4e8efdac704b15352bc27da89e95b011aa71014935d28b196b08dbfbb7cc",
+      "change_reference": "E08",
+      "purpose": "Retain software checks, capture origins, or file-integrity information for the stated evidence set."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-05/t09-software/candidate-clean-build.log",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 161058,
+      "sha256": "e99a2fe764599837a805f35c4accd462f9d790cfb7805dbd474c2eb2f108133a",
+      "change_reference": "E13",
+      "purpose": "Retain compiler output or the flash result for candidate, legacy, and portable software checks."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-05/t09-software/candidate-final-build.log",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 1895,
+      "sha256": "862a2c7e9d6084c2304b4224af0cec762361f3376d685cf450331bacc9f66756",
+      "change_reference": "E13",
+      "purpose": "Retain compiler output or the flash result for candidate, legacy, and portable software checks."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-05/t09-software/legacy-bench-build.log",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 2763,
+      "sha256": "d789b7f37f89c4747e5471ffe24d0a01a29db57018d424bc3892a237cfe91ab1",
+      "change_reference": "E13",
+      "purpose": "Retain compiler output or the flash result for candidate, legacy, and portable software checks."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-05/t09-software/portable-build.log",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 14422,
+      "sha256": "01448289d4593e94321953a10b6f6e23aa155b5b289c3146f4c6e9667f3f23e3",
+      "change_reference": "E13",
+      "purpose": "Retain compiler output or the flash result for candidate, legacy, and portable software checks."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-05/t09-software/sdkconfig.hw123-candidate.snapshot",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 68550,
+      "sha256": "1e35a399fe4b132e3960a21c3ee13702d931dffc41b59eaa9824e05231bc2efd",
+      "change_reference": "E13",
+      "purpose": "Retain the actual build configuration for candidate, legacy, and portable software checks."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-05/t09-software/sdkconfig.imu-bench.snapshot",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 68519,
+      "sha256": "a3f5c69bb01b6478201b31977e658b4a560e11e37a554b643c29cc4c2ea358ee",
+      "change_reference": "E13",
+      "purpose": "Retain the actual build configuration for candidate, legacy, and portable software checks."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-05/t09-software/sdkconfig.snapshot",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 68532,
+      "sha256": "19173561b5183e552452ee4cac35fdddff49d70db207728b46d4ff41d8da19f2",
+      "change_reference": "E13",
+      "purpose": "Retain the actual build configuration for candidate, legacy, and portable software checks."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-05/t09-software/verification.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 3876,
+      "sha256": "5495207334f5546f45b562bffa17900fffcdcaf3c9209eaf22dbbfcfc1cb061e",
+      "change_reference": "E13",
+      "purpose": "Retain the stated software or build checks for candidate, legacy, and portable software checks."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/gy87-assembly-01/NOTES.md",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 1423,
+      "sha256": "8fd5d5a1ac4638692f415a14145dfa14ffd5f15a680a6d9a3469f06210b95618",
+      "change_reference": "E14",
+      "purpose": "Explain the setup, result, support condition, and limits for GY-87 startup with no MPU acknowledgment."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/gy87-assembly-01/manifest.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 624,
+      "sha256": "a9b3edaebe41f1a1a083457912faf0191a8e129bce448a30c74624d188144ba1",
+      "change_reference": "E14",
+      "purpose": "Retain evidence file sizes and checksums for GY-87 startup with no MPU acknowledgment."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/gy87-assembly-01/markers.jsonl",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 375,
+      "sha256": "ae5bfafea9f85842e95f722486d582ffd04abbd0a1bdd29b2d4a607de146731c",
+      "change_reference": "E14",
+      "purpose": "Preserve reset, operator, and closure markers for GY-87 startup with no MPU acknowledgment."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/gy87-assembly-01/serial.log",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 3559,
+      "sha256": "84d0c47a2b67ce654da8a6c0d40f836352245ac1f881b8df828b750c067ba137",
+      "change_reference": "E14",
+      "purpose": "Preserve the exact received bytes for GY-87 startup with no MPU acknowledgment."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/gy87-identify-01/NOTES.md",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 1832,
+      "sha256": "1314e0a8749ec396202a30098bff3db171c1bf9ee974a0f270deede1c8810c4b",
+      "change_reference": "E15",
+      "purpose": "Explain the setup, result, support condition, and limits for three GY-87 scans with no responding devices."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/gy87-identify-01/flash.log",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 1279,
+      "sha256": "b272bf5af289fb30f3b51f286112a0060ae7fce9f99879b5589b7df483c2adf6",
+      "change_reference": "E15",
+      "purpose": "Retain compiler output or the flash result for three GY-87 scans with no responding devices."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/gy87-identify-01/manifest.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 826,
+      "sha256": "3784d9719a71022fdf0ef01d95a79f100e7ce1bf9d62465cadfed9add1898664",
+      "change_reference": "E15",
+      "purpose": "Retain evidence file sizes and checksums for three GY-87 scans with no responding devices."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/gy87-identify-01/markers.jsonl",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 377,
+      "sha256": "7b505e05a7a69c5094b55a85d9ea9636aaa1ad2643f897a7ceb21fe0eed95829",
+      "change_reference": "E15",
+      "purpose": "Preserve reset, operator, and closure markers for three GY-87 scans with no responding devices."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/gy87-identify-01/serial.log",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 5877,
+      "sha256": "b0a4abce0a0d917cb42f39b878232b599986839291615c0c95032e5c939ab734",
+      "change_reference": "E15",
+      "purpose": "Preserve the exact received bytes for three GY-87 scans with no responding devices."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/hw123-soldered-header-down-01/NOTES.md",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 1650,
+      "sha256": "a66d7806559b9dce026c9c2511f98e2c4a089776daba6c895cfc005648eafcf7",
+      "change_reference": "E19",
+      "purpose": "Explain the setup, result, support condition, and limits for hand-supported header-down restart, measured +X."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/hw123-soldered-header-down-01/analysis.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 1958,
+      "sha256": "ba69b46e4a494e349aada8ba5a6450cf2a7e97ca6c7ff50c26a018e2ebb293f3",
+      "change_reference": "E19",
+      "purpose": "Retain calculated results, exclusions, or progress metadata for hand-supported header-down restart, measured +X."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/hw123-soldered-header-down-01/manifest.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 680,
+      "sha256": "a57edf3bee2aa1b6e3c05f0947e7217e090d0df183ea7e03176d153da8bc778b",
+      "change_reference": "E19",
+      "purpose": "Retain evidence file sizes and checksums for hand-supported header-down restart, measured +X."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/hw123-soldered-header-down-01/markers.jsonl",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 865,
+      "sha256": "2af3f8dc40c4f5dcbffa53a7c9cc245ec9112b40e2a5f170146dbc688ea8c05b",
+      "change_reference": "E19",
+      "purpose": "Preserve reset, operator, and closure markers for hand-supported header-down restart, measured +X."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/hw123-soldered-header-down-01/serial.log",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 99179,
+      "sha256": "239b76b1354a943f17ede0afb1978d17bf710b6f749e4c82ca566368ef8876b8",
+      "change_reference": "E19",
+      "purpose": "Preserve the exact received bytes for hand-supported header-down restart, measured +X."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/hw123-soldered-header-down-01/windows.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 574,
+      "sha256": "aa3931bda3c30af54461474ed10991ab1fc1b4dd2db36d6903486427ca1f9b93",
+      "change_reference": "E19",
+      "purpose": "Retain the analysis windows and selection basis for hand-supported header-down restart, measured +X."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/hw123-soldered-header-up-01/NOTES.md",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 2456,
+      "sha256": "688f23da7a6801e6768cf9d3c72983e773071cf334711faaeb5373fd1696b144",
+      "change_reference": "E18",
+      "purpose": "Explain the setup, result, support condition, and limits for hand-supported reported header-up pose, measured −X."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/hw123-soldered-header-up-01/analysis.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 2044,
+      "sha256": "56eaa135c17fd44cb31c7b895194927b202c19e992fe6b47d32e2104828558ec",
+      "change_reference": "E18",
+      "purpose": "Retain calculated results, exclusions, or progress metadata for hand-supported reported header-up pose, measured −X."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/hw123-soldered-header-up-01/manifest.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 831,
+      "sha256": "2f81442a9b72f2f19d4d7498ea3afa8f17a583911abb40af26c8c86d1d6a3174",
+      "change_reference": "E18",
+      "purpose": "Retain evidence file sizes and checksums for hand-supported reported header-up pose, measured −X."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/hw123-soldered-header-up-01/markers.jsonl",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 697,
+      "sha256": "4748ca35522b487ccb84b5e036ed36c66b8180a1d6f16390a900f456aa26757f",
+      "change_reference": "E18",
+      "purpose": "Preserve reset, operator, and closure markers for hand-supported reported header-up pose, measured −X."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/hw123-soldered-header-up-01/serial.log",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 66016,
+      "sha256": "256b3d5ff78d604d5f8245aa02b05dc077837864750b276d8afb89186d5c2d2b",
+      "change_reference": "E18",
+      "purpose": "Preserve the exact received bytes for hand-supported reported header-up pose, measured −X."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/hw123-soldered-header-up-01/windows.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 503,
+      "sha256": "120b1f7e1c6d260a9d0f13c4380eb45b258b6786334c484da7dd0dfc303c66ea",
+      "change_reference": "E18",
+      "purpose": "Retain the analysis windows and selection basis for hand-supported reported header-up pose, measured −X."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/hw123-soldered-identify-01/NOTES.md",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 826,
+      "sha256": "2906fc25af8e6359362906ea95f2789c8eb67fb0b4e8453fba187f2e16746653",
+      "change_reference": "E16",
+      "purpose": "Explain the setup, result, support condition, and limits for three successful original-HW-123 identity scans."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/hw123-soldered-identify-01/manifest.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 412,
+      "sha256": "5b3444e757d36af9d46fd669a0146eebd97ddf7172e8207d8f8b6181d9060381",
+      "change_reference": "E16",
+      "purpose": "Retain evidence file sizes and checksums for three successful original-HW-123 identity scans."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/hw123-soldered-identify-01/markers.jsonl",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 377,
+      "sha256": "ca69f280c068e066d7a7879dab32ef6b8314b7243ca9412dfcc67e0c5d3aeea7",
+      "change_reference": "E16",
+      "purpose": "Preserve reset, operator, and closure markers for three successful original-HW-123 identity scans."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/hw123-soldered-identify-01/serial.log",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 4126,
+      "sha256": "5d25feea4c980da9900dd8518db26d2ed5a4985058ee0cf35d51dceaea2d17f4",
+      "change_reference": "E16",
+      "purpose": "Preserve the exact received bytes for three successful original-HW-123 identity scans."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/hw123-soldered-motion-01/NOTES.md",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 3774,
+      "sha256": "20ca5ac5ab83e14b0a8598a9b6a6621ad0053a5756fb93e8742fcad8a7396463",
+      "change_reference": "E17",
+      "purpose": "Explain the setup, result, support condition, and limits for first soldered-HW-123 flat windows and down repeat."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/hw123-soldered-motion-01/baseline-snapshot.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 1967,
+      "sha256": "f3aab468c884851b544dd72ddfb4235b8e644aa8ad35e4cf1b6e0c4aac134b99",
+      "change_reference": "E17",
+      "purpose": "Retain the intermediate analysis of a live-log prefix for first soldered-HW-123 flat windows and down repeat."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/hw123-soldered-motion-01/flash.log",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 1307,
+      "sha256": "74787c3803b890f88906572ae949d97809100cc431e1f1184bbfb1af5c362b98",
+      "change_reference": "E17",
+      "purpose": "Retain compiler output or the flash result for first soldered-HW-123 flat windows and down repeat."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/hw123-soldered-motion-01/manifest.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 960,
+      "sha256": "6e59ce7a9c4af947d4b74b755ac1ae1ce1a334a0d93ba6136c52ff2c16e3ef05",
+      "change_reference": "E17",
+      "purpose": "Retain evidence file sizes and checksums for first soldered-HW-123 flat windows and down repeat."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/hw123-soldered-motion-01/markers.jsonl",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 1243,
+      "sha256": "65fa06c01813f9ad3ca74b110220649d36e1b5c3890ab7af1aa2b77b70a62b41",
+      "change_reference": "E17",
+      "purpose": "Preserve reset, operator, and closure markers for first soldered-HW-123 flat windows and down repeat."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/hw123-soldered-motion-01/pose-progress.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 4552,
+      "sha256": "b6e7bdc46f5176c47f6a2c8fd280494c23fd8bdacd13158fb0fda9de98a09384",
+      "change_reference": "E17",
+      "purpose": "Retain calculated results, exclusions, or progress metadata for first soldered-HW-123 flat windows and down repeat."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/hw123-soldered-motion-01/serial.log",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 429864,
+      "sha256": "4b2198f60a01d42390d2c7bc3fefa116d79aa7cfe80cbab4f490ddaca384087c",
+      "change_reference": "E17",
+      "purpose": "Preserve the exact received bytes for first soldered-HW-123 flat windows and down repeat."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/hw123-soldered-motion-01/windows.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 659,
+      "sha256": "223b5c88faa0443e4b9039e717468078eff8486b7f32361af9b7869cf0044f29",
+      "change_reference": "E17",
+      "purpose": "Retain the analysis windows and selection basis for first soldered-HW-123 flat windows and down repeat."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/hw123-soldered-motion-02/NOTES.md",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 1464,
+      "sha256": "dc62ebd019989648c09672b92c969fd08e6b5d1edb9f5d86d23f1a2471d91bb5",
+      "change_reference": "E17",
+      "purpose": "Explain the setup, result, support condition, and limits for separate hands-free flat-down repeat after reset."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/hw123-soldered-motion-02/analysis.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 1982,
+      "sha256": "02c8386c3ac5fb494be1e02da3c4890ca54a1bd5d1a553f06031844d017a943f",
+      "change_reference": "E17",
+      "purpose": "Retain calculated results, exclusions, or progress metadata for separate hands-free flat-down repeat after reset."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/hw123-soldered-motion-02/manifest.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 680,
+      "sha256": "b549910eb998344ed049c38424ee3cfbb3afce157649c8e6072d34bd845269ef",
+      "change_reference": "E17",
+      "purpose": "Retain evidence file sizes and checksums for separate hands-free flat-down repeat after reset."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/hw123-soldered-motion-02/markers.jsonl",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 672,
+      "sha256": "6c3379b1207929c8510fd06744806cc183283d92df29ace467c5dcccf80527a5",
+      "change_reference": "E17",
+      "purpose": "Preserve reset, operator, and closure markers for separate hands-free flat-down repeat after reset."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/hw123-soldered-motion-02/serial.log",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 82363,
+      "sha256": "c6b7a48028b0d33c912795b5520f2e61f149c6f65f120b986ce592e5c1466f4e",
+      "change_reference": "E17",
+      "purpose": "Preserve the exact received bytes for separate hands-free flat-down repeat after reset."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/hw123-soldered-motion-02/windows.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 322,
+      "sha256": "845e790e2851c037fc408287eebf25efb9ac22c5d3a03f56ecd8a3701943bcca",
+      "change_reference": "E17",
+      "purpose": "Retain the analysis windows and selection basis for separate hands-free flat-down repeat after reset."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/hw123-soldered-return-01/NOTES.md",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 2772,
+      "sha256": "51e406bd89387bf65e15e0839eb7e3ddf117de9e66384ebfcbce05c947871fdd",
+      "change_reference": "E22",
+      "purpose": "Explain the setup, result, support condition, and limits for continuous hands-free flat baseline and return."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/hw123-soldered-return-01/analysis.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 3383,
+      "sha256": "35b3c7844455fab5c8050891acea03c0e881bfb3f14a2733e7a970627591aef5",
+      "change_reference": "E22",
+      "purpose": "Retain calculated results, exclusions, or progress metadata for continuous hands-free flat baseline and return."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/hw123-soldered-return-01/baseline-snapshot.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 1910,
+      "sha256": "0a64af95ede3f703c5a9b0dfe7532db875ff46f96b5b7c45d0f4fc6ae432035d",
+      "change_reference": "E22",
+      "purpose": "Retain the intermediate analysis of a live-log prefix for continuous hands-free flat baseline and return."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/hw123-soldered-return-01/manifest.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 966,
+      "sha256": "b57fc9b1bf69b4f97c865932aee2934f0f243e153fbe1dc8c03e8bb743851dbc",
+      "change_reference": "E22",
+      "purpose": "Retain evidence file sizes and checksums for continuous hands-free flat baseline and return."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/hw123-soldered-return-01/markers.jsonl",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 980,
+      "sha256": "ff53f145cc9983a1670b237fc6ebd9f2553eb0b29116037b19d36a3a04b2dfc0",
+      "change_reference": "E22",
+      "purpose": "Preserve reset, operator, and closure markers for continuous hands-free flat baseline and return."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/hw123-soldered-return-01/return-comparison.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 512,
+      "sha256": "7e9c136fa3fb319298f92e1e1701298bb0d86368c47d5adf3e557eaccf585638",
+      "change_reference": "E22",
+      "purpose": "Retain calculated results, exclusions, or progress metadata for continuous hands-free flat baseline and return."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/hw123-soldered-return-01/serial.log",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 195143,
+      "sha256": "960508678396ac5b811417037b1a17bd7186f716ae31ea6121ba3c3b91c01705",
+      "change_reference": "E22",
+      "purpose": "Preserve the exact received bytes for continuous hands-free flat baseline and return."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/hw123-soldered-return-01/windows.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 584,
+      "sha256": "2900716a383db1b2551cfbe4495705b6bd19149a4cb12f463c00dcbdb5ce9c3b",
+      "change_reference": "E22",
+      "purpose": "Retain the analysis windows and selection basis for continuous hands-free flat baseline and return."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/hw123-soldered-side-01/NOTES.md",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 1102,
+      "sha256": "87cd0dc30940f5ff0ec3d3b0684fbc8cfecaf7c6afd01f45fc0464bfe3b4c3be",
+      "change_reference": "E20",
+      "purpose": "Explain the setup, result, support condition, and limits for hand-supported first side, measured +Y."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/hw123-soldered-side-01/analysis.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 2020,
+      "sha256": "4f16b16883f0cb2f69ff16f4762842c49afdf16b1860fa1797a67d4245ff2a9c",
+      "change_reference": "E20",
+      "purpose": "Retain calculated results, exclusions, or progress metadata for hand-supported first side, measured +Y."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/hw123-soldered-side-01/manifest.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 680,
+      "sha256": "06a4f01e221e5c4e917e7f4635c9cbbdd178a5ca8a2c462d0ae570a66e839313",
+      "change_reference": "E20",
+      "purpose": "Retain evidence file sizes and checksums for hand-supported first side, measured +Y."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/hw123-soldered-side-01/markers.jsonl",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 699,
+      "sha256": "9053cdd2b464b43a70d395677633a390b0ec1f904f7fe5d7075e7e7a875c33ee",
+      "change_reference": "E20",
+      "purpose": "Preserve reset, operator, and closure markers for hand-supported first side, measured +Y."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/hw123-soldered-side-01/serial.log",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 51090,
+      "sha256": "1b9840ee7e0b4e36a7430ec00f233189d5cf8c43062a90675d46b2e6ae53aa75",
+      "change_reference": "E20",
+      "purpose": "Preserve the exact received bytes for hand-supported first side, measured +Y."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/hw123-soldered-side-01/windows.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 315,
+      "sha256": "86189c53dced899732c9365a8e4628a407ef5a6889738adcee8da84ca4f541aa",
+      "change_reference": "E20",
+      "purpose": "Retain the analysis windows and selection basis for hand-supported first side, measured +Y."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/hw123-soldered-side-02/NOTES.md",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 1324,
+      "sha256": "7df9882e7b3adfdc992e93893a206c79371bdd616432710693057e4a1dea47ad",
+      "change_reference": "E21",
+      "purpose": "Explain the setup, result, support condition, and limits for hand-supported opposite side with substantial variation, measured −Y."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/hw123-soldered-side-02/analysis.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 2020,
+      "sha256": "44f0d30155bbb9672a76e99261e78dcb83ceb1a65dfc77bcc72ba0adf0fb7a88",
+      "change_reference": "E21",
+      "purpose": "Retain calculated results, exclusions, or progress metadata for hand-supported opposite side with substantial variation, measured −Y."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/hw123-soldered-side-02/manifest.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 680,
+      "sha256": "560ceaec5e487a792568b710ede4acea39a09785173f2183ce0815b7d8a62905",
+      "change_reference": "E21",
+      "purpose": "Retain evidence file sizes and checksums for hand-supported opposite side with substantial variation, measured −Y."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/hw123-soldered-side-02/markers.jsonl",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 685,
+      "sha256": "8d1e3fb4d3781708b99c3c32caf9c496293d1de160388cb04c5adf423d04f4a9",
+      "change_reference": "E21",
+      "purpose": "Preserve reset, operator, and closure markers for hand-supported opposite side with substantial variation, measured −Y."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/hw123-soldered-side-02/serial.log",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 58702,
+      "sha256": "c76ff1b8042f8da5fd371501e880e42314e1f4bc5b2fef308423c328f9485891",
+      "change_reference": "E21",
+      "purpose": "Preserve the exact received bytes for hand-supported opposite side with substantial variation, measured −Y."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/hw123-soldered-side-02/windows.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 311,
+      "sha256": "6d0f343bc6830b4bb0e83021a3329085d8974956811d4a11c2aeb5bc336950ee",
+      "change_reference": "E21",
+      "purpose": "Retain the analysis windows and selection basis for hand-supported opposite side with substantial variation, measured −Y."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/i2c-identify-build/build.log",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 71873,
+      "sha256": "7af9a10b6e3b1033a5d7db270348d62e9307670e91100f9a4a33c49357a42c0e",
+      "change_reference": "E15",
+      "purpose": "Retain compiler output or the flash result for address-scanner build and initial failed flash attempt."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/i2c-identify-build/first-flash-attempt.log",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 237,
+      "sha256": "e020263900f1632c4309bee53b11141fb210ca25fcbfe98e8eec2447f75dea49",
+      "change_reference": "E15",
+      "purpose": "Retain compiler output or the flash result for address-scanner build and initial failed flash attempt."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/i2c-identify-build/verification.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 1244,
+      "sha256": "2786762d445b8454dff88e43b42b92baf8c26f59d9a2cba589c207182dbe17d7",
+      "change_reference": "E15",
+      "purpose": "Retain the stated software or build checks for address-scanner build and initial failed flash attempt."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/int23-analysis/analyze.py",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 3503,
+      "sha256": "e0aedefcdc189cdd86d050a0e3ad18fcd7ea6a2c26f3e68fdfd21afa2e659548",
+      "change_reference": "C37",
+      "purpose": "Calculate attitude statistics and report faults and read counters for attitude-log analysis source and its checksum."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/int23-analysis/manifest.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 151,
+      "sha256": "a7f89d21b938e39af3a4fc315f547ad5147f243b727221dafce6c4a6b604b95a",
+      "change_reference": "C37",
+      "purpose": "Retain evidence file sizes and checksums for attitude-log analysis source and its checksum."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/int23-attitude-fast-01/NOTES.md",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 1633,
+      "sha256": "0446afbb5ee6587a40de5ad2854a4871655c1882e346d276e10e117b8dbe9d45",
+      "change_reference": "E25",
+      "purpose": "Explain the setup, result, support condition, and limits for six-minute INT23 fast static attitude run."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/int23-attitude-fast-01/analysis.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 4664,
+      "sha256": "261cd2d9747b31fddfbe15262055e4615570a3d9e3812bbe85307c662954f45c",
+      "change_reference": "E25",
+      "purpose": "Retain calculated results, exclusions, or progress metadata for six-minute INT23 fast static attitude run."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/int23-attitude-fast-01/flash.log",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 1406,
+      "sha256": "1b8c2b6cbc6018f8dbbaef30dbf94460da15850a4f363b4a621f51dca980ee13",
+      "change_reference": "E25",
+      "purpose": "Retain compiler output or the flash result for six-minute INT23 fast static attitude run."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/int23-attitude-fast-01/manifest.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 942,
+      "sha256": "2883e8453b45f4e729f5842096f9e5d3f6aaee02d1a681c103192455127b9b97",
+      "change_reference": "E25",
+      "purpose": "Retain evidence file sizes and checksums for six-minute INT23 fast static attitude run."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/int23-attitude-fast-01/markers.jsonl",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 566,
+      "sha256": "dedbb0a23cd43dd399b43a669780024829c4addccc59e2e86e7f4ba62d799ea0",
+      "change_reference": "E25",
+      "purpose": "Preserve reset, operator, and closure markers for six-minute INT23 fast static attitude run."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/int23-attitude-fast-01/sdkconfig",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 68561,
+      "sha256": "87d7746c03fae8199da4ec3d210a853c802d8fe7e29e84ea557ae82760a37f85",
+      "change_reference": "E25",
+      "purpose": "Retain the actual build configuration for six-minute INT23 fast static attitude run."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/int23-attitude-fast-01/serial.log",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 295770,
+      "sha256": "4f07940c33b34223df767ca5e05f267d6d30ebe8bb07d77291026348f264158d",
+      "change_reference": "E25",
+      "purpose": "Preserve the exact received bytes for six-minute INT23 fast static attitude run."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/int23-attitude-fast-01/windows.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 215,
+      "sha256": "85c4a47f91f95c98a3011deaa1acc8e63279221f6771cf42da438b403ad9f7cd",
+      "change_reference": "E25",
+      "purpose": "Retain the analysis windows and selection basis for six-minute INT23 fast static attitude run."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/int23-attitude-slow-01/NOTES.md",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 2065,
+      "sha256": "70fd98448466f2129832f5b8ef283bc47153b4aed704db93438c1c2d833d727b",
+      "change_reference": "E24",
+      "purpose": "Explain the setup, result, support condition, and limits for six-minute INT23 slow static attitude run."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/int23-attitude-slow-01/analysis.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 5596,
+      "sha256": "45a1898b9f68c9bc6d56dfcaaabb0decd1410d53758c91a03f955da492252034",
+      "change_reference": "E24",
+      "purpose": "Retain calculated results, exclusions, or progress metadata for six-minute INT23 slow static attitude run."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/int23-attitude-slow-01/flash.log",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 1531,
+      "sha256": "9e4a82befe0a4cdf3f122848f02d2d8c573eea28f676e5063eae9fbd3f5f082e",
+      "change_reference": "E24",
+      "purpose": "Retain compiler output or the flash result for six-minute INT23 slow static attitude run."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/int23-attitude-slow-01/manifest.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 942,
+      "sha256": "683ea42c76638fe9e2e92cb9612b605cc735ffd08c8a325d6adddd3a04454d87",
+      "change_reference": "E24",
+      "purpose": "Retain evidence file sizes and checksums for six-minute INT23 slow static attitude run."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/int23-attitude-slow-01/markers.jsonl",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 573,
+      "sha256": "8ec033bb39a16ce7c1c371f670bc2df04f98d1b57101237436ff13ca8785f213",
+      "change_reference": "E24",
+      "purpose": "Preserve reset, operator, and closure markers for six-minute INT23 slow static attitude run."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/int23-attitude-slow-01/sdkconfig",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 68550,
+      "sha256": "78ae1eb204229b30191a21cb4f5f4efdf20c8ecee3eea777ab1bce60ba20651a",
+      "change_reference": "E24",
+      "purpose": "Retain the actual build configuration for six-minute INT23 slow static attitude run."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/int23-attitude-slow-01/serial.log",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 269315,
+      "sha256": "cda28feb72bf904bf0f2ed999f02c3756b486d15ac1017c4ec9a857476103cad",
+      "change_reference": "E24",
+      "purpose": "Preserve the exact received bytes for six-minute INT23 slow static attitude run."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/int23-attitude-slow-01/windows.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 276,
+      "sha256": "da963cbfb40289b2490fc0aa3cbf9d879d8b285142380772d4880738247223b0",
+      "change_reference": "E24",
+      "purpose": "Retain the analysis windows and selection basis for six-minute INT23 slow static attitude run."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/int23-attitude-tilt-return-01/NOTES.md",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 1483,
+      "sha256": "39531144a7150a00cc8f6a81b2145d13a178eaac17f6b5b1c8744f510709598c",
+      "change_reference": "E27",
+      "purpose": "Explain the setup, result, support condition, and limits for I2C timeout before the tilt test could start."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/int23-attitude-tilt-return-01/analysis.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 2060,
+      "sha256": "8e17b532a7a87f07fb8291e9ea90223f05ee19a88df00d59cd451320263e0771",
+      "change_reference": "E27",
+      "purpose": "Retain calculated results, exclusions, or progress metadata for I2C timeout before the tilt test could start."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/int23-attitude-tilt-return-01/manifest.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 679,
+      "sha256": "d7f26d61d96fd2c4f0b1a1874fff974cd0fcf378420a4eb98e5891999e9cb938",
+      "change_reference": "E27",
+      "purpose": "Retain evidence file sizes and checksums for I2C timeout before the tilt test could start."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/int23-attitude-tilt-return-01/markers.jsonl",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 545,
+      "sha256": "42ee86b0905cff6e88c8668f0e710006002ea4de864a8f3b67af1073d03dff0f",
+      "change_reference": "E27",
+      "purpose": "Preserve reset, operator, and closure markers for I2C timeout before the tilt test could start."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/int23-attitude-tilt-return-01/serial.log",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 4627,
+      "sha256": "0ee2c547364003c975ecf47966a02e1c648b4758e2fd60b06cc6ad063a585725",
+      "change_reference": "E27",
+      "purpose": "Preserve the exact received bytes for I2C timeout before the tilt test could start."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/int23-attitude-tilt-return-01/windows.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 390,
+      "sha256": "466c06f51d45713ac0ade086c8a9da7aa7bc229eb86592d4553b007626e792ba",
+      "change_reference": "E27",
+      "purpose": "Retain the analysis windows and selection basis for I2C timeout before the tilt test could start."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/int23-attitude-tilt-return-02/NOTES.md",
+      "status": "added during audit after authorized startup retry",
+      "bytes": 1150,
+      "sha256": "e5586cb39ad22ee91d36ad488d3d289973c2622cac98139d68cbff874c754949",
+      "change_reference": "E28",
+      "purpose": "Explain the setup, result, support condition, and limits for one startup retry with unreadable serial bytes."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/int23-attitude-tilt-return-02/manifest.json",
+      "status": "added during audit after authorized startup retry",
+      "bytes": 546,
+      "sha256": "0d3261664e414c0dfb011e52f1a1f5f7ae907237cceefbb900b1b5d1a82c91fa",
+      "change_reference": "E28",
+      "purpose": "Retain evidence file sizes and checksums for one startup retry with unreadable serial bytes."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/int23-attitude-tilt-return-02/markers.jsonl",
+      "status": "added during audit after authorized startup retry",
+      "bytes": 400,
+      "sha256": "c14ae934178fbd992d80bd8c4c1abccefddeb86af77b49aa1f0dd7f1c4610a9c",
+      "change_reference": "E28",
+      "purpose": "Preserve reset, operator, and closure markers for one startup retry with unreadable serial bytes."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/int23-attitude-tilt-return-02/result.json",
+      "status": "added during audit after authorized startup retry",
+      "bytes": 349,
+      "sha256": "66f31e3c02ff5b84ae55862cf73cc55945120afd71ebb0b7febb3a464fa6efb9",
+      "change_reference": "E28",
+      "purpose": "Record unknown startup state and the unreadable serial-byte result for one startup retry with unreadable serial bytes."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/int23-attitude-tilt-return-02/serial.log",
+      "status": "added during audit after authorized startup retry",
+      "bytes": 145524,
+      "sha256": "d5cc42790285eca2dcc4420557b3d50688f4455b5d24906e6db08c2819b11243",
+      "change_reference": "E28",
+      "purpose": "Preserve the exact received bytes for one startup retry with unreadable serial bytes."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/int23-candidate-build/build.log",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 143805,
+      "sha256": "88e7c9850ee3f54d944399175b3e5f7a27d2c7b441fd97e2b9b0acee07f1f53d",
+      "change_reference": "E23",
+      "purpose": "Retain compiler output or the flash result for INT23 slow build, configuration, and source checks."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/int23-candidate-build/fresh-defaults-check.log",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 13550,
+      "sha256": "8048812878ee9c99884279b7f8cce3bf7e86c74bcd675ecc97272027df47a544",
+      "change_reference": "E23",
+      "purpose": "Retain compiler output or the flash result for INT23 slow build, configuration, and source checks."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/int23-candidate-build/manifest.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 567,
+      "sha256": "a1f719dca1ae46c17cecff6a90c34cbf406e2b6899938c6f91343416de093293",
+      "change_reference": "E23",
+      "purpose": "Retain evidence file sizes and checksums for INT23 slow build, configuration, and source checks."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/int23-candidate-build/sdkconfig",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 68550,
+      "sha256": "78ae1eb204229b30191a21cb4f5f4efdf20c8ecee3eea777ab1bce60ba20651a",
+      "change_reference": "E23",
+      "purpose": "Retain the actual build configuration for INT23 slow build, configuration, and source checks."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/int23-candidate-build/verification.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 1175,
+      "sha256": "dc5cb3101f4606a4794ddee0db814c1157bb6a92e7ce8612d95b55af44f56d39",
+      "change_reference": "E23",
+      "purpose": "Retain the stated software or build checks for INT23 slow build, configuration, and source checks."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/int23-fast-build/build.log",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 159870,
+      "sha256": "eeef2660108cbdeee8c3469bf86a038f1ceacf141590db3d332c836adef751fa",
+      "change_reference": "E23",
+      "purpose": "Retain compiler output or the flash result for INT23 fast build and configuration checks."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/int23-fast-build/manifest.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 420,
+      "sha256": "d172e1250bcc9c3b85d7e96ebcdf04561704ca92a333767aa49e8cd8a259c7f2",
+      "change_reference": "E23",
+      "purpose": "Retain evidence file sizes and checksums for INT23 fast build and configuration checks."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/int23-fast-build/sdkconfig",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 68561,
+      "sha256": "87d7746c03fae8199da4ec3d210a853c802d8fe7e29e84ea557ae82760a37f85",
+      "change_reference": "E23",
+      "purpose": "Retain the actual build configuration for INT23 fast build and configuration checks."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/int23-fast-build/verification.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 521,
+      "sha256": "d63d678b65a9adc32b4f40c6a6b4c70cbdca04a700c26bab01e71898190372a4",
+      "change_reference": "E23",
+      "purpose": "Retain the stated software or build checks for INT23 fast build and configuration checks."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/int23-slow-restored-01/NOTES.md",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 1213,
+      "sha256": "9f130a9c706edb496dc5f4a5d874093e6f98519658079f68ce093e3a9e95cf92",
+      "change_reference": "E26",
+      "purpose": "Explain the setup, result, support condition, and limits for restored slow-image flash and startup check."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/int23-slow-restored-01/analysis.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 4454,
+      "sha256": "e5c982e4b845a5f8b97d5aa124d4d207ad453f5c7d43b5d2287d3a93846518c1",
+      "change_reference": "E26",
+      "purpose": "Retain calculated results, exclusions, or progress metadata for restored slow-image flash and startup check."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/int23-slow-restored-01/flash.log",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 1404,
+      "sha256": "5914672edc236a8657507007931137c5f540bfceb1539756bae917137c2d183c",
+      "change_reference": "E26",
+      "purpose": "Retain compiler output or the flash result for restored slow-image flash and startup check."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/int23-slow-restored-01/manifest.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 678,
+      "sha256": "cf56cd19e96309890353426a7cfe41e9956aa39281cbb1ee106601e36f656703",
+      "change_reference": "E26",
+      "purpose": "Retain evidence file sizes and checksums for restored slow-image flash and startup check."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/int23-slow-restored-01/markers.jsonl",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 401,
+      "sha256": "53f513beccdf61d782892b7b79d176c90b3d880436168f005955ae0964419653",
+      "change_reference": "E26",
+      "purpose": "Preserve reset, operator, and closure markers for restored slow-image flash and startup check."
+    },
+    {
+      "path": "docs/hardware/evidence/2026-11-07/int23-slow-restored-01/serial.log",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 39799,
+      "sha256": "be1a4c63273f14319c59ac312383e0eeb134eb612b7c0fd5dce62f6edfee997a",
+      "change_reference": "E26",
+      "purpose": "Preserve the exact received bytes for restored slow-image flash and startup check."
+    },
+    {
+      "path": "docs/hardware/imu-fixture-review/README.md",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 15391,
+      "sha256": "a5ea016c2fcef2d4b13ed5f2aebe0318e7265b369d9e801ee3affd1396c2b451",
+      "change_reference": "C46–C50",
+      "purpose": "Explain Review A, the payload clarification, and the later actuator decision."
+    },
+    {
+      "path": "docs/hardware/imu-fixture-review/concept-sheet-1.svg",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 73054,
+      "sha256": "97c3fcca647fd9d37936ef19aa8e225780b9c19f55916ff81fcde37a039f167f",
+      "change_reference": "C46–C50",
+      "purpose": "Retain a vector concept-review drawing."
+    },
+    {
+      "path": "docs/hardware/imu-fixture-review/concept-sheet-2.svg",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 117115,
+      "sha256": "63e8596ed0e63aa1a2b72c0a9d99df6669b93583d3999d4d095ce5e632f2b4f9",
+      "change_reference": "C46–C50",
+      "purpose": "Retain a vector concept-review drawing."
+    },
+    {
+      "path": "docs/hardware/imu-fixture-review/parameters.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 1823,
+      "sha256": "0063af566aa99d38f43c5319b25e0916a2ee686e78d65ff102fa1931e8f134c4",
+      "change_reference": "C46–C50",
+      "purpose": "Retain provisional dimensions, payload assumptions, travel limits, and required physical measurements."
+    },
+    {
+      "path": "docs/hardware/imu-fixture-review/pose_table.csv",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 267,
+      "sha256": "e009a9314b47ae90c74166d1258e15f3b819bd79d3acb8f397a230eae7b446c3",
+      "change_reference": "C46–C50",
+      "purpose": "Retain the calculated face-to-joint-angle table."
+    },
+    {
+      "path": "docs/hardware/imu-fixture-review/review-1.png",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 250521,
+      "sha256": "07652b08963fb9e42781a5c0e2be2c10030660bd7e167defb9e6d970530e32e0",
+      "change_reference": "C46–C50",
+      "purpose": "Retain a rendered preview of a concept-review page."
+    },
+    {
+      "path": "docs/hardware/imu-fixture-review/review-2.png",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 264506,
+      "sha256": "59ec3900febb547be143a05f2509a5bfe62bfb8b78e4a73b37ffb3868f617b07",
+      "change_reference": "C46–C50",
+      "purpose": "Retain a rendered preview of a concept-review page."
+    },
+    {
+      "path": "docs/hardware/imu-fixture-review/review-b/alternative-kinematics.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 2956,
+      "sha256": "ac93d5502f0f889cdf3b6d9a95e0f7de5045ddf4035408e5e8737c05fd504648",
+      "change_reference": "C52",
+      "purpose": "Retain exact pose calculations for the alternative arrangements."
+    },
+    {
+      "path": "docs/hardware/imu-fixture-review/review-b/engineering-review.md",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 24194,
+      "sha256": "7d5f606c45c9372bd93ef411847bc9ee5313e3c099236373531c47b34f396267",
+      "change_reference": "C51–C54",
+      "purpose": "Explain revised geometry, actuator alternatives, mounting, accuracy targets, and review limits."
+    },
+    {
+      "path": "docs/hardware/imu-fixture-review/review-b/exploratory-search-best.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 390,
+      "sha256": "529a2bf55ee0f6458cc2e245706292d52810e7e77b1dab3d7fbc9d1798cd3291",
+      "change_reference": "C53",
+      "purpose": "Retain the bounded numerical search source or result; it is not an impossibility proof."
+    },
+    {
+      "path": "docs/hardware/imu-fixture-review/review-b/exploratory-search.py",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 1063,
+      "sha256": "97c717a92f80703887d07b02b137d6fa10b27db976229df86b17a3344a1e11ed",
+      "change_reference": "C53",
+      "purpose": "Retain the bounded numerical search source or result; it is not an impossibility proof."
+    },
+    {
+      "path": "docs/hardware/imu-fixture-review/review-b/parameters.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 2040,
+      "sha256": "8aa84d6a64b0b4ce467fc7f628f1ee5323dafdea87e075c876c26104c23d0033",
+      "change_reference": "C51–C54",
+      "purpose": "Retain provisional dimensions, payload assumptions, travel limits, and required physical measurements."
+    },
+    {
+      "path": "docs/hardware/imu-fixture-review/review-b/pose_table.csv",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 267,
+      "sha256": "e009a9314b47ae90c74166d1258e15f3b819bd79d3acb8f397a230eae7b446c3",
+      "change_reference": "C51–C54",
+      "purpose": "Retain the calculated face-to-joint-angle table."
+    },
+    {
+      "path": "docs/hardware/imu-fixture-review/review-b/review-1.png",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 236207,
+      "sha256": "fa5b9d1d22a6a2351340e1cc1de03e9fd531c59997a29155ec65e0c8e7e75070",
+      "change_reference": "C51–C54",
+      "purpose": "Retain a rendered preview of a concept-review page."
+    },
+    {
+      "path": "docs/hardware/imu-fixture-review/review-b/review-2.png",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 317210,
+      "sha256": "b1617948bc0570b43494b44a435d9d551983b0324218b7220efeb141cded14ac",
+      "change_reference": "C51–C54",
+      "purpose": "Retain a rendered preview of a concept-review page."
+    },
+    {
+      "path": "docs/hardware/imu-fixture-review/review-b/review-3.png",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 248367,
+      "sha256": "0c0da4a2ac6fb3777e88d1935137d46c6d8126248bcd6c3fc8f23374fbf74414",
+      "change_reference": "C51–C54",
+      "purpose": "Retain a rendered preview of a concept-review page."
+    },
+    {
+      "path": "docs/hardware/imu-fixture-review/review-b/review-4.png",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 237108,
+      "sha256": "05bf8472f1de8d83e8454d06ddd33bf04c64480413b548ec1ef09a967776e79f",
+      "change_reference": "C51–C54",
+      "purpose": "Retain a rendered preview of a concept-review page."
+    },
+    {
+      "path": "docs/hardware/imu-fixture-review/review-b/review-5.png",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 274893,
+      "sha256": "18fb94635e358011172c886d5cde491dd61d5991c5a59559d84c877d2d2628b8",
+      "change_reference": "C51–C54",
+      "purpose": "Retain a rendered preview of a concept-review page."
+    },
+    {
+      "path": "docs/hardware/imu-fixture-review/review-b/sheet-1.svg",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 20896,
+      "sha256": "63ea944ae3316abddf88b1b3e8881bc24bdd77d64c0f71efb37cf668c4beb0d6",
+      "change_reference": "C51–C54",
+      "purpose": "Retain a vector concept-review drawing."
+    },
+    {
+      "path": "docs/hardware/imu-fixture-review/review-b/sheet-2.svg",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 14990,
+      "sha256": "8f26105189db90d333d504d8bdc9084207d9fba23b7c1c43b84dcdac697b6beb",
+      "change_reference": "C51–C54",
+      "purpose": "Retain a vector concept-review drawing."
+    },
+    {
+      "path": "docs/hardware/imu-fixture-review/review-b/sheet-3.svg",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 79864,
+      "sha256": "977e6d2c276ce75873afd7ff2301be6addb3383eab02735394e1ad1bf21e6748",
+      "change_reference": "C51–C54",
+      "purpose": "Retain a vector concept-review drawing."
+    },
+    {
+      "path": "docs/hardware/imu-fixture-review/review-b/sheet-4.svg",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 126599,
+      "sha256": "0c9a1511d95162d8ea25af4d74e592f28c4b3cfdf8e8bc52389169c8df5be94c",
+      "change_reference": "C51–C54",
+      "purpose": "Retain a vector concept-review drawing."
+    },
+    {
+      "path": "docs/hardware/imu-fixture-review/review-b/sheet-5.svg",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 30970,
+      "sha256": "a656db84da4fb866999ff3cd5c32d47482a1c899a90ac24abb097200599c8015",
+      "change_reference": "C51–C54",
+      "purpose": "Retain a vector concept-review drawing."
+    },
+    {
+      "path": "docs/hardware/imu-fixture-review/review-b/verification.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 8813,
+      "sha256": "4e431eb8ddb22e0df0814d502315974819da64a0a3e61d1ff476ba7a48ccd859",
+      "change_reference": "C51–C54",
+      "purpose": "Retain pose calculations and limited rigid-envelope clearance results."
+    },
+    {
+      "path": "docs/hardware/imu-fixture-review/sg90-180-decision.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 2491,
+      "sha256": "5dd83a9eb3b5cb5f9acb5532b144e4a2573b9f37fb1f14b9e93cd0ef6ac224be",
+      "change_reference": "C50",
+      "purpose": "Retain the 180° actuator decision and the calculated three-SG90 alternative."
+    },
+    {
+      "path": "docs/hardware/imu-fixture-review/sg90-180-decision.md",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 3449,
+      "sha256": "0107c6982466f0b44db4f60670fbd1b84c0e5eadbed5886a28f02c910cb2e54c",
+      "change_reference": "C50",
+      "purpose": "Retain the 180° actuator decision and the calculated three-SG90 alternative."
+    },
+    {
+      "path": "docs/hardware/imu-fixture-review/verification.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 7670,
+      "sha256": "f2cce40619c2ad60736acbf8441323fe52e489ac7f8575837922379c50eb3b26",
+      "change_reference": "C46–C50",
+      "purpose": "Retain pose calculations and limited rigid-envelope clearance results."
+    },
+    {
+      "path": "docs/planning/BUILD_PLAN_FORM.md",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 20742,
+      "sha256": "3249cf178ce70cbea8710c40e0e00c4f00fcb06c63ae27dd24adf01672a89b1d",
+      "change_reference": "C60–C64",
+      "purpose": "Record the selected build scope, schedule, team work, and cost limits."
+    },
+    {
+      "path": "docs/planning/PROJECT_EVIDENCE.md",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 12676,
+      "sha256": "46c8e24935a3daed5d2a99fce2d01d682aae541ca18bdb9f064e5a89bda86632",
+      "change_reference": "C65",
+      "purpose": "Link evidence records E01–E28 and the earlier project decisions."
+    },
+    {
+      "path": "docs/planning/PROJECT_HANDOFF.md",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 16345,
+      "sha256": "2db3c3c27fb7b13fd4a65fb2497c9aa3da840e8536f2ff9d1807940aa4830260",
+      "change_reference": "C65",
+      "purpose": "Record the latest state and the information required to resume work."
+    },
+    {
+      "path": "docs/planning/PROJECT_TRACKER.md",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 34367,
+      "sha256": "63dccf0451af4b2e29597e8d8934a4541f424a39691e0e9f153a10315cd6823c",
+      "change_reference": "C65",
+      "purpose": "Record task IDs, completed work, evidence, owners, dependencies, and remaining tests."
+    },
+    {
+      "path": "docs/procurement/FORGE_BOM_REQUEST.md",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 9606,
+      "sha256": "806ecd3a8f5fe7b0b36722c7fda6636f491567560242e5d786966e74f41d2aa3",
+      "change_reference": "C60, C64",
+      "purpose": "Provide the request for exact supplier parts, prices, stock, and delivery information."
+    },
+    {
+      "path": "docs/public/PUBLIC_PAGE.md",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 2098,
+      "sha256": "2ee74fe01ae0d75a557c27d950204dc614b713b6735905337ffd3a6b446fa82b",
+      "change_reference": "C60",
+      "purpose": "Describe the kit, audience, learning path, and current prototype limits."
+    },
+    {
+      "path": "esp-drone/.gitignore",
+      "status": "changed vs clone",
+      "bytes": 502,
+      "sha256": "4a2ee42256dea504c19d09aa13190c80d6d2dee000751fa771ca51320acb3b67",
+      "change_reference": "C27",
+      "purpose": "Exclude generated bench files from Git status."
+    },
+    {
+      "path": "esp-drone/README.md",
+      "status": "changed vs clone",
+      "bytes": 3067,
+      "sha256": "f014a58d104914c7765e13e2252da078b6f1047b712e397d42818b188ed9033e",
+      "change_reference": "C28",
+      "purpose": "Link the firmware README to the local Kubit setup guide."
+    },
+    {
+      "path": "esp-drone/build-hw123-candidate/ESPDrone.bin",
+      "status": "local generated artifact",
+      "bytes": 259184,
+      "sha256": "9597c964e20587415c79348fa6848844dc02390ac5861e47c0b1bd9b6839f579",
+      "change_reference": "C40, C75",
+      "purpose": "Retain a compiled firmware image; its target and configuration must match the intended board."
+    },
+    {
+      "path": "esp-drone/build-imu-bench/ESPDrone.bin",
+      "status": "local generated artifact",
+      "bytes": 258976,
+      "sha256": "8edc24767c8a2b4b464b1d2bdc8a670de301885c33439ecc596a18e2f5b07eb9",
+      "change_reference": "C40, C75",
+      "purpose": "Retain a compiled firmware image; its target and configuration must match the intended board."
+    },
+    {
+      "path": "esp-drone/build/ESPDrone.bin",
+      "status": "local generated artifact",
+      "bytes": 765392,
+      "sha256": "03b55c18c6a09276f4b3eb37173b283d480f3877aafc9900ef878eae95e045df",
+      "change_reference": "C40, C75",
+      "purpose": "Retain a compiled firmware image; its target and configuration must match the intended board."
+    },
+    {
+      "path": "esp-drone/components/core/crazyflie/CMakeLists.txt",
+      "status": "changed vs clone",
+      "bytes": 5016,
+      "sha256": "90abd2e8dd1fca80ce1a3546d03430b3b12bffd50a820ea023615f942a884bf7",
+      "change_reference": "C09",
+      "purpose": "Include the new attitude-bench source in the component build."
+    },
+    {
+      "path": "esp-drone/components/core/crazyflie/hal/interface/hw123_bench_candidate.h",
+      "status": "added vs clone",
+      "bytes": 976,
+      "sha256": "41a267b3be632d8fe2c99a67094dc2f22090b78b304e6771dfaca67292c95ed6",
+      "change_reference": "C13, C22",
+      "purpose": "Provide the zero-payload check and per-axis correction helper."
+    },
+    {
+      "path": "esp-drone/components/core/crazyflie/hal/interface/sensors_mpu6050_hm5883L_ms5611.h",
+      "status": "changed vs clone",
+      "bytes": 2088,
+      "sha256": "976a277963430cb04e0b5ef69f1ac051fe50373382a51e7b7bf280f567ce2fc6",
+      "change_reference": "C10",
+      "purpose": "Declare the bench sample type, queue-read function, and read counters."
+    },
+    {
+      "path": "esp-drone/components/core/crazyflie/hal/src/sensors_mpu6050_hm5883L_ms5611.c",
+      "status": "changed vs clone",
+      "bytes": 39554,
+      "sha256": "c4414afb936de5176139047fc1874620b4ad28edb09287946695e9ee06a3041c",
+      "change_reference": "C10–C25",
+      "purpose": "Add bench data checks, native axes, correction, rate/filter settings, range checks, and queue output."
+    },
+    {
+      "path": "esp-drone/components/core/crazyflie/modules/interface/imu_bench.h",
+      "status": "added vs clone",
+      "bytes": 60,
+      "sha256": "9b5ee2b2725f516cbb91895a3a2bb532ce4a30c1c4bd7c33e9f1060effadd08a",
+      "change_reference": "C09",
+      "purpose": "Declare the diagnostic initialization function."
+    },
+    {
+      "path": "esp-drone/components/core/crazyflie/modules/src/imu_bench.c",
+      "status": "added vs clone",
+      "bytes": 4989,
+      "sha256": "5dd2a60c2b2d5d74124301ad8e23a98bb9cdee6db32b22ea45e5333ab04e345c",
+      "change_reference": "C09, C20, C25, C26",
+      "purpose": "Run the attitude diagnostic, enforce stop limits, and report actual pins and telemetry."
+    },
+    {
+      "path": "esp-drone/components/core/crazyflie/modules/src/system.c",
+      "status": "changed vs clone",
+      "bytes": 9252,
+      "sha256": "6fae291f9014c566e8bef732c8643316bddbcf161746e97713d0e0b85c7e3a3c",
+      "change_reference": "C08, C19",
+      "purpose": "Start the optional bench and report an unarmed state in that mode."
+    },
+    {
+      "path": "esp-drone/components/drivers/i2c_bus/i2c_drv.c",
+      "status": "changed vs clone",
+      "bytes": 3826,
+      "sha256": "0d838891740a031e0fb7b51136371d99147c3ddfcacecd9702c4251740daf2a0",
+      "change_reference": "C16",
+      "purpose": "Select 100 kHz for the sensor bus in slow mode; retain 400 kHz otherwise."
+    },
+    {
+      "path": "esp-drone/dependencies.lock",
+      "status": "local generated artifact",
+      "bytes": 952,
+      "sha256": "fd64ade04852f717860f584112401aa483e3bfe760e9aea0eacfa82fb1c60533",
+      "change_reference": "C75",
+      "purpose": "Retain the resolved component dependency versions for the local build."
+    },
+    {
+      "path": "esp-drone/docs/kubit-esp32.md",
+      "status": "added vs clone",
+      "bytes": 5580,
+      "sha256": "c90fc02dfb6b062d84a206fa08fe001368c18eea8f43e5c771ecdf40e11854f9",
+      "change_reference": "C28",
+      "purpose": "Explain the classic ESP32 configuration, build procedure, and integration limits."
+    },
+    {
+      "path": "esp-drone/docs/kubit-hw123-integration.md",
+      "status": "added vs clone",
+      "bytes": 7563,
+      "sha256": "00263152129d9dc73cf423190a367a517ad96c74934752f1f26ae6a811fbc88b",
+      "change_reference": "C21–C26",
+      "purpose": "Explain the candidate pipeline, separate builds, INT23 change, and hardware limits."
+    },
+    {
+      "path": "esp-drone/docs/kubit-imu-bench.md",
+      "status": "added vs clone",
+      "bytes": 16441,
+      "sha256": "aba0eee6632a788bbe7d914c3e507601a6fba0e186cae33a22771eb778fb0d03",
+      "change_reference": "C28",
+      "purpose": "Explain bench wiring, calibration, operation, and dated hardware results."
+    },
+    {
+      "path": "esp-drone/main/Kconfig.projbuild",
+      "status": "changed vs clone",
+      "bytes": 16817,
+      "sha256": "661dcacb8398e6ae709c80696ff4bd38bef0737bdebd79522b905dddb9de2cd7",
+      "change_reference": "C08, C16, C21",
+      "purpose": "Add the bench, slow-mode, and correction-candidate options."
+    },
+    {
+      "path": "esp-drone/sdkconfig",
+      "status": "local build settings",
+      "bytes": 68532,
+      "sha256": "19173561b5183e552452ee4cac35fdddff49d70db207728b46d4ff41d8da19f2",
+      "change_reference": "C07, C16, C21, C26, C75",
+      "purpose": "Retain local build settings or their earlier backup; saved values can differ from defaults."
+    },
+    {
+      "path": "esp-drone/sdkconfig.defaults",
+      "status": "local build settings",
+      "bytes": 1289,
+      "sha256": "a06930beda13a8c7478ca11ebce1637fde5c886263b9ebb83bb933af7901dad4",
+      "change_reference": "C07, C16, C21, C26, C75",
+      "purpose": "Retain local build settings or their earlier backup; saved values can differ from defaults."
+    },
+    {
+      "path": "esp-drone/sdkconfig.defaults.esp32",
+      "status": "added vs clone",
+      "bytes": 916,
+      "sha256": "dd0e0abec92bfe71b6da8ef1db31d516bf723070c3bd5895f8be53a9b302f2ce",
+      "change_reference": "C07",
+      "purpose": "Select the classic ESP32 portable-safe diagnostic defaults."
+    },
+    {
+      "path": "esp-drone/sdkconfig.defaults.esp32p4",
+      "status": "local build settings",
+      "bytes": 212,
+      "sha256": "caad07e06b4894e846375c916a08d927ce131a88ed81a2202d9da40d95f07a2d",
+      "change_reference": "C07, C16, C21, C26, C75",
+      "purpose": "Retain local build settings or their earlier backup; saved values can differ from defaults."
+    },
+    {
+      "path": "esp-drone/sdkconfig.defaults.esp32s2",
+      "status": "local build settings",
+      "bytes": 100,
+      "sha256": "de56871bedf991ed6132cfa2908d35efa5332c29b56fd9359d7604f4f0a059ae",
+      "change_reference": "C07, C16, C21, C26, C75",
+      "purpose": "Retain local build settings or their earlier backup; saved values can differ from defaults."
+    },
+    {
+      "path": "esp-drone/sdkconfig.defaults.esp32s3",
+      "status": "local build settings",
+      "bytes": 100,
+      "sha256": "22db9e96823fcd1fa723abfb1342677fa55107b8e073f4b2c46f3c2969513bfc",
+      "change_reference": "C07, C16, C21, C26, C75",
+      "purpose": "Retain local build settings or their earlier backup; saved values can differ from defaults."
+    },
+    {
+      "path": "esp-drone/sdkconfig.defaults.esp32s31",
+      "status": "local build settings",
+      "bytes": 248,
+      "sha256": "5f12439efca645428fb06ea178ad7d4b6f48c63808f3b0d9b6b47e7200410da6",
+      "change_reference": "C07, C16, C21, C26, C75",
+      "purpose": "Retain local build settings or their earlier backup; saved values can differ from defaults."
+    },
+    {
+      "path": "esp-drone/sdkconfig.defaults.hw123-candidate",
+      "status": "added vs clone",
+      "bytes": 274,
+      "sha256": "73c3f60d2208e983d35ba2794e5e9a1a8625bb57d75251e3b9eba70d60efdfc6",
+      "change_reference": "C21, C26",
+      "purpose": "Enable the measured-unit correction and select INT23 for the current candidate."
+    },
+    {
+      "path": "esp-drone/sdkconfig.defaults.imu-bench",
+      "status": "added vs clone",
+      "bytes": 387,
+      "sha256": "c913c8c537225b9773635bcd25c741faec879e905f838c8712d151431e58ebde",
+      "change_reference": "C08, C16",
+      "purpose": "Select the legacy slow sensor bench with SDA21, SCL22, and INT19."
+    },
+    {
+      "path": "esp-drone/sdkconfig.hw123-candidate",
+      "status": "local build settings",
+      "bytes": 68550,
+      "sha256": "78ae1eb204229b30191a21cb4f5f4efdf20c8ecee3eea777ab1bce60ba20651a",
+      "change_reference": "C07, C16, C21, C26, C75",
+      "purpose": "Retain local build settings or their earlier backup; saved values can differ from defaults."
+    },
+    {
+      "path": "esp-drone/sdkconfig.imu-bench",
+      "status": "local build settings",
+      "bytes": 68519,
+      "sha256": "a3f5c69bb01b6478201b31977e658b4a560e11e37a554b643c29cc4c2ea358ee",
+      "change_reference": "C07, C16, C21, C26, C75",
+      "purpose": "Retain local build settings or their earlier backup; saved values can differ from defaults."
+    },
+    {
+      "path": "esp-drone/sdkconfig.old",
+      "status": "local build settings",
+      "bytes": 75455,
+      "sha256": "84cb183fe9ae1e6a611a65a8dd974183f6b27fb329d165457f261f61fcb25016",
+      "change_reference": "C07, C16, C21, C26, C75",
+      "purpose": "Retain local build settings or their earlier backup; saved values can differ from defaults."
+    },
+    {
+      "path": "esp-drone/tests/test_hw123_pipeline.py",
+      "status": "added vs clone",
+      "bytes": 5753,
+      "sha256": "ff499137726020a5650dd4e3269079cb0e44e027bc1e6c7ba60fa304ac93253e",
+      "change_reference": "C39",
+      "purpose": "Check actual processing code in candidate and legacy paths with host substitutes."
+    },
+    {
+      "path": "firmware-archives/esp32s3-diagnostic-2026-10-31/README.md",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 494,
+      "sha256": "4539357dcc3fbbda736486f48a37c1ad1ac3e66cdbb43b6a366965d1420d61dc",
+      "change_reference": "C04",
+      "purpose": "Preserve the earlier ESP32-S3 build, configuration, dependency, or flash-layout record."
+    },
+    {
+      "path": "firmware-archives/esp32s3-diagnostic-2026-10-31/build/ESPDrone.bin",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 762864,
+      "sha256": "8c722b470f54129ef23b28b6af0513df785a3cdb6c98f72aad73878686053a67",
+      "change_reference": "C04",
+      "purpose": "Preserve the earlier ESP32-S3 build, configuration, dependency, or flash-layout record."
+    },
+    {
+      "path": "firmware-archives/esp32s3-diagnostic-2026-10-31/build/bootloader/bootloader.bin",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 22528,
+      "sha256": "36cf073a580483bd6880681c811a454257a1c6165e03f32842bb63b23fcee5e3",
+      "change_reference": "C04",
+      "purpose": "Preserve the earlier ESP32-S3 build, configuration, dependency, or flash-layout record."
+    },
+    {
+      "path": "firmware-archives/esp32s3-diagnostic-2026-10-31/build/flash_args",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 145,
+      "sha256": "213bd8042b3f93f3f78ea20ff683be45f0db6f83703ed85304e70153f127d05f",
+      "change_reference": "C04",
+      "purpose": "Preserve the earlier ESP32-S3 build, configuration, dependency, or flash-layout record."
+    },
+    {
+      "path": "firmware-archives/esp32s3-diagnostic-2026-10-31/build/flasher_args.json",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 907,
+      "sha256": "15c2d2ecb89178519ab2ce04bb06b03dac2e044e886707e1370576139acf635a",
+      "change_reference": "C04",
+      "purpose": "Preserve the earlier ESP32-S3 build, configuration, dependency, or flash-layout record."
+    },
+    {
+      "path": "firmware-archives/esp32s3-diagnostic-2026-10-31/build/partition_table/partition-table.bin",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 3072,
+      "sha256": "7f00b6c042a89b15b0cac534f82ed988caf29278ff5700b0c511eb1b5bb7c820",
+      "change_reference": "C04",
+      "purpose": "Preserve the earlier ESP32-S3 build, configuration, dependency, or flash-layout record."
+    },
+    {
+      "path": "firmware-archives/esp32s3-diagnostic-2026-10-31/dependencies.lock",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 954,
+      "sha256": "989529180d24d30b6e159128e2888eb44ac9aeb627ffd304b6a52e47124a7264",
+      "change_reference": "C04",
+      "purpose": "Preserve the earlier ESP32-S3 build, configuration, dependency, or flash-layout record."
+    },
+    {
+      "path": "firmware-archives/esp32s3-diagnostic-2026-10-31/sdkconfig",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 75455,
+      "sha256": "84cb183fe9ae1e6a611a65a8dd974183f6b27fb329d165457f261f61fcb25016",
+      "change_reference": "C04",
+      "purpose": "Preserve the earlier ESP32-S3 build, configuration, dependency, or flash-layout record."
+    },
+    {
+      "path": "firmware-archives/esp32s3-diagnostic-2026-10-31/sdkconfig.old",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 67448,
+      "sha256": "b3bbfaf1d21636258b67d0b679828b3761dd966eaa9e7a55312cf19cd5a57ab1",
+      "change_reference": "C04",
+      "purpose": "Preserve the earlier ESP32-S3 build, configuration, dependency, or flash-layout record."
+    },
+    {
+      "path": "output/pdf/imu-fixture-actuator-concept-review-b.pdf",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 90418,
+      "sha256": "a3b31be1ddf00f5f870e95543a93eec1cba077ab796f15537510adbc97844902",
+      "change_reference": "C51–C54",
+      "purpose": "Retain the printable fixture concept-review document."
+    },
+    {
+      "path": "output/pdf/imu-fixture-concept-review.pdf",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 74672,
+      "sha256": "566c7d51c53558641b969cf28dd83569383e911eb014f7b2bcb754fc87fa9c53",
+      "change_reference": "C46–C49",
+      "purpose": "Retain the printable fixture concept-review document."
+    },
+    {
+      "path": "references/hardware/ESP32_DevKit_38pin_Pinout.jpg",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 416037,
+      "sha256": "332e152fa42488f4d9219b77a7295b41bf4f13670db42b2e93e69107059dd2cc",
+      "change_reference": "C55",
+      "purpose": "Retain the controller pinout reference image at its organized path."
+    },
+    {
+      "path": "tools/analyze_hw123_trial.py",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 5553,
+      "sha256": "51a099a6b00a17e98df1f5f9bc898478a29e820053315e28cdb2800accbada5d",
+      "change_reference": "C36",
+      "purpose": "Analyze explicit standalone windows and report faults and excluded sample rows."
+    },
+    {
+      "path": "tools/capture_hw123_trial.py",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 3255,
+      "sha256": "2e593a6d4abf108c4b82fa909ac25d7457abee99c036c5ff93e480f4cf11de5d",
+      "change_reference": "C35",
+      "purpose": "Preserve serial bytes and operator markers with one initial reset."
+    },
+    {
+      "path": "tools/esp32_clock_check.py",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 2825,
+      "sha256": "169d4297e569cc46a549f7fd33f7498ef0edbb5a3f4264139698d0fdac00553c",
+      "change_reference": "C34",
+      "purpose": "Read and report the controller clock-estimate inputs without flash or eFuse writes."
+    },
+    {
+      "path": "tools/imu_fixture_review.py",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 25859,
+      "sha256": "e509633d07e276c4dbf951f443d831af509c78002f95660ff7824631125df4d1",
+      "change_reference": "C46–C49",
+      "purpose": "Calculate the first fixture model, check selected paths, and make review drawings."
+    },
+    {
+      "path": "tools/imu_fixture_review_b.py",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 24435,
+      "sha256": "9d7e6ad764ad115d4c2c39bf1390204ab21c420a4d0d47d95fb76b70c09e9f42",
+      "change_reference": "C51–C54",
+      "purpose": "Check the revised fixture and actuator alternatives, and make five review sheets."
+    },
+    {
+      "path": "tools/render_project.py",
+      "status": "retained workspace file; no original Git baseline",
+      "bytes": 15742,
+      "sha256": "e81991ac5e200fd215ca8e5e0f234ecd8be82ea7a52d370233608b4ee1cd151c",
+      "change_reference": "C57, C58",
+      "purpose": "Render selected documents, adjust links, update the mobile BOM, and protect archives."
+    }
+  ],
+  "file_count": 280,
+  "audit_added_files_note": "The initial snapshot had 275 files. Five E28 files were added after the user authorized a startup retry. Audit deliverables are listed separately in FILE_INDEX.md."
+}
