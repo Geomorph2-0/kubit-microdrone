@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kubit — One-Motor Bench Wiring</title>
+  <style>
+    :root { color-scheme: light; --ink:#182235; --muted:#536174; --line:#d9e2eb; --red:#d43b35; --blue:#1764b0; --green:#177a58; --amber:#fff4d9; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:#f2f5f8; color:var(--ink); font:16px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; }
+    main { max-width:1240px; margin:auto; padding:28px 20px 56px; }
+    h1 { margin:0 0 6px; font-size:clamp(1.8rem,3vw,2.5rem); line-height:1.15; }
+    h2 { margin:0 0 14px; font-size:1.24rem; }
+    p { margin:0 0 14px; }
+    .subtitle { color:var(--muted); max-width:76ch; }
+    .notice { background:var(--amber); border:1px solid #e7bf62; border-left:5px solid #cc8e16; border-radius:10px; padding:13px 16px; margin:20px 0; }
+    .card { background:#fff; border:1px solid var(--line); border-radius:14px; box-shadow:0 4px 18px #17263a0a; padding:22px; margin:18px 0; }
+    .diagram-scroll { overflow-x:auto; }
+    svg { display:block; width:100%; min-width:900px; height:auto; }
+    .wire { fill:none; stroke:var(--ink); stroke-width:4; stroke-linecap:round; stroke-linejoin:round; }
+    .positive { stroke:var(--red); }
+    .ground { stroke:var(--blue); }
+    .signal { stroke:var(--green); }
+    .box { fill:#fff; stroke:var(--ink); stroke-width:2.4; rx:10; }
+    .node { fill:var(--ink); }
+    .node-pos { fill:var(--red); }
+    .node-gnd { fill:var(--blue); }
+    .label { fill:var(--ink); font:600 21px system-ui,sans-serif; }
+    .small { fill:var(--muted); font:17px system-ui,sans-serif; }
+    .tiny { fill:var(--muted); font:15px system-ui,sans-serif; }
+    .red-text { fill:var(--red); }
+    .blue-text { fill:var(--blue); }
+    .green-text { fill:var(--green); }
+    .part { fill:#f6f9fc; stroke:var(--ink); stroke-width:2; }
+    .resistor { fill:#e8f5ee; stroke:var(--green); stroke-width:2; }
+    table { width:100%; border-collapse:collapse; }
+    th,td { padding:10px 12px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top; }
+    th { background:#f4f7fa; }
+    .notes { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:18px; }
+    .notes section { background:#f7fafc; border:1px solid var(--line); border-radius:10px; padding:14px 16px; }
+    .notes h3 { margin:0 0 8px; font-size:1rem; }
+    ul { margin:0; padding-left:20px; }
+    li + li { margin-top:6px; }
+    a { color:#125aa0; }
+    @media print { body { background:#fff; } main { max-width:none; padding:0; } .card { box-shadow:none; break-inside:avoid; } .diagram-scroll { overflow:visible; } svg { min-width:0; } }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>One-motor electrical connection</h1>
+    <p class="subtitle">Kubit classic ESP32 bench test · one two-wire brushed motor · AO3400 low-side switch · no charger</p>
+  </header>
+
+  <aside class="notice" role="note">
+    <strong>Reset check passed with replacement AO3400 — 11 November 2026:</strong> the user reports that the motor now stays off while EN/reset is pressed. The first AO3400 measured 30.9 Ω gate-to-source and was replaced. A motor pulse using the replacement has not yet been reported. For any further assembly, verify the gate-to-source pull-down and repeat the reset-off check before commanding a motor pulse.
+  </aside>
+
+  <section class="card" aria-labelledby="motor-title">
+    <h2 id="motor-title">Motor and power circuit</h2>
+    <div class="diagram-scroll">
+      <svg viewBox="0 0 1200 840" role="img" aria-labelledby="motor-svg-title motor-svg-desc">
+        <title id="motor-svg-title">One brushed motor driven by AO3400 from ESP32 GPIO25</title>
+        <desc id="motor-svg-desc">Bench supply positive goes to motor positive, flyback diode cathode, 100 nanofarad motor capacitor, and 330 microfarad bulk capacitor. Motor negative goes to AO3400 drain and flyback diode anode. AO3400 source, ESP32 ground, supply negative, and capacitor negative share ground. GPIO25 reaches gate through 150 ohms, and 10 kilohms connects gate to source.</desc>
+
+        <!-- Bench supply and positive rail -->
+        <rect class="box" x="36" y="110" width="205" height="194" />
+        <text class="label" x="61" y="155">Motor supply</text>
+        <text class="small" x="61" y="185">Current limited</text>
+        <text class="small" x="61" y="209">Motor rated voltage</text>
+        <text class="label red-text" x="185" y="247">+</text>
+        <text class="label blue-text" x="185" y="286">−</text>
+        <path class="wire positive" d="M241 240 H1108" />
+        <path class="wire positive" d="M241 240 H275" />
+        <text class="small red-text" x="399" y="221">MOTOR +</text>
+
+        <!-- Motor and switched negative node -->
+        <path class="wire positive" d="M520 240 V327" />
+        <circle class="part" cx="520" cy="380" r="53" />
+        <text class="label" x="508" y="388">M</text>
+        <path class="wire" d="M520 433 V478 H1025" />
+        <path class="wire" d="M520 478 V540" />
+        <text class="small" x="540" y="461">MOTOR − / switched node</text>
+        <circle class="node-pos" cx="520" cy="240" r="6" />
+        <circle class="node" cx="520" cy="478" r="6" />
+
+        <!-- Flyback diode: box carries unmistakable polarity words -->
+        <path class="wire positive" d="M760 240 V318" />
+        <rect class="part" x="671" y="318" width="178" height="116" rx="9" />
+        <text class="label" x="694" y="351">Flyback diode</text>
+        <text class="small red-text" x="689" y="379">stripe / cathode ↑</text>
+        <text class="small" x="693" y="407">anode ↓</text>
+        <path class="wire" d="M760 434 V478" />
+        <circle class="node-pos" cx="760" cy="240" r="6" />
+        <circle class="node" cx="760" cy="478" r="6" />
+
+        <!-- Brush suppression capacitor -->
+        <path class="wire positive" d="M953 240 V338" />
+        <rect class="part" x="875" y="338" width="156" height="92" rx="9" />
+        <text class="label" x="895" y="372">100 nF</text>
+        <text class="small" x="895" y="400">ceramic ≥25 V</text>
+        <path class="wire" d="M953 430 V478" />
+        <circle class="node-pos" cx="953" cy="240" r="6" />
+        <circle class="node" cx="953" cy="478" r="6" />
+        <text class="tiny" x="851" y="512">Place at motor terminals</text>
+
+        <!-- AO3400 -->
+        <rect class="box" x="449" y="540" width="145" height="122" />
+        <text class="label" x="477" y="578">AO3400</text>
+        <text class="small" x="486" y="607">MOSFET</text>
+        <text class="tiny" x="539" y="532">D</text>
+        <text class="tiny green-text" x="429" y="624">G</text>
+        <text class="tiny blue-text" x="539" y="682">S</text>
+        <path class="wire ground" d="M520 662 V750" />
+
+        <!-- GPIO and gate resistor -->
+        <rect class="box" x="38" y="477" width="220" height="187" />
+        <text class="label" x="63" y="521">ESP32 DevKit</text>
+        <text class="small" x="63" y="551">Powered by USB</text>
+        <text class="small green-text" x="80" y="619">GPIO25</text>
+        <text class="small blue-text" x="80" y="651">GND</text>
+        <path class="wire signal" d="M258 613 H307" />
+        <rect class="resistor" x="307" y="595" width="94" height="36" rx="7" />
+        <text class="small green-text" x="322" y="620">150 Ω</text>
+        <path class="wire signal" d="M401 613 H449" />
+        <circle class="node" cx="422" cy="613" r="6" />
+
+        <!-- Gate-to-source pull-down, explicitly on gate side of 150 ohms -->
+        <path class="wire signal" d="M422 613 V667" />
+        <rect class="resistor" x="403" y="667" width="38" height="55" rx="6" />
+        <text class="small green-text" x="347" y="701">10 kΩ</text>
+        <path class="wire ground" d="M422 722 V750" />
+        <text class="tiny" x="310" y="578">Gate resistor</text>
+        <text class="tiny" x="287" y="739">Gate-to-source pull-down</text>
+
+        <!-- Bulk capacitor on supply rails -->
+        <path class="wire positive" d="M1108 240 V556" />
+        <rect class="part" x="1040" y="556" width="136" height="100" rx="9" />
+        <text class="small" x="1052" y="588">330 µF</text>
+        <text class="tiny" x="1052" y="614">≥10 V</text>
+        <text class="tiny red-text" x="1052" y="640">+ at top</text>
+        <path class="wire ground" d="M1108 656 V750" />
+        <circle class="node-pos" cx="1108" cy="240" r="6" />
+
+        <!-- Shared ground rail -->
+        <path class="wire ground" d="M241 280 H275 V750 H1108" />
+        <path class="wire ground" d="M258 644 H275" />
+        <text class="small blue-text" x="700" y="781">SHARED GROUND: supply − · AO3400 source · ESP32 GND</text>
+        <circle class="node-gnd" cx="422" cy="750" r="6" />
+        <circle class="node-gnd" cx="520" cy="750" r="6" />
+        <circle class="node-gnd" cx="1108" cy="750" r="6" />
+      </svg>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="sensor-title">
+    <h2 id="sensor-title">Existing HW-123 / MPU-6050 sensor wiring</h2>
+    <table>
+      <thead><tr><th>ESP32 DevKit</th><th>HW-123 pin</th><th>Purpose</th></tr></thead>
+      <tbody>
+        <tr><td>3V3</td><td>VCC</td><td>Sensor power on the working bench assembly</td></tr>
+        <tr><td>GND</td><td>GND</td><td>Same ground as AO3400 source and motor supply −</td></tr>
+        <tr><td>GPIO21</td><td>SDA</td><td>I²C data</td></tr>
+        <tr><td>GPIO22</td><td>SCL</td><td>I²C clock</td></tr>
+        <tr><td>GPIO23</td><td>INT</td><td>Current soldered attitude-bench wiring; unused by the one-motor test firmware</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <div class="notes">
+    <section>
+      <h3>Before applying motor power</h3>
+      <ul>
+        <li>Remove the propeller and secure the motor.</li>
+        <li>Check the 10 kΩ gate-to-source pull-down and confirm reset keeps the motor off.</li>
+        <li>Confirm diode stripe at motor + and capacitor polarity.</li>
+        <li>Do not carry motor current through breadboard rails or Dupont leads.</li>
+      </ul>
+    </section>
+    <section>
+      <h3>What the test firmware does</h3>
+      <ul>
+        <li><a href="../../bench-tests/esp32-one-motor/README.md">One-motor test instructions</a> use GPIO25.</li>
+        <li>Typing <code>t</code> gives one 200 ms pulse; after resetting, <code>l</code> gives one run capped at 2 seconds. <code>s</code> stops a running pulse early.</li>
+        <li>The sensor remains wired but this firmware does not read it.</li>
+        <li>The ESP32 uses USB; the current-limited motor supply is separate.</li>
+      </ul>
+    </section>
+  </div>
+  <p class="subtitle" style="margin-top:20px">MOSFET pin orientation and ratings: <a href="https://www.aosmd.com/sites/default/files/res/datasheets/AO3400.pdf">AOS AO3400 datasheet</a>. Verify the marking and physical orientation of the delivered part.</p>
+</main>
+</body>
+</html>
