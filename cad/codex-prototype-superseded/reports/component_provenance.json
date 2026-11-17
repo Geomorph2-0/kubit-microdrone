@@ -1,0 +1,84 @@
+{
+  "status": "Reference models, not physical measurements",
+  "units": "mm",
+  "inspection_method": "Direct STEP entity inspection: planar PCB vertices, cylindrical hole surfaces, and assembly placement transforms. Not a general CAD-kernel certification.",
+  "sources": [
+    {
+      "path": "/home/rbj/Downloads/MPU 6050 IMU.STEP",
+      "sha256": "c67011fa9bed3a96a83ca408cd1691c90e65d240777660caf256b245d947cfcc",
+      "bytes": 2163022,
+      "use": "IMU reference; exclude all pin-header instances"
+    },
+    {
+      "path": "/home/rbj/Documents/cad-resources/esp32-38-pines-esp-wroom-32-1.snapshot.6/PCB_ESP32-38Pines.step",
+      "sha256": "188a490de857fb21dfb1550e3d92ac3cba728103da293a824dfd1b78735f8550",
+      "bytes": 18662740,
+      "use": "ESP32 reference; omit pins in final preset"
+    }
+  ],
+  "esp32": {
+    "pcb_xyz_in_native_axes": [
+      28,
+      1.5,
+      55
+    ],
+    "pcb_solid_entity": 608,
+    "mount_hole_diameter": 2.25,
+    "mount_centres_native_xz": [
+      [
+        -12.5,
+        -26
+      ],
+      [
+        -12.5,
+        26
+      ],
+      [
+        12.5,
+        -26
+      ],
+      [
+        12.5,
+        26
+      ]
+    ],
+    "header_projection": 5.5,
+    "modeled_header_pitch": 2.5,
+    "shield_top_from_pcb_underside": 4.6,
+    "shield_width_length": [
+      15.5,
+      17.1
+    ],
+    "shield_center_frame_y": 11.723713351,
+    "usb_overhang_beyond_pcb": 0.4813
+  },
+  "imu": {
+    "pcb_length_width_thickness": [
+      21.1074,
+      15.748,
+      1.143
+    ],
+    "pcb_solid_entity": 222,
+    "headerless_envelope": [
+      21.1074,
+      15.748,
+      2.743
+    ],
+    "mount_hole_diameter": 3.1115,
+    "mount_hole_spacing": 15.5575
+  },
+  "user_reported": {
+    "imu_headers_removed": true,
+    "imu_centered_on_shield": true,
+    "insulating_spacer_mm": 1,
+    "former_imu_header_edge": "left; interpreted in top view with USB at bottom",
+    "esp32_test_headers": true,
+    "esp32_final_headers": false
+  },
+  "limitations": [
+    "Solder fillets, actual wire routes and adhesive compression not represented.",
+    "The IMU reference is not yet dimensionally cross-checked against the physical HW-123.",
+    "ESP32 model uses 2.5 mm pin pitch; do not use it as a pin-spacing manufacturing template.",
+    "Frame axes: X=native X, Y=-native Z, Z=native Y."
+  ]
+}

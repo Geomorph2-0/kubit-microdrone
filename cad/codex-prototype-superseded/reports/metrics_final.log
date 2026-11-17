@@ -1,0 +1,5 @@
+ECHO: status = "UNVERIFIED PROTOTYPE", preset = "final"
+ECHO: motor_spacing = 60, diagonal = 84.8528, prop_envelope = 105
+ECHO: board_z = 5.5, stack_top = 13.843, blade_low = 24, stack_blade_gap = 10.157, remaining_after_wiring_and_flex = 6.157
+ECHO: pin_or_solder_to_strap = 0.5, battery_ground_gap = 4.3, auxiliary_ground_gap = 3
+ECHO: DATA = [60, 45, 3, 5.5, 13.843, 24, 2, 2, 16.2, 69.5, 6.5, 1.2, 1, 6, 12, 25, 52, 5.6, 18, [16, 32, 8], [16, 32, 8], -1, 28, 55, 1.5, 15.5, 17.1, 11.7237, 4.6, 15.748, 21.1074, 2.743, 11.1, 5.5, 2.5, 8.5, 20, 3, 2, 0, 0, 0]

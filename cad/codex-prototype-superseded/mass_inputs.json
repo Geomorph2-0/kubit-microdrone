@@ -1,0 +1,27 @@
+{
+  "status": "Incomplete measurement worksheet; null means unknown, never zero",
+  "printed_material": "PETG",
+  "printed_set_measured_mass_g": {"test": null, "final": null},
+  "battery_offset_mm": [0, 0],
+  "total_static_thrust_gf": null,
+  "thrust_test_loaded_voltage_v": null,
+  "components": [
+    {"name": "ESP32 including its present headers/solder", "mass_g": null, "position": "esp32"},
+    {"name": "Headerless IMU", "mass_g": null, "position": "imu"},
+    {"name": "IMU adhesive/insulation", "mass_g": null, "position": "imu"},
+    {"name": "Motor front left", "mass_g": null, "position": "motor_fl"},
+    {"name": "Motor front right", "mass_g": null, "position": "motor_fr"},
+    {"name": "Motor rear left", "mass_g": null, "position": "motor_rl"},
+    {"name": "Motor rear right", "mass_g": null, "position": "motor_rr"},
+    {"name": "Propeller front left", "mass_g": null, "position": "prop_fl"},
+    {"name": "Propeller front right", "mass_g": null, "position": "prop_fr"},
+    {"name": "Propeller rear left", "mass_g": null, "position": "prop_rl"},
+    {"name": "Propeller rear right", "mass_g": null, "position": "prop_rr"},
+    {"name": "BETAFPV battery", "mass_g": 13.99, "position": "battery", "source": "manufacturer nominal; replace with measured mass"},
+    {"name": "Complete left power assembly", "mass_g": null, "position": "aux_left"},
+    {"name": "Complete right power assembly", "mass_g": null, "position": "aux_right"},
+    {"name": "Fasteners", "mass_g": null, "xyz_mm": [0, 0, 0]},
+    {"name": "Remaining wires, connectors and solder", "mass_g": null, "xyz_mm": [0, 0, 0]},
+    {"name": "Battery straps/pads and motor bands", "mass_g": null, "xyz_mm": [0, 0, 0]}
+  ]
+}

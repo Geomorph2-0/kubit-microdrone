@@ -1,0 +1,375 @@
+{
+  "status": "UNVERIFIED PROTOTYPE",
+  "source_sha256": "983c76de2f19b9d8654a4b0e132d92b184efe05fcbe619dad3c43ccf45de42f8",
+  "mesh_weld_tolerance_mm": 1e-05,
+  "density_g_cm3": {
+    "PLA": 1.24,
+    "PETG": 1.27
+  },
+  "meshes": {
+    "prototype_frame": {
+      "file": "exports/prototype_frame.stl",
+      "sha256": "06837092c5c88063956857af2a085f08429745762df50c9b4cfb085b6c26ada1",
+      "triangles": 11656,
+      "components": 1,
+      "watertight_edge_check": true,
+      "consistent_winding": true,
+      "degenerate_faces": 0,
+      "bounds_mm": [
+        [
+          -35.95,
+          -35.95,
+          0.0
+        ],
+        [
+          35.95,
+          35.95,
+          11.0
+        ]
+      ],
+      "volume_mm3": 5029.897,
+      "centroid_mm": [
+        -0.0,
+        -0.0,
+        2.8152
+      ],
+      "solid_material_mass_g": {
+        "PLA": 6.237,
+        "PETG": 6.388
+      }
+    },
+    "prototype_spacers_test": {
+      "file": "exports/prototype_spacers_test.stl",
+      "sha256": "de0c04557bf7659a28e4c97897c265360d6f557a924be7913126d73f03f2b0a6",
+      "triangles": 2048,
+      "components": 4,
+      "watertight_edge_check": true,
+      "consistent_winding": true,
+      "degenerate_faces": 0,
+      "bounds_mm": [
+        [
+          -2.4,
+          -2.4,
+          0.0
+        ],
+        [
+          11.4,
+          11.4,
+          7.5
+        ]
+      ],
+      "volume_mm3": 417.553,
+      "centroid_mm": [
+        4.5,
+        4.5,
+        3.75
+      ],
+      "solid_material_mass_g": {
+        "PLA": 0.518,
+        "PETG": 0.53
+      }
+    },
+    "prototype_spacers_final": {
+      "file": "exports/prototype_spacers_final.stl",
+      "sha256": "fdd613b9a548d55507ae8bc5ba27ac4c7bd6d57d18b11dee8f7740999443bfe2",
+      "triangles": 2048,
+      "components": 4,
+      "watertight_edge_check": true,
+      "consistent_winding": true,
+      "degenerate_faces": 0,
+      "bounds_mm": [
+        [
+          -2.4,
+          -2.4,
+          0.0
+        ],
+        [
+          11.4,
+          11.4,
+          2.5
+        ]
+      ],
+      "volume_mm3": 139.184,
+      "centroid_mm": [
+        4.5,
+        4.5,
+        1.25
+      ],
+      "solid_material_mass_g": {
+        "PLA": 0.173,
+        "PETG": 0.177
+      }
+    },
+    "prototype_legs": {
+      "file": "exports/prototype_legs.stl",
+      "sha256": "48e6251af3c34fc3d646dc38cfe189de7a9a52668b3dc9c3e8a8206994087da8",
+      "triangles": 2048,
+      "components": 4,
+      "watertight_edge_check": true,
+      "consistent_winding": true,
+      "degenerate_faces": 0,
+      "bounds_mm": [
+        [
+          -2.8,
+          -2.8,
+          0.0
+        ],
+        [
+          12.8,
+          12.8,
+          12.0
+        ]
+      ],
+      "volume_mm3": 981.238,
+      "centroid_mm": [
+        5.0,
+        5.0,
+        6.0
+      ],
+      "solid_material_mass_g": {
+        "PLA": 1.217,
+        "PETG": 1.246
+      }
+    },
+    "prototype_coupon": {
+      "file": "exports/prototype_coupon.stl",
+      "sha256": "38a97852f166c42920889fee4600780ea9d7153fa40dc7284d4968134c3f8c74",
+      "triangles": 7844,
+      "components": 1,
+      "watertight_edge_check": true,
+      "consistent_winding": true,
+      "degenerate_faces": 0,
+      "bounds_mm": [
+        [
+          -8.0,
+          -12.0,
+          0.0
+        ],
+        [
+          56.0,
+          6.05,
+          11.0
+        ]
+      ],
+      "volume_mm3": 2295.776,
+      "centroid_mm": [
+        24.1959,
+        -1.8632,
+        4.1823
+      ],
+      "solid_material_mass_g": {
+        "PLA": 2.847,
+        "PETG": 2.916
+      }
+    }
+  },
+  "metrics": {
+    "test": [
+      60,
+      45,
+      3,
+      10.5,
+      18.843,
+      24,
+      2,
+      2,
+      16.2,
+      69.5,
+      6.5,
+      1.2,
+      1,
+      6,
+      12,
+      25,
+      52,
+      5.6,
+      18,
+      [
+        16,
+        32,
+        8
+      ],
+      [
+        16,
+        32,
+        8
+      ],
+      -1,
+      28,
+      55,
+      1.5,
+      15.5,
+      17.1,
+      11.7237,
+      4.6,
+      15.748,
+      21.1074,
+      2.743,
+      16.1,
+      5.5,
+      7.5,
+      8.5,
+      20,
+      3,
+      2,
+      0,
+      0,
+      0
+    ],
+    "final": [
+      60,
+      45,
+      3,
+      5.5,
+      13.843,
+      24,
+      2,
+      2,
+      16.2,
+      69.5,
+      6.5,
+      1.2,
+      1,
+      6,
+      12,
+      25,
+      52,
+      5.6,
+      18,
+      [
+        16,
+        32,
+        8
+      ],
+      [
+        16,
+        32,
+        8
+      ],
+      -1,
+      28,
+      55,
+      1.5,
+      15.5,
+      17.1,
+      11.7237,
+      4.6,
+      15.748,
+      21.1074,
+      2.743,
+      11.1,
+      5.5,
+      2.5,
+      8.5,
+      20,
+      3,
+      2,
+      0,
+      0,
+      0
+    ]
+  },
+  "checks": [
+    {
+      "preset": "test",
+      "targets": [
+        "expanded_rotors_vs_frame_and_electronics",
+        "battery_vs_frame_legs_auxiliary_motors_rotors_at_centre_and_four_extremes",
+        "motors_vs_frame",
+        "straps_vs_auxiliary"
+      ],
+      "empty_intersection": true
+    },
+    {
+      "preset": "final",
+      "targets": [
+        "expanded_rotors_vs_frame_and_electronics",
+        "battery_vs_frame_legs_auxiliary_motors_rotors_at_centre_and_four_extremes",
+        "motors_vs_frame",
+        "straps_vs_auxiliary"
+      ],
+      "empty_intersection": true
+    },
+    {
+      "invalid_parameters": {
+        "propeller_diameter": 65
+      },
+      "rejected": true,
+      "reason": "tip gap"
+    },
+    {
+      "invalid_parameters": {
+        "blade_low_above_can": -6
+      },
+      "rejected": true,
+      "reason": "Electronics stack"
+    },
+    {
+      "invalid_parameters": {
+        "spacer_test_height": 2
+      },
+      "rejected": true,
+      "reason": "Pins or solder"
+    },
+    {
+      "invalid_parameters": {
+        "socket_wall": 0.5
+      },
+      "rejected": true,
+      "reason": "Socket wall"
+    },
+    {
+      "invalid_parameters": {
+        "battery_offset_y": 8
+      },
+      "rejected": true,
+      "reason": "Battery adjustment"
+    },
+    {
+      "invalid_parameters": {
+        "battery_height": 12
+      },
+      "rejected": true,
+      "reason": "ground clearance"
+    },
+    {
+      "invalid_parameters": {
+        "aux_left": [
+          16,
+          40,
+          8
+        ]
+      },
+      "rejected": true,
+      "reason": "strap path"
+    },
+    {
+      "variant_prop_mm": 45,
+      "motor_spacing_mm": 60,
+      "parameter_constraints_pass": true,
+      "mesh_exported": true
+    },
+    {
+      "variant_prop_mm": 55,
+      "motor_spacing_mm": 60,
+      "parameter_constraints_pass": true,
+      "mesh_exported": false
+    },
+    {
+      "variant_prop_mm": 65,
+      "motor_spacing_mm": 68,
+      "parameter_constraints_pass": true,
+      "mesh_exported": false
+    }
+  ],
+  "printed_set_mass_g": {
+    "test": {
+      "PLA": 7.972,
+      "PETG": 8.164
+    },
+    "final": {
+      "PLA": 7.626,
+      "PETG": 7.811
+    }
+  }
+}
