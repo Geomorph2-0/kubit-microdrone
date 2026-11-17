@@ -1,0 +1,4 @@
+[submodule "esp-drone"]
+	path = esp-drone
+	url = https://github.com/Geomorph2-0/esp-drone.git
+	branch = kubit/main

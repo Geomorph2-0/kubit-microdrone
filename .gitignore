@@ -1,9 +1,6 @@
 # Kubit microDrone project repository.
 
-# Separate repository: ESP-Drone firmware (Kubit work on its branch kubit/main).
-# Ignored until kubit/main is pushed to the Geomorph2-0/esp-drone fork and
-# added here as a submodule; see GIT_HISTORY_RECOVERY.md.
-/esp-drone/
+# esp-drone/ is a git submodule: Geomorph2-0/esp-drone, branch kubit/main.
 
 # Separate repository: PC client (independent clone, Kubit fix on its own kubit/main branch)
 /crazyflie-clients-python/
