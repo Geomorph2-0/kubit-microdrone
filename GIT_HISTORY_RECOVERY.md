@@ -221,7 +221,8 @@ The secrets scan found no credentials:
 | `python3 esp-drone/tests/test_hw123_pipeline.py` | **Passed**: candidate, legacy-bench, legacy-board |
 | `cc -std=c11 -Wall -Wextra -Werror … bench-tests/esp32-mpu6050/tests/test_candidate.c -lm` | **Passed**: report arithmetic, zero-payload rejection, signed decoding, raw gyro |
 | `g++ -std=c++17 -Wall -Wextra -Werror … bench-tests/sg90-mega-travel/tests/console_test.cpp` | **Passed**: manual tester, range limits, stop, timeout |
-| ESP-IDF firmware builds | **Not run** during this recovery. `output/kubit-motor-bench-build.log` (14 Nov) is earlier evidence, not a check of these commits |
+| ESP-IDF motor-bench build from a fresh `--recurse-submodules` clone of GitHub (esp-drone `2c4fed2`, ESP-IDF v5.5, documented command) | **Passed** 17 Nov: 1251/1251 steps, `ESPDrone.bin` 0xd5730 bytes, 17 % of app partition free. Generated config confirmed ESPLANE_V1, motor pins 13/32/19/4, cap 30 %, run cap 5000 ms, serial stop on, 4 MB flash. Nothing flashed |
+| Other esp-drone profiles (default, imu-bench, hw123-candidate) | **Not run** in this recovery |
 | Intermediate esp-drone commits (`99cffd9`, `54e5f50`, `04f9926`) built on their own | **Not run** |
 | Hardware | None. A host test is not a hardware result |
 
