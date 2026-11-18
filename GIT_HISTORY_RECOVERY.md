@@ -30,7 +30,7 @@ Updated 17 Nov 2026, after the uploads:
 microDrone/            Git repo, branch main
 │                      remote origin = github.com/Geomorph2-0/kubit-microdrone (PRIVATE)
 ├── esp-drone/         SUBMODULE → github.com/Geomorph2-0/esp-drone (PUBLIC fork),
-│                      branch kubit/main, pinned at 2c4fed2
+│                      branch kubit/main, pinned at 2e7edf4 (was 2c4fed2 until 18 Nov)
 │                      (inside: origin = Espressif, kubit = fork; master = upstream 9d5a4f8)
 └── crazyflie-clients-python/   separate repo, ignored here; Kubit fix on local kubit/main only
 ```
@@ -66,7 +66,8 @@ GitHub's "Sync fork" keeps working, and upstream updates can be merged into
 `kubit/main` deliberately.
 
 **Status: Done, 17 Nov 2026** (user approved the upload plan).
-- `kubit/main` was pushed to the fork, where it is `2c4fed2`. The fork's
+- `kubit/main` was pushed to the fork, where it was `2c4fed2` on 17 Nov and is
+  `2e7edf4` since 18 Nov (docs-only commit on top). The fork's
   `master` is still `9d5a4f8`.
 - The existing clone was adopted in place as a submodule
   (`git submodule add` reported "Adding existing repo").
@@ -140,6 +141,7 @@ trailers were added.
 | `54e5f50` | feat(kubit): add MPU-6050 attitude bench and HW-123 correction candidate |
 | `04f9926` | feat(kubit): add propeller-free motor bench safety layer |
 | `2c4fed2` | fix(system): skip soundTest when no buzzer is fitted |
+| `2e7edf4` | docs(kubit): sync motor-bench status and add four-channel net list (18 Nov, docs only) |
 
 One change of my own is in `04f9926`: three new `.gitignore` lines for the
 generated `build-kubit-motor-bench/` and `sdkconfig.kubit-motor-bench(.old)`.
@@ -177,7 +179,10 @@ pre-recovery working tree.
 | `e1d3d1a` | chore: ignore esp-drone clone until its fork branch is pushed |
 | `e969c30` | docs: add Git history recovery record |
 | `5a8f9aa` | chore: add ESP-Drone fork as submodule pinned to kubit/main |
-| (this update) | docs: record GitHub remotes and submodule link |
+| `ef4ffda` | docs: record GitHub remotes and submodule link |
+| `93c9f15` | docs: record motor-bench build from fresh GitHub clone |
+| `a66154e` | docs: add 18 Nov repository audit and sync project status |
+| (this update) | chore: update esp-drone submodule to 2e7edf4 |
 
 How the root commits were built:
 - A script assigned each of the 393 candidate files to exactly one commit, and
