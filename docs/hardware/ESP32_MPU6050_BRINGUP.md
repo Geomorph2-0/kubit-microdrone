@@ -1,6 +1,6 @@
 # ESP32 and MPU6050: first bench session
 
-**Current status — 5 November:** initial bring-up and axis-response testing are
+**Earlier status — 5 November (historical bring-up guide; see the tracker for current status):** initial bring-up and axis-response testing are
 complete for the available HW-123. Read the [tracker](../planning/PROJECT_TRACKER.md)
 for all stages. The latest six-position analysis produced a provisional candidate;
 the [correction trial](HW123_CORRECTION_TRIAL.md) is now built and ready for the

@@ -1,6 +1,24 @@
 # Kubit master tracker
 
-**Latest status — 14 November 2026 (motor firmware):** The ESP-Drone four-motor
+**Current status — 18 November 2026 (repository audit; ESP-Drone motor bench):**
+Four Kubit motor channels (AO3400, GPIO13/32/19/4, USB forward) have run on the
+ESP-Drone motor-bench image with **propellers off**. Serial `s`, the setpoint
+watchdog (about 2.06 s) and the 5 s run cap were each observed once; spin
+directions were reported as expected (E40–E43). All of this is user-reported or
+user-pasted, with no saved capture. **Not yet confirmed:** a fuse in the battery lead
+(only the `--fuse-fitted` flag asserts it), 150 Ω gate resistors after the 14 Nov
+repair (0 Ω gate-to-GPIO was read on all channels, E38), flyback-diode orientation on
+M1/M2/M4, reset off-state on the four pins, motor current and temperature, the phone
+apps, the battery divider and any propeller load. The frame ([cad/kubit-frame](../../cad/kubit-frame/README.md))
+is preliminary and unprinted. Milestone 2 (22 Nov) needs a working prototype and
+buyer check; the tester sessions (T42/T43) are still Pending. The
+[18 Nov audit](REPOSITORY_AUDIT_2026-11-18.md) lists the evidence behind this
+summary. The workspace is now under Git (root `main`; `esp-drone/` is a submodule on
+`kubit/main`; see [GIT_HISTORY_RECOVERY.md](../../GIT_HISTORY_RECOVERY.md)).
+**Next:** confirm fuse, gate resistors and diode orientation on all four channels, then reset
+off-state (T21), current/temperature (T22), phone-app link with outputs inhibited (T32/T33).
+
+**Earlier status — 14 November 2026 (motor firmware):** The ESP-Drone four-motor
 bench image was flashed (user-run, motor supply off, props off) and booted
 ([notes](../hardware/evidence/2026-11-14-motor-bench-first-boot/NOTES.md), E37).
 Board mounted USB forward: M1 GPIO13, M2 GPIO32, M3 GPIO19, M4 GPIO4. User reported
@@ -14,7 +32,7 @@ on GPIO19/4/13/32, with a 30 % duty cap, 5 s run cap and serial `s` stop. Next:
 confirm flyback diode and current-limited supply, then flash it (ask first) to
 test the phone-app link (T32/T33) with motor power off, then GPIO25 alone.
 
-**Latest status — 13 November 2026 (frame CAD):** A new clean-start parametric
+**Earlier status — 13 November 2026 (frame CAD):** A new clean-start parametric
 frame ([cad/kubit-frame](../../cad/kubit-frame/README.md), E35) supersedes the E34
 Codex prototype, which was renamed to `cad/codex-prototype-superseded/`. Default
 build: unibody X, 77.8 mm wheelbase for 45 mm props, AO3400 adapter seats under the
@@ -53,11 +71,13 @@ remains a frozen snapshot; later capture-helper changes are recorded in E29/E30.
 
 
 
-**Updated: 13 November 2026 (Africa/Lagos); detailed sections below last revised 7 November.** Canonical current status for the
+**Updated: 18 November 2026 (Africa/Lagos); the status blocks, ledger, task register and change log reflect 16 November results; "Where we are" below the first paragraph is the 7 November text, kept as history.** Canonical current status for the
 microDrone workspace. [Evidence index](PROJECT_EVIDENCE.md) ·
 [Design/build plan](BUILD_PLAN_FORM.md) · [BOM](../hardware/BOM_WORKSHEET.md).
 
 ## Where we are and what comes next
+
+Current status is the 18 November block at the top of this file. Everything in this section after this paragraph is the **earlier 7 November sensor-stage text (historical; GY-87/T08 narrative superseded by later work)**.
 
 **Earlier 7 November pose-stage update (historical):** Original HW-123 reinstalled in place of GY-87,
 soldered/glued to ESP32. E16 identification passed all three scans at 0x68 with
@@ -90,7 +110,7 @@ Host checks and an ESP-IDF v5.5 build passed. The candidate is now flashed.
 on all six faces, but Joseph confirmed hand steadying during +Z/−X and return.
 Attempt 01 stopped after five I2C failures; attempt 02 had zero reported sensor
 failures after a connection check, with four garbled serial rows excluded.
-**Current work: T08 recheck of the newly soldered/taped assembly**, requested by
+**Earlier work (7 Nov): T08 recheck of the newly soldered/taped assembly**, requested by
 Joseph on 7 November before advancing to the ESP-Drone bench. See the
 [assembly recheck plan](../hardware/HW123_ASSEMBLY_RECHECK_2026-11-07.md).
 The mounting change is user-reported; Joseph corrected the module name to GY-87
@@ -184,7 +204,14 @@ activity named, not downstream validation.
 | D43 | Submitted Milestone 1 (late window) | Reported done | By 11 Nov | E33; user report; post/video links not yet recorded |
 | D44 | Created parametric frame CAD prototype (OpenSCAD, five STLs, checks, mass tool) | Superseded | 12 Nov | E34, C12; digital checks only; unprinted, unverified. Superseded 13 Nov by D45; folder renamed `cad/codex-prototype-superseded/` |
 | D45 | Created clean-start parametric frame `cad/kubit-frame/` (frame, motor-fit coupon, foot STLs; check and build tools) | Done | 13 Nov | E35; digital checks only; preliminary on provisional dimensions; unprinted |
-| D46 | Added ESP-Drone four-motor bench profile (`sdkconfig.defaults.kubit-motor-bench`: ESPLANE_V1 path, M1–M4 GPIO19/4/13/32, HW-123 21/22/23, LEDs GPIO2, 4 MB flash) and `KUBIT_MOTOR_BENCH` safety layer (30 % duty cap, 5 s run cap, serial `s` latch-off, motor beeps disabled) | Done | 13 Nov | E36; build and regression builds/host test passed; not flashed; only GPIO25 has run hardware; no link, stop or motor result |
+| D46 | Added ESP-Drone four-motor bench profile (`sdkconfig.defaults.kubit-motor-bench`: ESPLANE_V1 path, M1–M4 GPIO19/4/13/32, HW-123 21/22/23, LEDs GPIO2, 4 MB flash) and `KUBIT_MOTOR_BENCH` safety layer (30 % duty cap, 5 s run cap, serial `s` latch-off, motor beeps disabled) | Done | 13 Nov | E36; build and regression builds/host test passed; not flashed; only GPIO25 has run hardware; no link, stop or motor result Pin list superseded 14 Nov by M1 13 / M2 32 / M3 19 / M4 4 (USB forward), see D47. |
+| D47 | Re-pinned ESP-Drone motor bench for USB-forward mounting (M1 GPIO13, M2 32, M3 19, M4 4); fixed the sound self-test that blocked `systemStart()` when no buzzer is fitted (`system.c`) | Done | 14 Nov | E37; build and flash by user; cfclient connection and serial `s` user-reported; no motor run in this step |
+| D48 | Built, and flashed with user approval, a standalone four-motor GPIO bench image (`bench-tests/esp32-four-motor`) | Done | 14 Nov | E38; M3 AO3400 smoked during the first pulse (user: reversed flyback diode; bare cell, no fuse); gate-to-GPIO read 0 Ω on all four channels |
+| D49 | Repaired the four-motor bench (replaced M3 AO3400, corrected M3 diode, cleared solder bridges); all four motors respond | Reported done | 15–16 Nov | E39; user report only, no capture; gate resistors, fuse, other diodes not reported |
+| D50 | Ran all four motors on the ESP-Drone motor-bench image via `tools/kubit_motor_test.py` (16000, 2 s, props off) | Reported done | 16 Nov | E40; user-pasted log; no current or temperature |
+| D51 | Observed the setpoint-loss watchdog stop outputs about 2.06 s after the last setpoint (`tools/kubit_link_timeout_test.py`, third script version) | Reported done | 16 Nov | E41; one run; log-derived from user-pasted output; earlier runs were log-stream gaps; unexplained reset-like monitor lines; `--fuse-fitted` is a self-assertion |
+| D52 | Observed the 5 s run cap latch off a 7 s request on M1 | Reported done | 16 Nov | E42; one motor, hand-timed 5.5–6.5 s |
+| D53 | User reports all four spin directions as expected on the ESP-Drone image (M1/M3 CCW, M2/M4 CW, 8000 for 2 s) | Reported done | 16 Nov | E43; not itemised per motor; props off; no load |
 
 ## Task register
 
@@ -210,26 +237,26 @@ can proceed independently where their listed dependencies allow it.
 | T12 | Confirm exact delivered parts | Pending | Joseph | T11 | Required: motor type, AO3400 variant, diode/boost/connector details | Inspect markings, pinouts and supplier specs | Before assembly |
 | T13 | Complete quotes and landed budget | Pending | Joseph + Victory | T11–T12 | Required: parts, shipping, tax, labour, printing; separate cash/unit costs | Fill BOM blanks with dated quotes | Before final pricing |
 | T14 | Resolve supported/insulated AO3400 mounting | Pending | Joseph | T12 | Required: assembly method, insulation, strain relief, thermal test plan | Develop one-channel mounting | Before T20 |
-| T15 | Final schematic, GPIOs, grounds and disconnect | Pending | Joseph | T12–T14 | Required: actual DevKit wiring and protected power returns | Draw/review wiring against real parts | Before motor power |
+| T15 | Final schematic, GPIOs, grounds and disconnect | In progress | Joseph | T12–T14 | Pin map recorded in `esp-drone/docs/kubit-motor-bench.md`; per-channel net list added 18 Nov as intended-not-inspected; no schematic exists; fuse, 150 Ω gates and diode orientation unconfirmed (E38, E39) | Inspect and record each channel, then draw the four-channel schematic | Before motor power |
 | T16 | Verify DevKit input and boost under load | Pending | Joseph | Power hardware | Required: input/output, Wi-Fi load stability, temperature/reset record | Confirm board supply path then test | Before integration |
 | T17 | Record organiser battery-arrangement ruling | Pending | Joseph | Exact proposed arrangement | Required: written ruling or approved alternative | Resolve separately from settled participation eligibility | Before affected demo |
 | T18 | Charger, adapter and protection compatibility | Pending | Joseph | T12, T17 | Required: mode/polarity, charge endpoint and cutoff behaviour | Verify selected 4.20 V arrangement | Before battery use in demo |
 | T19 | Battery monitoring and low-voltage behaviour | Pending | Joseph + Assistant | T15–T18 | Required: calibrated ADC and measured response | Integrate divider and thresholds from verified hardware | Before flight |
-| T20 | Assemble and inspect one driver channel | In progress | Joseph | T12, T14, T15 | Bench channel assembled and running (E32); faulty first AO3400 replaced. Formal joint/continuity/insulation inspection not recorded | Record inspection; settle mounting with T14 | Aim 8 Nov (slipped) |
-| T21 | Boot/reset/disarm/fault off-state | In progress | Joseph | T20 | Replacement AO3400 keeps motor off while reset is held (reported, E32). Boot, disarm and fault off-states not separately recorded | Observe and record remaining off-states | Aim 8 Nov (slipped) |
-| T22 | One-channel PWM/current/temperature | In progress | Joseph | T21 | 200 ms, 2 s and PWM runs reported working (E32/E33); no current or temperature measured | Measure startup/running current and driver/motor heating | Next session |
+| T20 | Assemble and inspect one driver channel | In progress | Joseph | T12, T14, T15 | Bench channel assembled and running (E32); faulty first AO3400 replaced. Four channels now respond (E39) and run on ESP-Drone (E40), props off, user-reported. Formal joint/continuity/insulation inspection not recorded; M3 AO3400 burnt 14 Nov and replaced (E38) | Record inspection of all four channels; settle mounting with T14 | Aim 8 Nov (slipped) |
+| T21 | Boot/reset/disarm/fault off-state | In progress | Joseph | T20 | Replacement AO3400 on GPIO25 kept the motor off during reset (reported, E32). Not observed on GPIO13/32/19/4. Serial `s` (E37, E39, E40), 5 s run cap (E42) and setpoint watchdog (E41) each observed once as software stops, props off; boot, disarm, sensor-fault and driver-fault off-states not recorded | Observe and record reset/boot off-state on each of the four pins | Aim 8 Nov (slipped) |
+| T22 | One-channel PWM/current/temperature | In progress | Joseph | T21 | 200 ms, 2 s and PWM runs reported working on GPIO25 (E32/E33); four motors ran at 16000 and 8000 for 2 s on ESP-Drone, props off (E40/E43). No current, supply droop or temperature measured on any channel | Measure startup/running current and driver/motor heating on one channel, then all four, with a current-limited supply | Next session |
 | T23 | Loaded propulsion current/thrust | Pending | Joseph | T22, secured fixture | Required: actual matched props, measured load and limits | Set part-based limits before loaded testing | Before T29 |
-| T24 | Four-channel assembly/order/direction | Pending | Joseph | One-channel acceptance | Required: inspection and individual channel results | Repeat validated method four times | Aim 22 Nov |
+| T24 | Four-channel assembly/order/direction | In progress | Joseph | One-channel acceptance | All four channels respond (E39) and run on ESP-Drone (E40); directions reported as expected (E39, E43; not itemised per motor). M3 AO3400 replaced and diode corrected 15 Nov; diode orientation on M1/M2/M4, gate resistors and fuse unconfirmed; no per-channel inspection record | Record per-channel inspection and an itemised direction check | Aim 22 Nov |
 | T25 | Combined power/load/interference | Pending | Joseph | T16–T24 | Required: droop, heating, trips, resets and IMU noise record | Test all channels together | Aim 22 Nov |
 | T26 | Frame dimensions and mass budget | In progress | Precious + Joseph | Actual part measurements | Required: fit, prop clearance and mass budget | Model-estimated budget in E35 (AUW ≈ 53 g, provisional masses; ≈ 26 g thrust per motor needed for 2:1). Take the measurement list in the kubit-frame README; weigh all parts | Before print |
 | T27 | CAD, print and mechanical inspection | In progress | Precious | T26 | Preliminary clean-start CAD and STLs exist (E35; E34 superseded); nothing printed | Print `kubit-frame` motor-fit coupon first, set `motor_fit_clearance`, then frame; record fit/stiffness | Aim 22 Nov |
 | T28 | Mount, weigh and balance assembly | Pending | Precious + Joseph | T25, T27 | Required: strain relief, sensor orientation, mass/CG record | Assemble validated components | Aim 22 Nov |
 | T29 | Thrust versus assembled mass check | Pending | Joseph | T23, T28 | Required: measured margin supporting flight attempt | Compare real thrust and weight | Before flight |
 | T30 | Actual flight configuration | Pending | Joseph + Assistant | T09/T10, validated hardware | Required: sensor axes, motor map/PWM, battery and unused peripheral settings | Configure for actual airframe | Before T31 |
-| T31 | Arming and fault-stop validation | Pending | Joseph + Assistant | T30 | Required: measured stops on link/sensor/driver failure and reset; timeout recorded | Test with outputs/props appropriately isolated | Before flight |
+| T31 | Arming and fault-stop validation | In progress | Joseph + Assistant | T30 | Serial stop, 5 s run cap and the about 2 s setpoint watchdog each observed once, props off, user-reported (E40–E42). Sensor-fault, driver-fault, reset and phone-app link-loss stops not tested; the test script's `--fuse-fitted` flag is only a self-assertion | Repeat each stop several times; test fault and reset stops; keep props off | Before flight |
 | T32 | Android installation and control | Pending | Joseph | Communication firmware, phone | Required: install route/version, connection, commands, telemetry | Bench-test with outputs inhibited | Route by 8 Nov; integrated by 22 Nov |
 | T33 | iOS installation and control | Pending | Joseph | Communication firmware, iOS device | Required: independent iOS install and command results | Record route and test actual phone | Route by 8 Nov; integrated by 22 Nov |
-| T34 | cfclient telemetry and tuning access | Pending | Joseph | Communication firmware | Client launch done; drone connection/logging not verified | Test telemetry/log/parameter access | Before tuning |
+| T34 | cfclient telemetry and tuning access | In progress | Joseph | Communication firmware | cfclient launch done (D15); user reports cfclient connects and shows values after the 14 Nov self-test fix (E37), not captured; telemetry, log and parameter access verified only through the 16 Nov motor test scripts (E40–E42, user-pasted) | Capture a connection log; test telemetry/log/parameter access deliberately | Before tuning |
 | T35 | Assembled motor-on sensing/link regression | Pending | Joseph | T25–T34 | Required: no unacceptable resets, sample faults or link problems under load | Repeat sensor/link checks | Before stabilization |
 | T36 | Correction direction and restrained stabilization | Pending | Joseph | T29, T31, T35 | Required: correct motor response and controlled restrained tests | Verify directions then tune incrementally | Aim 22 Nov |
 | T37 | Controlled manual flight | Pending | Joseph | T36 accepted | Required: flight video/log, configuration, battery and faults | Attempt only after gates pass | By 6 Dec if achievable |
@@ -271,6 +298,15 @@ not the source fitting data. Connection faults return it to diagnosis. Ambiguous
 noise returns it to a better-supported capture. Bench improvement does not certify
 flight accuracy. Refer to the [full procedure](../hardware/HW123_CORRECTION_TRIAL.md).
 
+## Risks to Milestone 2 (22 November)
+
+- Props-on gates are unpassed: fuse, gate resistors, diode orientation, reset off-state, current/temperature and fault stops are open (T20–T25, T31).
+- The frame is unprinted and its dimensions are provisional (T26/T27); it still assumes USB at the rear.
+- Phone-app control is untested (T32/T33); only cfclient is reported working.
+- Beginner and Glory tester sessions are unscheduled (T42/T43); the buyer check is part of the milestone.
+- Evidence for the 14–16 Nov motor results is user-reported or user-pasted text, with no saved capture; add dated captures where possible.
+- Orders and deliveries since 7 Nov (adapter PCBs, diodes, protected power, GY-521 modules) are unverified (T11/T12).
+
 ## Decisions and boundaries
 
 | Decision | Status | Date / rationale |
@@ -285,8 +321,15 @@ flight accuracy. Refer to the [full procedure](../hardware/HW123_CORRECTION_TRIA
 | Propeller guards / extra discretionary spares | Excluded from current baseline | Earlier user choice; required seller lot sizes remain budgeted |
 | BETAFPV 550 mAh LiHV operated at 4.20 V; provisional protection/boost | Selected, unvalidated | Battery ruling, actual power/charging tests still pending |
 | November 2/4 calibration estimates | Historical candidates | November 5 candidate now used only in standalone trial; not flight defaults |
+| Motor pins M1 GPIO13, M2 32, M3 19, M4 4 with board USB forward | Active | 14 Nov; supersedes the 13 Nov 19/4/13/32 layout and the GPIO25 bench channel. `cad/kubit-frame` still has USB at the rear and needs flipping |
+| SOT-23-to-DIP adapter PCBs for the AO3400s | Reported ordered, unverified | 13 Nov user report; reverses the 1 Nov "adapter purchases removed" decision (kept above as history). Delivery and fit not recorded |
+| Fuse (about 1–1.5 A) and switch in the battery lead, 150 Ω gate resistors checked before any powered run | Required, not confirmed fitted | 14 Nov, after the M3 failure (E38); see `bench-tests/esp32-four-motor/README.md` |
 
 ## Change log
+
+Order: entries through 13 Nov are oldest-first; from the 16 Nov entries down to the 13 Nov motor-profile entries they are newest-first. New entries go at the top of that newest-first group.
+
+- **18 Nov — repository audit and documentation sync** ([audit report](REPOSITORY_AUDIT_2026-11-18.md)): no new hardware result, so no new E-number. Added the 18 Nov status block, ledger rows D47–D53, task-register updates (T15, T20–T22, T24, T31, T34), decisions, a Milestone 2 risk list, and a four-channel net list marked as intended-not-inspected in `esp-drone/docs/kubit-motor-bench.md`. Superseded-notice banners were added to older hardware and procurement notes. The workspace had been put under Git on 17 Nov ([record](../../GIT_HISTORY_RECOVERY.md)); `esp-drone/` is a submodule on `kubit/main`.
 
 - **5 Nov — reconciliation:** reviewed project chats and local evidence; corrected
   stale “no runtime test” and “five-minute test pending” summaries. Captures E03–E07
@@ -535,7 +578,7 @@ flight accuracy. Refer to the [full procedure](../hardware/HW123_CORRECTION_TRIA
   four-motor GPIO test image: after replacing the burnt M3 AO3400, fixing the
   reversed flyback diode on M3 and removing solder bridges on the other channels,
   the user reports every motor responding every time "for now". On 16 Nov the user
-  also reported all four spin directions as expected (props off). Not reported: fuse or resistor, serial-stop check, ESP-Drone path. Props still off; propulsion and
+  also reported all four spin directions as expected (props off). Not reported at that time: fuse or resistor, ESP-Drone path (serial `s` working was added to E39 on 16 Nov). Props still off; propulsion and
   fault-stop gates not passed.
 - **14 Nov — four-motor GPIO bench test: burnt M3 driver (E38):** a standalone
   image (`bench-tests/esp32-four-motor`, GPIO13/32/19/4) was flashed. During a

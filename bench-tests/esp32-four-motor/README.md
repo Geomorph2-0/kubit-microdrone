@@ -27,4 +27,4 @@ idf.py build
 idf.py -p /dev/ttyUSB0 -b 115200 flash monitor
 ```
 
-Status: flashed 14 Nov 2026; M3 driver burnt (reversed diode, bare cell, no fuse, E38). 15 Nov: user reports all four motors responding after repairs (E39). 16 Nov: user reports all four directions as expected. Stops and fuse not yet reported.
+Status: flashed 14 Nov 2026; M3 driver burnt (reversed diode, bare cell, no fuse, E38). 15 Nov: user reports all four motors responding after repairs (E39). 16 Nov: user reports all four directions as expected (E43) and serial `s` working (E39). Fuse, 150 Ω gate resistors and diode orientation on M1/M2/M4 are still unconfirmed (18 Nov audit).

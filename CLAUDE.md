@@ -24,8 +24,9 @@ first.** It is the canonical status, task register (T01–T59) and next action.
   stash, checkout or commit there without asking.
 - `crazyflie-clients-python/` + `.venv/` — PC client (`cfclient`). Absolute paths
   are baked into the venv; never move or rename them.
-- `bench-tests/*` — standalone ESP-IDF bench images (one-motor, milestone demo,
-  I2C identify, MPU-6050) and an Arduino SG90 tester.
+- `bench-tests/*` — standalone ESP-IDF bench images (one-motor, four-motor,
+  milestone demo, I2C identify, MPU-6050) and an Arduino SG90 servo-travel
+  tester for an IMU fixture concept (not drone hardware).
 - `cad/kubit-frame/` — parametric OpenSCAD frame; preliminary, provisional dimensions.
 - `cad/codex-prototype-superseded/` — earlier Codex frame (E34); superseded, do not reuse.
 - `docs/` — planning, hardware reports, raw evidence, applications, public copy.
@@ -38,10 +39,12 @@ first.** It is the canonical status, task register (T01–T59) and next action.
   (alias `esp_idf55`). Do not mix it with the client `.venv`.
 - Standalone images: `cd bench-tests/<name> && idf.py build`.
 - esp-drone profiles build into separate directories (`build/`,
-  `build-imu-bench/`, `build-hw123-candidate/`) with `-B`, `-D SDKCONFIG=…` and a
-  `SDKCONFIG_DEFAULTS` chain. Use the exact commands in
-  [kubit-imu-bench.md](esp-drone/docs/kubit-imu-bench.md) and
-  [kubit-hw123-integration.md](esp-drone/docs/kubit-hw123-integration.md).
+  `build-imu-bench/`, `build-hw123-candidate/`, `build-kubit-motor-bench/`) with
+  `-B`, `-D SDKCONFIG=…` and a `SDKCONFIG_DEFAULTS` chain. Use the exact commands in
+  [kubit-imu-bench.md](esp-drone/docs/kubit-imu-bench.md),
+  [kubit-hw123-integration.md](esp-drone/docs/kubit-hw123-integration.md) and
+  [kubit-motor-bench.md](esp-drone/docs/kubit-motor-bench.md) (current motor image,
+  pin map GPIO13/32/19/4, safety layer, net list).
 - Never run `idf.py set-target` on an existing build directory: it clears the
   build (see [kubit-esp32.md](esp-drone/docs/kubit-esp32.md)).
 - Host tests: `esp-drone/tests/test_hw123_pipeline.py`,
@@ -56,8 +59,12 @@ first.** It is the canonical status, task register (T01–T59) and next action.
 - Motor power is always the user's step. Instructions must have motor supply
   **off while flashing** and current-limited when on.
 - Motor firmware must hold outputs low at boot, cap every run, and accept a
-  serial stop. GPIO25 is high-impedance during reset; the 10 kΩ gate–source
-  pull-down keeps the motor off then.
+  serial stop. Motor GPIOs (13/32/19/4 on the motor bench; GPIO25 on the old
+  one-motor bench) are high-impedance during reset; the 10 kΩ gate–source
+  pull-down keeps each motor off then.
+- Bench power: fuse (about 1–1.5 A) and switch in the battery lead; verify the
+  150 Ω gate resistors and flyback-diode orientation on every channel before a powered
+  run. Their presence on the four-channel bench is not yet confirmed (tracker, E38).
 - Propellers stay off until the tracker's propulsion and fault-stop gates pass.
 - A successful build or host test is not a hardware test. Never claim a
   physical result the user has not reported or a capture does not show.

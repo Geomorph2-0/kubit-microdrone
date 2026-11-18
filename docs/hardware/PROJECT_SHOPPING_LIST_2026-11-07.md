@@ -1,5 +1,7 @@
 # Project shopping checklist — 7 November 2026
 
+> **Note, 18 Nov 2026 (added; the text below is unchanged):** This checklist is the 7 Nov snapshot. Since then the user has reported fitting diodes, resistors and four motors on the bench, and reported ordering SOT-23-to-DIP adapter PCBs (13 Nov, unverified). Delivery and stock are not reconciled (T11/T12). Current status: [master tracker](../../docs/planning/PROJECT_TRACKER.md).
+
 For one four-motor prototype and its bench tests. Quantities are total required,
 not an instruction to duplicate owned parts. Prices and supplier availability
 have not been quoted. This checklist consolidates the BOM and latest inventory;

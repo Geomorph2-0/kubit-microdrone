@@ -1,5 +1,7 @@
 # One motor-channel preparation — 7 November 2026
 
+> **Note, 18 Nov 2026 (added; the text below is unchanged):** This is the 7 Nov preparation record. Since then motor GPIOs were assigned (M1 13, M2 32, M3 19, M4 4; see [motor bench profile](../../esp-drone/docs/kubit-motor-bench.md)), flyback diodes were fitted, and four channels have run props-off (user-reported, E37–E43). Statements below that no GPIO is assigned, no diode exists or no motor test is ready are historical. Current status: [master tracker](../../docs/planning/PROJECT_TRACKER.md).
+
 Status: partial inventory received; flyback diode unavailable. No motor assembly
 or powered test verified.
 Sensor startup and manual tilt checks are complete within E30/E31 limits.

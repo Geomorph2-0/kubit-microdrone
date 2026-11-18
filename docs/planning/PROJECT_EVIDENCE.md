@@ -1,6 +1,6 @@
 # Kubit evidence index
 
-Reviewed 5 November 2026 (Africa/Lagos); E32–E34 and C11–C12 added 13 November. This index records the basis for the
+Reviewed 5 November 2026 (Africa/Lagos); E32–E34 and C11–C12 added 13 November; E35–E36 added 13 November and E37–E43 added 14–16 November; table format and this header corrected 18 November. E37–E43 hold user-reported or user-pasted text only; no capture file is saved for them. This index records the basis for the
 [master tracker](PROJECT_TRACKER.md). Chat titles below are retrieval identifiers;
 chat reports are not claims that every attachment or external action was verified.
 
@@ -47,13 +47,18 @@ chat reports are not claims that every attachment or external action was verifie
 | E34 | **Superseded 13 Nov by E35.** [Frame CAD README](../../cad/codex-prototype-superseded/README.md) and [verification report](../../cad/codex-prototype-superseded/reports/verification.md) (folder renamed from `cad/micro-quadcopter/`) | 12 Nov: parametric OpenSCAD frame, five STLs, mesh/clearance/mass-tool checks passed. Model-derived dimensions; unprinted, no physical fit, strength or propulsion validation |
 | E35 | [Kubit frame README](../../cad/kubit-frame/README.md) and [check report](../../cad/kubit-frame/reports/checks.md) | 13 Nov: clean-start parametric OpenSCAD frame, coupon and foot; all digital mesh/clearance/battery/driver/USB/wall checks pass; model mass and provisional AUW/CG. Provisional component dimensions; unprinted, no physical fit, mass, balance or thrust result |
 | E36 | [Motor bench profile notes](../../esp-drone/docs/kubit-motor-bench.md), [profile defaults](../../esp-drone/sdkconfig.defaults.kubit-motor-bench) and [build log](../../output/kubit-motor-bench-build.log) | 13 Nov: ESP-Drone ESPLANE_V1 build with M1–M4 GPIO19/4/13/32 and `KUBIT_MOTOR_BENCH` limits passed; 17 % app partition free. Regression builds of `build/` and `build-hw123-candidate/` and `tests/test_hw123_pipeline.py` passed. Software only: not flashed; no link, stop-path or motor test |
-| E37 | [First flash and boot of the motor bench image](../hardware/evidence/2026-11-14-motor-bench-first-boot/NOTES.md) | 14 Nov 2026 | User-pasted terminal transcript (not a saved capture); USB-forward pins 13/32/19/4; motors not run |
-| E38 | [Four-motor bench: burnt M3 driver, reversed diode](../hardware/evidence/2026-11-14-four-motor-bench-failure/NOTES.md) | 14 Nov 2026 | User-reported incident, no capture; bare cell, no fuse |
-| E39 | [Four-motor bench: all channels responding after repairs](../hardware/evidence/2026-11-15-four-motor-bench-recovery/NOTES.md) | 15 Nov 2026 | User-reported only; no capture; directions, fuse and ESP-Drone path not reported |
-| E40 | [ESP-Drone motor bench: first motor runs](../hardware/evidence/2026-11-16-esp-drone-motors-first-run/NOTES.md) | 16 Nov 2026 | User-pasted log and chat report; props off; stops and link timeout not yet tested on this image |
-| E41 | [ESP-Drone setpoint watchdog (link-timeout) test](../hardware/evidence/2026-11-16-link-timeout-test/NOTES.md) | 16 Nov 2026 | User-pasted output; outputs reached 0 at about 2.06 s; props off; cause of earlier log gaps unproven; unexplained reset-like monitor lines |
-| E42 | [ESP-Drone 5 s run-cap test](../hardware/evidence/2026-11-16-run-cap-test/NOTES.md) | 16 Nov 2026 | User-pasted monitor and script output plus stopwatch; M1 only, props off |
-| E43 | [ESP-Drone spin directions](../hardware/evidence/2026-11-16-esp-drone-spin-directions/NOTES.md) | 16 Nov 2026 | User report only; four motors, props off, 8000 for 2 s each |
+| E37 | [First flash and boot of the motor bench image](../hardware/evidence/2026-11-14-motor-bench-first-boot/NOTES.md) | 14 Nov 2026. User-pasted terminal transcript (not a saved capture); USB-forward pins 13/32/19/4; motors not run |
+| E38 | [Four-motor bench: burnt M3 driver, reversed diode](../hardware/evidence/2026-11-14-four-motor-bench-failure/NOTES.md) | 14 Nov 2026. User-reported incident, no capture; bare cell, no fuse |
+| E39 | [Four-motor bench: all channels responding after repairs](../hardware/evidence/2026-11-15-four-motor-bench-recovery/NOTES.md) | 15 Nov 2026. User-reported only; no capture; directions, fuse and ESP-Drone path not reported |
+| E40 | [ESP-Drone motor bench: first motor runs](../hardware/evidence/2026-11-16-esp-drone-motors-first-run/NOTES.md) | 16 Nov 2026. User-pasted log and chat report; props off; stops and link timeout not yet tested on this image |
+| E41 | [ESP-Drone setpoint watchdog (link-timeout) test](../hardware/evidence/2026-11-16-link-timeout-test/NOTES.md) | 16 Nov 2026. User-pasted output; outputs reached 0 at about 2.06 s; props off; cause of earlier log gaps unproven; unexplained reset-like monitor lines |
+| E42 | [ESP-Drone 5 s run-cap test](../hardware/evidence/2026-11-16-run-cap-test/NOTES.md) | 16 Nov 2026. User-pasted monitor and script output plus stopwatch; M1 only, props off |
+| E43 | [ESP-Drone spin directions](../hardware/evidence/2026-11-16-esp-drone-spin-directions/NOTES.md) | 16 Nov 2026. User report only; four motors, props off, 8000 for 2 s each |
+
+## Related records not assigned an E-number
+
+- [IMU fixture concept reviews](../hardware/imu-fixture-review/) (6 Nov): concept sheets for a two-axis IMU calibration fixture; design review only, nothing built. [SG90 travel tester](../../bench-tests/sg90-mega-travel/README.md) (Arduino Mega, [validation](../../bench-tests/sg90-mega-travel/VALIDATION.md)): a servo-travel check for that fixture, not drone hardware.
+- [18 Nov repository audit](REPOSITORY_AUDIT_2026-11-18.md) and the [Git history recovery record](../../GIT_HISTORY_RECOVERY.md) (17 Nov): documentation and version-control records, not hardware results.
 
 The six text captures above were copied byte-for-byte from local chat attachments.
 [Provenance manifest](../hardware/evidence/2026-11-05/manifest.json) records their

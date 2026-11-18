@@ -1,5 +1,7 @@
 # Microdrone learning kit — BOM worksheet
 
+> **Note, 18 Nov 2026 (added; the text below is unchanged):** Rows and notes that say diodes or resistors are missing or planned, or that no adapter PCB is bought, predate later user reports (diodes and resistors fitted on the bench; adapter PCBs reportedly ordered 13 Nov, unverified). The worksheet has no adapter row yet and no delivered-cost reconciliation. Current status: [master tracker](../../docs/planning/PROJECT_TRACKER.md).
+
 **7 November procurement update:** use the [consolidated shopping checklist](PROJECT_SHOPPING_LIST_2026-11-07.md)
 for confirmed stock and remaining purchases. ESP32/HW-123, AO3400/A09T, gate
 resistors and 330 µF/10 V capacitors are available; counts are not all confirmed.

@@ -1,13 +1,17 @@
 # Kubit microDrone workspace
 
-Kubit is a microdrone kit and guided learning project. The current prototype plan
-uses a classic ESP32-D0WD-V3 / 38-pin WROOM-32 DevKit, a GY-521 MPU-6050 module,
-four AO3400 motor-driver channels and four 8520 brushed motors with 45 mm props.
-ESP-Drone supplies the firmware and existing phone-control apps.
+Kubit is a microdrone kit and guided learning project. The prototype plan uses a
+classic ESP32-D0WD-V3 / 38-pin WROOM-32 DevKit, an MPU-6050 module (the HW-123 is
+fitted on the bench; GY-521 modules are planned and untested), four AO3400
+motor-driver channels and four 8520 brushed motors with 45 mm props. ESP-Drone
+supplies the firmware and existing phone-control apps.
 
-The ESP32 diagnostic firmware has built with ESP-IDF v5.5. Its portable profile
-keeps motor and sensor initialization disabled. Hardware integration, app
-compatibility and flight performance still require validation.
+State on 18 November 2026: the ESP-Drone **motor-bench image** is the firmware used for
+motor tests (30 % duty cap, 5 s run cap, serial `s` stop). Four motor channels have
+run with propellers off, user-reported. The portable diagnostic profile, which keeps
+motor and sensor initialization disabled, was the 31 October starting point. Fuse,
+gate-resistor and diode checks, current and temperature, the phone apps, propeller
+loading, the printed frame and flight are all unverified.
 
 ## Start here
 
@@ -17,7 +21,13 @@ reports 4 MB flash. HW-123 raw sensing and ESP-Drone attitude estimation have
 run successfully; the slow static test recorded 31,585 reads with zero reported
 failures. The 5 November connection and six-position captures are complete.
 
-**Current work, 16 November (motor bench stops, user-reported):** all four motors ran
+**Current work, 18 November:** documentation audit and sync, no new hardware result
+([audit report](docs/planning/REPOSITORY_AUDIT_2026-11-18.md)). The workspace is under Git
+(root `main`; `esp-drone/` is a submodule on `kubit/main`;
+[recovery record](GIT_HISTORY_RECOVERY.md)). Next: confirm fuse, 150 Ω gate resistors and
+diode orientation on all four channels, then reset off-state, current and temperature.
+
+**Earlier, 16 November (motor bench stops, user-reported):** all four motors ran
 on the ESP-Drone image (props off). Serial `s`, the setpoint-loss watchdog (about 2 s,
 E41) and the 5 s run cap (hand-timed 5.5-6.5 s, E42) were each observed once. Spin
 directions reported correct on this image (E43). Open: reset off-state, current, fuse confirmation, phone app.
@@ -31,7 +41,7 @@ cfclient connects and shows values (user-reported, after a self-test fix). Next:
 Kubit motor pins (GPIO19/4/13/32) and bench limits is built, not flashed — see
 the [motor bench profile](esp-drone/docs/kubit-motor-bench.md) (E36).
 
-**Current work, 13 November (frame CAD):** a new clean-start
+**Earlier, 13 November (frame CAD):** a new clean-start
 [parametric frame](cad/kubit-frame/README.md) (E35) replaces the superseded E34
 prototype. It is preliminary: dimensions are provisional, nothing is printed, and all
 checks are digital. Next: print its motor-fit coupon and take the listed measurements.
@@ -56,6 +66,9 @@ accuracy and motor vibration remain open.
 | Purpose | Document |
 | --- | --- |
 | Canonical progress and next task | [Master tracker](docs/planning/PROJECT_TRACKER.md) |
+| Audit of what is built, flashed, reported and open (18 Nov) | [Repository audit](docs/planning/REPOSITORY_AUDIT_2026-11-18.md) |
+| Motor pins, safety layer, build command and four-channel net list | [Motor bench profile](esp-drone/docs/kubit-motor-bench.md) |
+| How the workspace was put under Git, remotes and submodule | [Git history recovery](GIT_HISTORY_RECOVERY.md) |
 | Captures, provenance and chat sources | [Evidence index](docs/planning/PROJECT_EVIDENCE.md) |
 | Project context and outstanding work | [Project handoff](docs/planning/PROJECT_HANDOFF.md) |
 | Current build sequence and milestones | [Build plan](docs/planning/BUILD_PLAN_FORM.md) |
@@ -74,7 +87,13 @@ wording; filing them here does not mean they have been refreshed or submitted.
 ## Software
 
 - [ESP32 firmware setup](esp-drone/docs/kubit-esp32.md): the active firmware
-  repository is `esp-drone/`; its build remains in `esp-drone/build/`.
+  repository is `esp-drone/` (a Git submodule, branch `kubit/main`). Profiles build into
+  separate directories: `build/`, `build-imu-bench/`, `build-hw123-candidate/` and
+  `build-kubit-motor-bench/`. The motor-bench build command is in
+  [kubit-motor-bench.md](esp-drone/docs/kubit-motor-bench.md).
+- Standalone bench images are in `bench-tests/` (`esp32-one-motor`,
+  `esp32-four-motor`, `esp32-milestone-demo`, `esp32-i2c-identify`, `esp32-mpu6050`);
+  `sg90-mega-travel` is an Arduino servo-travel tester for an IMU fixture concept, not drone hardware.
 - [Crazyflie PC client](crazyflie-clients-python/README.md): the client repository
   is `crazyflie-clients-python/`; its installed environment is `.venv/`.
 
@@ -93,7 +112,8 @@ cd ~/Documents/Projects/microDrone/esp-drone
 idf.py build
 ```
 
-Both repositories retain their own Git histories and existing local changes.
+`esp-drone/` keeps its upstream history plus Kubit commits on `kubit/main`;
+`crazyflie-clients-python/` is a separate clone ignored by the root repository.
 Keep their paths and `.venv/` stable: the client launcher and editable installation
 contain absolute paths. ESP-IDF is installed outside this workspace.
 

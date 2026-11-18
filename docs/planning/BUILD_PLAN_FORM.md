@@ -1,5 +1,7 @@
 # Kubit — Build Nigeria 2026 form answers
 
+> **Note, 18 Nov 2026 (added; the text below is unchanged):** The status block below is dated 5 Nov. Later results (four motors run props-off, E37–E43; Milestone 1 reported submitted late, E33; adapter PCBs reportedly ordered) are in [master tracker](../../docs/planning/PROJECT_TRACKER.md), which is authoritative. The promised circuit schematic does not exist yet (T15), and the printed frame is not yet built (T27).
+
 **Status reconciliation — 5 November 2026:** This document retains the selected
 build scope and historical form wording. The [master tracker](PROJECT_TRACKER.md)
 is authoritative for execution status. Approved Builder confirmation is recorded;

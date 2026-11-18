@@ -1,6 +1,15 @@
 # Kubit — project handoff
 
-**Latest status — 16 November 2026 (motor bench stops, user-reported):** On the ESP-Drone
+**Current status — 18 November 2026 (audit):** See the [master tracker](PROJECT_TRACKER.md)
+and the [18 Nov audit](REPOSITORY_AUDIT_2026-11-18.md). Kubit is an ESP32 + MPU-6050
+microdrone kit using ESP-Drone. Four AO3400 motor channels have run props-off on the
+ESP-Drone motor-bench image (user-reported, E40–E43); no propeller, current, temperature,
+phone-app or flight result exists. A fuse, 150 Ω gate resistors and diode orientation are
+unconfirmed on the four-channel bench. The frame is preliminary and unprinted. Milestone 2
+is due 22 November. The workspace is under Git since 17 November
+([record](../../GIT_HISTORY_RECOVERY.md)); `esp-drone/` is a submodule on `kubit/main`.
+
+**Earlier status — 16 November 2026 (motor bench stops, user-reported):** On the ESP-Drone
 image, all four motors ran from scripts (props off) and three bench stops were each
 observed once: serial `s`, setpoint-loss watchdog (about 2.06 s, E41) and the 5 s run cap
 (hand-timed 5.5-6.5 s, E42; [notes](../hardware/evidence/2026-11-16-run-cap-test/NOTES.md)).
@@ -19,7 +28,7 @@ bench profile built, not flashed ([notes](../../esp-drone/docs/kubit-motor-bench
 E36): M1–M4 GPIO19/4/13/32, 30 % duty cap, 5 s run cap, serial `s` stop. Next:
 confirm diode and current-limited supply, then app-link test with motor power off.
 
-**Latest status — 13 November 2026 (frame CAD):** A new clean-start parametric
+**Earlier status — 13 November 2026 (frame CAD):** A new clean-start parametric
 frame ([cad/kubit-frame](../../cad/kubit-frame/README.md), E35) supersedes the E34
 Codex prototype, which was renamed to `cad/codex-prototype-superseded/`. Default
 build: unibody X, 77.8 mm wheelbase for 45 mm props, AO3400 adapter seats under the
@@ -85,7 +94,7 @@ remain pending. The finite
 I2C identification diagnostic is now installed. T08 returns to active physical
 verification; the completed T09 software experiment remains ready and unflashed.
 
-**Current status — 5 November 2026:** Use the [master tracker](PROJECT_TRACKER.md)
+**Earlier status — 5 November 2026:** Use the [master tracker](PROJECT_TRACKER.md)
 and [evidence index](PROJECT_EVIDENCE.md) for current progress. ESP32-D0WD-V3 rev
 v3.1 / 4 MB flash is identified; raw HW-123 sensing and the isolated ESP-Drone
 attitude bench have run. Slow static capture: 31,585 reads, zero reported failures.
