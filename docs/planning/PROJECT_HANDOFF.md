@@ -1,6 +1,10 @@
 # Kubit — project handoff
 
-**Current status — 18 November 2026 (audit):** See the [master tracker](PROJECT_TRACKER.md)
+**Latest status — 21 November 2026:** motor-bench image reflashed; user reports the phone
+app connected over SoftAP with attitude, control values and link-loss zeroing working, motor
+supply and props off (E44; Android S22+, app version not recorded). Other gates unchanged.
+
+**Earlier status — 18 November 2026 (audit):** See the [master tracker](PROJECT_TRACKER.md)
 and the [18 Nov audit](REPOSITORY_AUDIT_2026-11-18.md). Kubit is an ESP32 + MPU-6050
 microdrone kit using ESP-Drone. Four AO3400 motor channels have run props-off on the
 ESP-Drone motor-bench image (user-reported, E40–E43); no propeller, current, temperature,

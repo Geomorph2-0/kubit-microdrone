@@ -1,5 +1,11 @@
 # Kubit master tracker
 
+**Update — 21 November 2026:** The motor-bench image was reflashed and the user reports the
+phone app connected over the ESP-DRONE SoftAP, with attitude readout, control values and
+link-loss zeroing all working, motor supply and props off (E44; user-reported, Android S22+;
+app version not recorded). Propeller, fuse, resistor, diode, current and flight-configuration (T30) items
+below are unchanged.
+
 **Current status — 18 November 2026 (repository audit; ESP-Drone motor bench):**
 Four Kubit motor channels (AO3400, GPIO13/32/19/4, USB forward) have run on the
 ESP-Drone motor-bench image with **propellers off**. Serial `s`, the setpoint
@@ -254,7 +260,7 @@ can proceed independently where their listed dependencies allow it.
 | T29 | Thrust versus assembled mass check | Pending | Joseph | T23, T28 | Required: measured margin supporting flight attempt | Compare real thrust and weight | Before flight |
 | T30 | Actual flight configuration | Pending | Joseph + Assistant | T09/T10, validated hardware | Required: sensor axes, motor map/PWM, battery and unused peripheral settings | Configure for actual airframe | Before T31 |
 | T31 | Arming and fault-stop validation | In progress | Joseph + Assistant | T30 | Serial stop, 5 s run cap and the about 2 s setpoint watchdog each observed once, props off, user-reported (E40–E42). Sensor-fault, driver-fault, reset and phone-app link-loss stops not tested; the test script's `--fuse-fitted` flag is only a self-assertion | Repeat each stop several times; test fault and reset stops; keep props off | Before flight |
-| T32 | Android installation and control | Pending | Joseph | Communication firmware, phone | Required: install route/version, connection, commands, telemetry | Bench-test with outputs inhibited | Route by 8 Nov; integrated by 22 Nov |
+| T32 | Android installation and control | In progress | Joseph | Communication firmware, phone | Required: install route/version, connection, commands, telemetry. 21 Nov: user reports a phone joined the SoftAP, connected, saw attitude change, changed control values and saw link-loss zeroing, motor supply and props off (E44); phone is an Android S22+ (user, 21 Nov); app name/version and OS version not recorded | Record app/version; repeat with motor supply on, current-limited, props off | Route by 8 Nov; integrated by 22 Nov |
 | T33 | iOS installation and control | Pending | Joseph | Communication firmware, iOS device | Required: independent iOS install and command results | Record route and test actual phone | Route by 8 Nov; integrated by 22 Nov |
 | T34 | cfclient telemetry and tuning access | In progress | Joseph | Communication firmware | cfclient launch done (D15); user reports cfclient connects and shows values after the 14 Nov self-test fix (E37), not captured; telemetry, log and parameter access verified only through the 16 Nov motor test scripts (E40–E42, user-pasted) | Capture a connection log; test telemetry/log/parameter access deliberately | Before tuning |
 | T35 | Assembled motor-on sensing/link regression | Pending | Joseph | T25–T34 | Required: no unacceptable resets, sample faults or link problems under load | Repeat sensor/link checks | Before stabilization |
@@ -302,7 +308,7 @@ flight accuracy. Refer to the [full procedure](../hardware/HW123_CORRECTION_TRIA
 
 - Props-on gates are unpassed: fuse, gate resistors, diode orientation, reset off-state, current/temperature and fault stops are open (T20–T25, T31).
 - The frame is unprinted and its dimensions are provisional (T26/T27); it still assumes USB at the rear.
-- Phone-app control is untested (T32/T33); only cfclient is reported working.
+- Phone-app link reported working on 21 Nov with outputs inhibited (E44); Android S22+, app version unrecorded; motor-powered phone control untested.
 - Beginner and Glory tester sessions are unscheduled (T42/T43); the buyer check is part of the milestone.
 - Evidence for the 14–16 Nov motor results is user-reported or user-pasted text, with no saved capture; add dated captures where possible.
 - Orders and deliveries since 7 Nov (adapter PCBs, diodes, protected power, GY-521 modules) are unverified (T11/T12).
@@ -329,6 +335,13 @@ flight accuracy. Refer to the [full procedure](../hardware/HW123_CORRECTION_TRIA
 
 Order: entries through 13 Nov are oldest-first; from the 16 Nov entries down to the 13 Nov motor-profile entries they are newest-first. New entries go at the top of that newest-first group.
 
+- **21 Nov — phone-app link works with outputs inhibited (E44, user-reported):** reflashed
+  `build-kubit-motor-bench` (esp-drone 2e7edf4) to `/dev/ttyUSB0` at the user's approval;
+  the 460800 baud attempt failed before writing, 115200 baud succeeded and hashes verified.
+  The user then reported ESP-DRONE appeared, a phone connected, and all steps worked: attitude
+  readout, control values, and thrust zeroing on link loss. Motor supply and props off. Phone
+  is an Android S22+ (user, later message); app version and measured timings not recorded; T33 (iOS) untested. Still not a flight configuration; propeller,
+  current, fuse and other gates unchanged.
 - **18 Nov — repository audit and documentation sync** ([audit report](REPOSITORY_AUDIT_2026-11-18.md)): no new hardware result, so no new E-number. Added the 18 Nov status block, ledger rows D47–D53, task-register updates (T15, T20–T22, T24, T31, T34), decisions, a Milestone 2 risk list, and a four-channel net list marked as intended-not-inspected in `esp-drone/docs/kubit-motor-bench.md`. Superseded-notice banners were added to older hardware and procurement notes. The workspace had been put under Git on 17 Nov ([record](../../GIT_HISTORY_RECOVERY.md)); `esp-drone/` is a submodule on `kubit/main`.
 
 - **5 Nov — reconciliation:** reviewed project chats and local evidence; corrected

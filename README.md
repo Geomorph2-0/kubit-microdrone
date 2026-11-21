@@ -21,7 +21,11 @@ reports 4 MB flash. HW-123 raw sensing and ESP-Drone attitude estimation have
 run successfully; the slow static test recorded 31,585 reads with zero reported
 failures. The 5 November connection and six-position captures are complete.
 
-**Current work, 18 November:** documentation audit and sync, no new hardware result
+**Latest status, 21 November:** motor-bench image reflashed; user reports the phone app
+connected and controlled the link over the ESP-DRONE SoftAP with motor supply and props off
+(E44, user-reported; Android S22+, app version unrecorded). Not a flight configuration.
+
+**Earlier, 18 November:** documentation audit and sync, no new hardware result
 ([audit report](docs/planning/REPOSITORY_AUDIT_2026-11-18.md)). The workspace is under Git
 (root `main`; `esp-drone/` is a submodule on `kubit/main`;
 [recovery record](GIT_HISTORY_RECOVERY.md)). Next: confirm fuse, 150 Ω gate resistors and

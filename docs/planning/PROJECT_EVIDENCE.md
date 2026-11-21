@@ -1,6 +1,6 @@
 # Kubit evidence index
 
-Reviewed 5 November 2026 (Africa/Lagos); E32–E34 and C11–C12 added 13 November; E35–E36 added 13 November and E37–E43 added 14–16 November; table format and this header corrected 18 November. E37–E43 hold user-reported or user-pasted text only; no capture file is saved for them. This index records the basis for the
+Reviewed 5 November 2026 (Africa/Lagos); E32–E34 and C11–C12 added 13 November; E35–E36 added 13 November and E37–E43 added 14–16 November and E44 added 21 November; table format and this header corrected 18 November. E37–E43 hold user-reported or user-pasted text only; no capture file is saved for them. This index records the basis for the
 [master tracker](PROJECT_TRACKER.md). Chat titles below are retrieval identifiers;
 chat reports are not claims that every attachment or external action was verified.
 
@@ -54,6 +54,7 @@ chat reports are not claims that every attachment or external action was verifie
 | E41 | [ESP-Drone setpoint watchdog (link-timeout) test](../hardware/evidence/2026-11-16-link-timeout-test/NOTES.md) | 16 Nov 2026. User-pasted output; outputs reached 0 at about 2.06 s; props off; cause of earlier log gaps unproven; unexplained reset-like monitor lines |
 | E42 | [ESP-Drone 5 s run-cap test](../hardware/evidence/2026-11-16-run-cap-test/NOTES.md) | 16 Nov 2026. User-pasted monitor and script output plus stopwatch; M1 only, props off |
 | E43 | [ESP-Drone spin directions](../hardware/evidence/2026-11-16-esp-drone-spin-directions/NOTES.md) | 16 Nov 2026. User report only; four motors, props off, 8000 for 2 s each |
+| E44 | [Phone-app link test on motor bench image](../hardware/evidence/2026-11-21-phone-app-link/NOTES.md) | 21 Nov 2026. User report only; motor supply and props off; Android S22+ per later user message; app version not recorded |
 
 ## Related records not assigned an E-number
 
