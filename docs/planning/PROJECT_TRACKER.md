@@ -282,7 +282,7 @@ can proceed independently where their listed dependencies allow it.
 | T51 | Verify qualifying purchase evidence | Pending | Joseph | Receipts/registration email | Over ₦25k prior purchases reported; qualifying amount unverified | Reconcile receipts against elapsed deadline | Deadline was 1 Nov; verify now |
 | T52 | Weekly and milestone post register | Pending | Victory | Actual published links | Drafts done; publication register absent | Collect URLs/date/evidence for each build week | Ongoing |
 | T53 | Milestone 1 report | Reported done | Team | Actual bench evidence | User reports late-window submission by 11 Nov (E33); post/video links not recorded | Add post and video links to E33 | 8 Nov (submitted late) |
-| T54 | Milestone 2 prototype/buyer report | Pending | Team | Engineering and T43 | Required: prototype demonstration and buyer response | Assemble evidence as it arrives | 22 Nov |
+| T54 | Milestone 2 prototype/buyer report | In progress | Team | Engineering and T43 | Required: prototype demonstration and buyer response. 22 Nov: [submission draft](MILESTONE_2_SUBMISSION_DRAFT.md) prepared, not posted or submitted; no buyer evidence recorded | Team posts, records video, gets buyer reply, submits | 22 Nov |
 | T55 | Final documentation and demo pack | Pending | Team | Design/tests/costs/feedback | Required: schematic, BOM, source, lessons, logs, buyer evidence, video | Assemble reproducible pack | Before 6 Dec |
 | T56 | Submit and preserve receipt | Pending | Joseph | T55 | Required: submission confirmation | Check pack then submit through authorised route | 6 Dec |
 | T57 | Live finalist verification | Pending | Team | Selection for final | Required if selected: repeatable live demonstration | Prepare accepted configuration and evidence | Conditional; final 19 Dec |
@@ -335,6 +335,7 @@ flight accuracy. Refer to the [full procedure](../hardware/HW123_CORRECTION_TRIA
 
 Order: entries through 13 Nov are oldest-first; from the 16 Nov entries down to the 13 Nov motor-profile entries they are newest-first. New entries go at the top of that newest-first group.
 
+- **22 Nov — Milestone 2 submission draft prepared:** [draft](MILESTONE_2_SUBMISSION_DRAFT.md) holds three lines, missing-items statement, post text, video shot list and buyer-message template. No new hardware result, so no E-number. Nothing posted or submitted; buyer evidence still absent (T42/T43 Pending).
 - **21 Nov — phone-app link works with outputs inhibited (E44, user-reported):** reflashed
   `build-kubit-motor-bench` (esp-drone 2e7edf4) to `/dev/ttyUSB0` at the user's approval;
   the 460800 baud attempt failed before writing, 115200 baud succeeded and hashes verified.
