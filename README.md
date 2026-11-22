@@ -24,7 +24,7 @@ failures. The 5 November connection and six-position captures are complete.
 **Latest status, 21 November:** motor-bench image reflashed; user reports the phone app
 connected and controlled the link over the ESP-DRONE SoftAP with motor supply and props off
 (E44, user-reported; Android S22+, app version unrecorded). Not a flight configuration.
-22 Nov: Milestone 2 [submission draft](docs/planning/MILESTONE_2_SUBMISSION_DRAFT.md) prepared (not posted or submitted; no buyer evidence yet).
+22 Nov: user reports phone control of the four motors on the new phone-bench image (E45; user-reported, no capture, props state not stated). Milestone 2 [submission draft](docs/planning/MILESTONE_2_SUBMISSION_DRAFT.md) prepared (not posted or submitted; no buyer evidence yet).
 
 **Earlier, 18 November:** documentation audit and sync, no new hardware result
 ([audit report](docs/planning/REPOSITORY_AUDIT_2026-11-18.md)). The workspace is under Git
