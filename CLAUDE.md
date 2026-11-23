@@ -62,9 +62,9 @@ first.** It is the canonical status, task register (T01–T59) and next action.
   serial stop. Motor GPIOs (13/32/19/4 on the motor bench; GPIO25 on the old
   one-motor bench) are high-impedance during reset; the 10 kΩ gate–source
   pull-down keeps each motor off then.
-- Bench power: fuse (about 1–1.5 A) and switch in the battery lead; verify the
-  150 Ω gate resistors and flyback-diode orientation on every channel before a powered
-  run. Their presence on the four-channel bench is not yet confirmed (tracker, E38).
+- Bench power: keep the supply current-limited and a switch in the battery lead.
+  The fuse and 150 Ω gate-resistor checks were dropped by the user on 23 Nov (E46);
+  flyback-diode orientation is reported done (user, E46).
 - Propellers stay off until the tracker's propulsion and fault-stop gates pass.
 - A successful build or host test is not a hardware test. Never claim a
   physical result the user has not reported or a capture does not show.
