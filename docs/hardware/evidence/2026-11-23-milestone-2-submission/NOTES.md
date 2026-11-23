@@ -17,3 +17,6 @@ Source: user's chat message on 23 Nov: "the milestone 2 submission was done yest
   - Not verified: clip contents (a still frame only) and propeller state.
 - Milestone 1 post (X): https://x.com/thereal_big_joe/status/2120517123923394643 ; screenshot `Screenshot_20261123_194949_X.jpg` ("Kubit first power-on bench test", ESP32 reads IMU data and commands one brushed motor through an AO3400 driver "with the propeller on", @msedesign, hashtags). The post says propeller on for the one-motor demo; the four-motor results elsewhere in this record are props off.
 - Hashes: `manifest.sha256` in this folder.
+
+## Late status (user, 23 Nov 2026)
+- User states both Milestone 1 and Milestone 2 submissions were **late**. For Milestone 2 this matches the post timestamps (about 00:03 on 23 Nov, after the 23:59 deadline on 22 Nov), so the earlier "submitted 22 Nov" wording is superseded: it was submitted after the deadline. The exact forge timestamps and any penalty or acceptance decision from Microscale are not recorded.

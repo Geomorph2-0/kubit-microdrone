@@ -3,7 +3,7 @@
 **Latest status — 21 November 2026:** motor-bench image reflashed; user reports the phone
 app connected over SoftAP with attitude, control values and link-loss zeroing working, motor
 supply and props off (E44; Android S22+, app version not recorded). Other gates unchanged.
-23 Nov: user reports Milestone 2 was submitted on 22 Nov (E47; no receipt or links recorded). 23 Nov: user reports diode orientation and reset off-state done and has discarded the fuse and gate-resistor checks (E46; not inspected, not passed). 22 Nov: user reports phone control of the four motors on the new phone-bench image (E45; user-reported, no capture, props state not stated). Milestone 2 [submission draft](MILESTONE_2_SUBMISSION_DRAFT.md) prepared (not posted or submitted; no buyer evidence yet).
+23 Nov: user states Milestones 1 and 2 were both submitted late (E47; M2 post timestamps about 00:03 on 23 Nov). 23 Nov: user reports diode orientation and reset off-state done and has discarded the fuse and gate-resistor checks (E46; not inspected, not passed). 22 Nov: user reports phone control of the four motors on the new phone-bench image (E45; user-reported, no capture, props state not stated). Milestone 2 [submission draft](MILESTONE_2_SUBMISSION_DRAFT.md) prepared (not posted or submitted; no buyer evidence yet).
 
 **Earlier status — 18 November 2026 (audit):** See the [master tracker](PROJECT_TRACKER.md)
 and the [18 Nov audit](REPOSITORY_AUDIT_2026-11-18.md). Kubit is an ESP32 + MPU-6050
