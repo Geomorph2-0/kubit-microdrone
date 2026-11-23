@@ -1,6 +1,8 @@
 # Kubit master tracker
 
-**Update — 23 November 2026 (later):** the user reports Milestone 2 was submitted on 22 Nov (E47; user-reported; receipt, links and submitted contents not recorded, including whether buyer evidence was included). T54 is Reported done. Next milestone: final pack 6 Dec (T55/T56).
+**Update — 23 November 2026 (latest):** the user supplied the Milestone 2 and Milestone 1 X post links and screenshots (E47). The M2 thread appears timestamped about 00:03 on 23 Nov, after the 23:59 deadline; the forge submission time and on-time status are unrecorded.
+
+**Earlier on 23 November 2026 (later):** the user reports Milestone 2 was submitted on 22 Nov (E47; user-reported; receipt, links and submitted contents not recorded, including whether buyer evidence was included). T54 is Reported done. Next milestone: final pack 6 Dec (T55/T56).
 
 **Earlier on 23 November 2026:** the user reports flyback-diode orientation done (inferred from all four motors working; no per-channel inspection) and reset off-state done (all motors stay off during reset; not captured), and has discarded the fuse and 150 Ω gate-resistor checks (E46). Discarded is not passed: neither was ever confirmed fitted. Current/temperature (T22), the other fault stops (T31) and loaded propulsion (T23) remain open.
 
@@ -213,7 +215,7 @@ activity named, not downstream validation.
 | D40 | Found faulty first AO3400 and replaced it; replacement held motor off during reset | Reported done | 11 Nov | E32, C11; first device 30.9 Ω gate–source and spun during reset; replacement G–S resistance not recorded |
 | D41 | Ran 200 ms and 2 s motor runs on the replacement AO3400 | Reported done | 11 Nov | E32; user report; no supply current, current limit or temperature recorded |
 | D42 | Built Milestone 1 demo firmware (sensor stream + capped PWM) and ran PWM demo | Reported done | 11 Nov | E33; build passed; user reports demo worked; accelerometer correction still a candidate |
-| D43 | Submitted Milestone 1 (late window) | Reported done | By 11 Nov | E33; user report; post/video links not yet recorded |
+| D43 | Submitted Milestone 1 (late window) | Reported done | By 11 Nov | E33; user report; X post link and screenshot recorded 23 Nov in E47 (video link not recorded) |
 | D44 | Created parametric frame CAD prototype (OpenSCAD, five STLs, checks, mass tool) | Superseded | 12 Nov | E34, C12; digital checks only; unprinted, unverified. Superseded 13 Nov by D45; folder renamed `cad/codex-prototype-superseded/` |
 | D45 | Created clean-start parametric frame `cad/kubit-frame/` (frame, motor-fit coupon, foot STLs; check and build tools) | Done | 13 Nov | E35; digital checks only; preliminary on provisional dimensions; unprinted |
 | D46 | Added ESP-Drone four-motor bench profile (`sdkconfig.defaults.kubit-motor-bench`: ESPLANE_V1 path, M1–M4 GPIO19/4/13/32, HW-123 21/22/23, LEDs GPIO2, 4 MB flash) and `KUBIT_MOTOR_BENCH` safety layer (30 % duty cap, 5 s run cap, serial `s` latch-off, motor beeps disabled) | Done | 13 Nov | E36; build and regression builds/host test passed; not flashed; only GPIO25 has run hardware; no link, stop or motor result Pin list superseded 14 Nov by M1 13 / M2 32 / M3 19 / M4 4 (USB forward), see D47. |
@@ -287,7 +289,7 @@ can proceed independently where their listed dependencies allow it.
 | T50 | Distribution requirements and notices/source | Pending | Joseph | Chosen firmware/app revisions | Required: applicable licenses/notices/source/install material | Review exact versions and package obligations | Before distribution |
 | T51 | Verify qualifying purchase evidence | Pending | Joseph | Receipts/registration email | Over ₦25k prior purchases reported; qualifying amount unverified | Reconcile receipts against elapsed deadline | Deadline was 1 Nov; verify now |
 | T52 | Weekly and milestone post register | Pending | Victory | Actual published links | Drafts done; publication register absent | Collect URLs/date/evidence for each build week | Ongoing |
-| T53 | Milestone 1 report | Reported done | Team | Actual bench evidence | User reports late-window submission by 11 Nov (E33); post/video links not recorded | Add post and video links to E33 | 8 Nov (submitted late) |
+| T53 | Milestone 1 report | Reported done | Team | Actual bench evidence | User reports late-window submission by 11 Nov (E33); X post link and screenshot added 23 Nov (E47); video link not recorded | Add video link if one exists | 8 Nov (submitted late) |
 | T54 | Milestone 2 prototype/buyer report | Reported done | Team | Engineering and T43 | Required: prototype demonstration and buyer response. 22 Nov: phone control of four motors user-reported (E45); [submission draft](MILESTONE_2_SUBMISSION_DRAFT.md) prepared, not posted or submitted; no buyer evidence recorded | Team posts, records video, gets buyer reply, submits | 22 Nov |
 | T55 | Final documentation and demo pack | Pending | Team | Design/tests/costs/feedback | Required: schematic, BOM, source, lessons, logs, buyer evidence, video | Assemble reproducible pack | Before 6 Dec |
 | T56 | Submit and preserve receipt | Pending | Joseph | T55 | Required: submission confirmation | Check pack then submit through authorised route | 6 Dec |
