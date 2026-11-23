@@ -1,6 +1,8 @@
 # Kubit master tracker
 
-**Update — 23 November 2026:** the user reports flyback-diode orientation done (inferred from all four motors working; no per-channel inspection) and reset off-state done (all motors stay off during reset; not captured), and has discarded the fuse and 150 Ω gate-resistor checks (E46). Discarded is not passed: neither was ever confirmed fitted. Current/temperature (T22), the other fault stops (T31) and loaded propulsion (T23) remain open.
+**Update — 23 November 2026 (later):** the user reports Milestone 2 was submitted on 22 Nov (E47; user-reported; receipt, links and submitted contents not recorded, including whether buyer evidence was included). T54 is Reported done. Next milestone: final pack 6 Dec (T55/T56).
+
+**Earlier on 23 November 2026:** the user reports flyback-diode orientation done (inferred from all four motors working; no per-channel inspection) and reset off-state done (all motors stay off during reset; not captured), and has discarded the fuse and 150 Ω gate-resistor checks (E46). Discarded is not passed: neither was ever confirmed fitted. Current/temperature (T22), the other fault stops (T31) and loaded propulsion (T23) remain open.
 
 **Earlier update — 22 November 2026:** a new `kubit-phone-bench` image (serial console plus phone thrust to all four motors, armed by serial `a`) was built and flashed; the user reports the drone is now controlled from the phone (E45; user-reported, props state not stated, no capture). The earlier phone-to-motor failure was the disarmed boot state. Fuse, resistors, diodes, current and flight remain unconfirmed.
 
@@ -286,7 +288,7 @@ can proceed independently where their listed dependencies allow it.
 | T51 | Verify qualifying purchase evidence | Pending | Joseph | Receipts/registration email | Over ₦25k prior purchases reported; qualifying amount unverified | Reconcile receipts against elapsed deadline | Deadline was 1 Nov; verify now |
 | T52 | Weekly and milestone post register | Pending | Victory | Actual published links | Drafts done; publication register absent | Collect URLs/date/evidence for each build week | Ongoing |
 | T53 | Milestone 1 report | Reported done | Team | Actual bench evidence | User reports late-window submission by 11 Nov (E33); post/video links not recorded | Add post and video links to E33 | 8 Nov (submitted late) |
-| T54 | Milestone 2 prototype/buyer report | In progress | Team | Engineering and T43 | Required: prototype demonstration and buyer response. 22 Nov: phone control of four motors user-reported (E45); [submission draft](MILESTONE_2_SUBMISSION_DRAFT.md) prepared, not posted or submitted; no buyer evidence recorded | Team posts, records video, gets buyer reply, submits | 22 Nov |
+| T54 | Milestone 2 prototype/buyer report | Reported done | Team | Engineering and T43 | Required: prototype demonstration and buyer response. 22 Nov: phone control of four motors user-reported (E45); [submission draft](MILESTONE_2_SUBMISSION_DRAFT.md) prepared, not posted or submitted; no buyer evidence recorded | Team posts, records video, gets buyer reply, submits | 22 Nov |
 | T55 | Final documentation and demo pack | Pending | Team | Design/tests/costs/feedback | Required: schematic, BOM, source, lessons, logs, buyer evidence, video | Assemble reproducible pack | Before 6 Dec |
 | T56 | Submit and preserve receipt | Pending | Joseph | T55 | Required: submission confirmation | Check pack then submit through authorised route | 6 Dec |
 | T57 | Live finalist verification | Pending | Team | Selection for final | Required if selected: repeatable live demonstration | Prepare accepted configuration and evidence | Conditional; final 19 Dec |
@@ -339,6 +341,7 @@ flight accuracy. Refer to the [full procedure](../hardware/HW123_CORRECTION_TRIA
 
 Order: entries through 13 Nov are oldest-first; from the 16 Nov entries down to the 13 Nov motor-profile entries they are newest-first. New entries go at the top of that newest-first group.
 
+- **23 Nov — Milestone 2 submitted per user (E47):** T54 set to Reported done. No receipt, post/video links or submitted text recorded; add them to E47 when available.
 - **23 Nov — gate status per user (E46):** diode orientation and reset off-state recorded as user-reported done (no inspection or capture); fuse and gate-resistor checks recorded as discarded by the user, not passed. `CLAUDE.md` hardware rules not changed. Current/temperature, remaining fault stops and loaded propulsion still open.
 - **22 Nov — phone control of four motors (E45, user-reported):** diagnosed why the phone could not drive motors (image boots disarmed; apps never arm), added `CONFIG_KUBIT_PHONE_BENCH`, flashed `build-kubit-phone-bench` to /dev/ttyUSB0 with user approval. User then reported phone control works. Firmware not yet committed in `esp-drone`; regression build/host test not completed; props state, current and thrust unrecorded.
 - **22 Nov — Milestone 2 submission draft prepared:** [draft](MILESTONE_2_SUBMISSION_DRAFT.md) holds three lines, missing-items statement, post text, video shot list and buyer-message template. No new hardware result, so no E-number. Nothing posted or submitted; buyer evidence still absent (T42/T43 Pending).

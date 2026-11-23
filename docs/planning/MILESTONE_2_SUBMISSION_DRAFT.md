@@ -2,6 +2,8 @@
 
 **Updated 22 Nov: phone control of four motors added (E45, user-reported).**
 
+**Superseded 23 Nov: the user reports Milestone 2 was submitted on 22 Nov (E47). This file is the unsent draft, kept for record.**
+
 **Status: draft only. Nothing here has been posted, sent or submitted.** Joseph/the team
 post and submit at the forge link in the Microscale reminder. Every claim below is
 traced to the [tracker](PROJECT_TRACKER.md) (E40–E44); all hardware results are
