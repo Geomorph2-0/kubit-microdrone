@@ -56,6 +56,7 @@ chat reports are not claims that every attachment or external action was verifie
 | E43 | [ESP-Drone spin directions](../hardware/evidence/2026-11-16-esp-drone-spin-directions/NOTES.md) | 16 Nov 2026. User report only; four motors, props off, 8000 for 2 s each |
 | E44 | [Phone-app link test on motor bench image](../hardware/evidence/2026-11-21-phone-app-link/NOTES.md) | 21 Nov 2026. User report only; motor supply and props off; Android S22+ per later user message; app version not recorded |
 | E45 | [Phone control of four motors, phone-bench image](../hardware/evidence/2026-11-22-phone-motor-control/NOTES.md) | 22 Nov 2026. User report only ("controlled from the phone"); propeller state not stated; no capture; firmware uncommitted |
+| E46 | [Gate status: user statements and decisions](../hardware/evidence/2026-11-23-gate-status-user-decisions/NOTES.md) | 23 Nov 2026. User report/decision only; diode orientation and reset off-state reported done (inferred from operation, not inspected); fuse and gate-resistor checks discarded by the user |
 
 ## Related records not assigned an E-number
 

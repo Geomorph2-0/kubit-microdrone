@@ -1,6 +1,8 @@
 # Kubit master tracker
 
-**Update — 22 November 2026:** a new `kubit-phone-bench` image (serial console plus phone thrust to all four motors, armed by serial `a`) was built and flashed; the user reports the drone is now controlled from the phone (E45; user-reported, props state not stated, no capture). The earlier phone-to-motor failure was the disarmed boot state. Fuse, resistors, diodes, current and flight remain unconfirmed.
+**Update — 23 November 2026:** the user reports flyback-diode orientation done (inferred from all four motors working; no per-channel inspection) and reset off-state done (all motors stay off during reset; not captured), and has discarded the fuse and 150 Ω gate-resistor checks (E46). Discarded is not passed: neither was ever confirmed fitted. Current/temperature (T22), the other fault stops (T31) and loaded propulsion (T23) remain open.
+
+**Earlier update — 22 November 2026:** a new `kubit-phone-bench` image (serial console plus phone thrust to all four motors, armed by serial `a`) was built and flashed; the user reports the drone is now controlled from the phone (E45; user-reported, props state not stated, no capture). The earlier phone-to-motor failure was the disarmed boot state. Fuse, resistors, diodes, current and flight remain unconfirmed.
 
 **Earlier update — 21 November 2026:** The motor-bench image was reflashed and the user reports the
 phone app connected over the ESP-DRONE SoftAP, with attitude readout, control values and
@@ -308,7 +310,7 @@ flight accuracy. Refer to the [full procedure](../hardware/HW123_CORRECTION_TRIA
 
 ## Risks to Milestone 2 (22 November)
 
-- Props-on gates are unpassed: fuse, gate resistors, diode orientation, reset off-state, current/temperature and fault stops are open (T20–T25, T31).
+- Props-on gates (23 Nov, E46): diode orientation and reset off-state reported done by the user (inferred/not captured); fuse and gate-resistor checks discarded by the user, not passed, so no overcurrent protection is confirmed; current/temperature and the other fault stops remain open (T20–T25, T31).
 - The frame is unprinted and its dimensions are provisional (T26/T27); it still assumes USB at the rear.
 - Phone-app link reported working on 21 Nov with outputs inhibited (E44); Android S22+, app version unrecorded; motor-powered phone control untested.
 - Beginner and Glory tester sessions are unscheduled (T42/T43); the buyer check is part of the milestone.
@@ -337,6 +339,7 @@ flight accuracy. Refer to the [full procedure](../hardware/HW123_CORRECTION_TRIA
 
 Order: entries through 13 Nov are oldest-first; from the 16 Nov entries down to the 13 Nov motor-profile entries they are newest-first. New entries go at the top of that newest-first group.
 
+- **23 Nov — gate status per user (E46):** diode orientation and reset off-state recorded as user-reported done (no inspection or capture); fuse and gate-resistor checks recorded as discarded by the user, not passed. `CLAUDE.md` hardware rules not changed. Current/temperature, remaining fault stops and loaded propulsion still open.
 - **22 Nov — phone control of four motors (E45, user-reported):** diagnosed why the phone could not drive motors (image boots disarmed; apps never arm), added `CONFIG_KUBIT_PHONE_BENCH`, flashed `build-kubit-phone-bench` to /dev/ttyUSB0 with user approval. User then reported phone control works. Firmware not yet committed in `esp-drone`; regression build/host test not completed; props state, current and thrust unrecorded.
 - **22 Nov — Milestone 2 submission draft prepared:** [draft](MILESTONE_2_SUBMISSION_DRAFT.md) holds three lines, missing-items statement, post text, video shot list and buyer-message template. No new hardware result, so no E-number. Nothing posted or submitted; buyer evidence still absent (T42/T43 Pending).
 - **21 Nov — phone-app link works with outputs inhibited (E44, user-reported):** reflashed
