@@ -1,15 +1,20 @@
 # Kubit — project handoff
 
-**Latest status — 21 November 2026:** motor-bench image reflashed; user reports the phone
+**Latest status — 23 November 2026:**
+- Milestones 1 and 2 were both submitted late (user-reported; X post links and screenshots in E47; forge receipts and Microscale's response not recorded). Final pack due 6 Dec.
+- Phone control works: the `kubit-phone-bench` image (serial console, phone thrust to all four motors once armed, runtime duty cap up to 50 %) was flashed and run by the user, who reports serial, Wi-Fi and motor control all work (E45; no capture; props state not stated). Firmware commit `f339979` on `kubit/main`.
+- Gates (E46, user statements): diode orientation and reset off-state reported done; fuse and gate-resistor checks discarded by the user (not passed, never confirmed fitted).
+- Open: motor current and temperature, remaining fault stops, loaded propulsion, flight configuration, tester/buyer sessions, printed CAD frame. Not a flight configuration.
+
+**Earlier status — 21 November 2026:** motor-bench image reflashed; user reports the phone
 app connected over SoftAP with attitude, control values and link-loss zeroing working, motor
 supply and props off (E44; Android S22+, app version not recorded). Other gates unchanged.
-23 Nov: user states Milestones 1 and 2 were both submitted late (E47; M2 post timestamps about 00:03 on 23 Nov). 23 Nov: user reports diode orientation and reset off-state done and has discarded the fuse and gate-resistor checks (E46; not inspected, not passed). 22 Nov: user reports phone control of the four motors on the new phone-bench image (E45; user-reported, no capture, props state not stated). Milestone 2 [submission draft](MILESTONE_2_SUBMISSION_DRAFT.md) prepared (not posted or submitted; no buyer evidence yet).
 
 **Earlier status — 18 November 2026 (audit):** See the [master tracker](PROJECT_TRACKER.md)
 and the [18 Nov audit](REPOSITORY_AUDIT_2026-11-18.md). Kubit is an ESP32 + MPU-6050
 microdrone kit using ESP-Drone. Four AO3400 motor channels have run props-off on the
 ESP-Drone motor-bench image (user-reported, E40–E43); no propeller, current, temperature,
-phone-app or flight result exists. A fuse, 150 Ω gate resistors and diode orientation are
+phone-app or flight result exists. (Superseded 23 Nov: see the latest status above.) A fuse, 150 Ω gate resistors and diode orientation were
 unconfirmed on the four-channel bench. The frame is preliminary and unprinted. Milestone 2
 is due 22 November. The workspace is under Git since 17 November
 ([record](../../GIT_HISTORY_RECOVERY.md)); `esp-drone/` is a submodule on `kubit/main`.

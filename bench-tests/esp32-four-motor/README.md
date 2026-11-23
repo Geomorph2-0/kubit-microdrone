@@ -16,7 +16,9 @@ Digits give a 200 ms pulse, letters a 2 s pulse, `s` stops a running pulse.
 One motor at a time, 1.5 s rest between pulses, 30 s total on-time per boot.
 All gates are held low at boot.
 
-**Power:** put a 1-1.5 A fuse (or a series resistor for first checks) and a
+**Note (23 Nov 2026, user decision, E46):** the user discarded the fuse and 150 Ω gate-resistor checks; this requirement is kept below as the original text and is not passed.
+
+**Power (original text):** put a 1-1.5 A fuse (or a series resistor for first checks) and a
 switch in the battery positive lead. A bare cell can push several amps into a
 fault. Keep the motor supply **off while flashing**.
 

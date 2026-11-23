@@ -21,21 +21,25 @@ reports 4 MB flash. HW-123 raw sensing and ESP-Drone attitude estimation have
 run successfully; the slow static test recorded 31,585 reads with zero reported
 failures. The 5 November connection and six-position captures are complete.
 
-**Latest status, 21 November:** motor-bench image reflashed; user reports the phone app
+**Latest status, 23 November:**
+- Milestones 1 and 2 were both submitted late (user-reported; X post links and screenshots in E47; forge receipts and Microscale's response not recorded). Final pack due 6 Dec.
+- Phone control works: the `kubit-phone-bench` image (serial console, phone thrust to all four motors once armed, runtime duty cap up to 50 %) was flashed and run by the user, who reports serial, Wi-Fi and motor control all work (E45; no capture; props state not stated). Firmware commit `f339979` on `kubit/main`.
+- Gates (E46, user statements): diode orientation and reset off-state reported done; fuse and gate-resistor checks discarded by the user (not passed, never confirmed fitted).
+- Open: motor current and temperature, remaining fault stops, loaded propulsion, flight configuration, tester/buyer sessions, printed CAD frame. Not a flight configuration.
+
+**Earlier, 21 November:** motor-bench image reflashed; user reports the phone app
 connected and controlled the link over the ESP-DRONE SoftAP with motor supply and props off
 (E44, user-reported; Android S22+, app version unrecorded). Not a flight configuration.
-23 Nov: user states Milestones 1 and 2 were both submitted late (E47; M2 post timestamps about 00:03 on 23 Nov). 23 Nov: user reports diode orientation and reset off-state done and has discarded the fuse and gate-resistor checks (E46; not inspected, not passed). 22 Nov: user reports phone control of the four motors on the new phone-bench image (E45; user-reported, no capture, props state not stated). Milestone 2 [submission draft](docs/planning/MILESTONE_2_SUBMISSION_DRAFT.md) prepared (not posted or submitted; no buyer evidence yet).
 
 **Earlier, 18 November:** documentation audit and sync, no new hardware result
 ([audit report](docs/planning/REPOSITORY_AUDIT_2026-11-18.md)). The workspace is under Git
 (root `main`; `esp-drone/` is a submodule on `kubit/main`;
-[recovery record](GIT_HISTORY_RECOVERY.md)). Next: confirm fuse, 150 Ω gate resistors and
-diode orientation on all four channels, then reset off-state, current and temperature.
+[recovery record](GIT_HISTORY_RECOVERY.md)). (Superseded 23 Nov: fuse and gate-resistor checks discarded, diode and reset reported done; see above.) Next then: current and temperature.
 
 **Earlier, 16 November (motor bench stops, user-reported):** all four motors ran
 on the ESP-Drone image (props off). Serial `s`, the setpoint-loss watchdog (about 2 s,
 E41) and the 5 s run cap (hand-timed 5.5-6.5 s, E42) were each observed once. Spin
-directions reported correct on this image (E43). Open: reset off-state, current, fuse confirmation, phone app.
+directions reported correct on this image (E43). Open then: reset off-state, current, fuse confirmation, phone app (23 Nov: reset reported done, fuse discarded, phone control reported working).
 
 **Earlier, 14 November (motor firmware):** the motor bench image is flashed and
 boots (user-reported, motors off; USB forward, M1–M4 on GPIO13/32/19/4; E37, see the
